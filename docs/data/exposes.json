@@ -264,5 +264,59 @@
  "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus/3470090375-208-3923": {
   "wohnflaeche": 135,
   "heizung": []
+ },
+ "https://vvv-leipzig-immobilien.de/property/himmlische-ruhe-in-der-duebener-heide-idyllisches-wochenendhaus-auf-grossem-grundstueck/": {
+  "grundstueck": 2061,
+  "wohnflaeche": 40,
+  "heizung": []
+ },
+ "https://www.prill-immobilienmakler-leipzig.de/immobilien/freistehendes-efh-4-zimmer-ca-112-m%c2%b2-wohnflaeche-und-1-580-m%c2%b2-grundstueck": {
+  "baujahr": 1990,
+  "grundstueck": 1580,
+  "heizung": [
+   "Öl"
+  ]
+ },
+ "https://www.fn-real-estate.de/immobilien/haus-doppelhaushaelfte-in-laussig-kaufen-fn-lau-ds6-3/": {
+  "baujahr": 1989,
+  "grundstueck": 441,
+  "wohnflaeche": 135,
+  "zustand": "teilsaniert",
+  "heizung": [
+   "Öl"
+  ]
+ },
+ "https://www.regionalimmobilien24.de/berlin/kaufen/haus/099532955/": {
+  "baujahr": 1932,
+  "wohnflaeche": 210,
+  "haustyp": "Mehrfamilienhaus",
+  "zustand": "Teil-/ Vollrenovierungsbeduerftig",
+  "heizung": [
+   "Gas"
+  ]
+ },
+ "https://www.fn-real-estate.de/immobilien/haus-einfamilienhaus-in-bad-dueben-kaufen-aaa27c/": {
+  "baujahr": 1935,
+  "grundstueck": 860,
+  "zustand": "sanierungsbedürftig",
+  "heizung": [
+   "Gas"
+  ]
+ },
+ "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/116942545/": {
+  "baujahr": 1990,
+  "wohnflaeche": 112.86,
+  "haustyp": "Einfamilienhaus",
+  "heizung": [
+   "Öl"
+  ]
+ },
+ "https://www.fn-real-estate.de/immobilien/haus-einfamilienhaus-in-bad-dueben-kaufen-7546ee/": {
+  "baujahr": 1935,
+  "grundstueck": 860,
+  "zustand": "sanierungsbedürftig",
+  "heizung": [
+   "Gas"
+  ]
  }
 }

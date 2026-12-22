@@ -135,7 +135,9 @@ def zusammenfuehren(treffer):
         e["titel"] = next((h["titel"] for h in g if not re.match(r"haus (zum kaufen|- \d)", h["titel"], re.I)), g[0]["titel"])
         e["text"] = " . ".join(dict.fromkeys(f"{h['titel']} {h['text']} {h.get('beschreibung', '')}" for h in g))
         e["heizung"] = list(dict.fromkeys([a for h in g for a in h.get("heizung") or []] + heizung.erkennen(e["text"])))
-        e["bilder"] = list(dict.fromkeys(h["bild"] for h in sorted(g, key=lambda h: h["quelle"] != "immowelt") if h.get("bild")))[:3]
+        e["bilder"] = list(dict.fromkeys(h["bild"] for h in sorted(g, key=lambda h: h["quelle"] != "immowelt")  # Immowelt liefert passende Größen
+                                          if h.get("bild")))[:3]
+        e["ort"] = next((h["ort"] for h in g if h["ort"] != "Bad Düben"), "Bad Düben")  # 04849 gilt auch für Laußig
         firmen = {}
         for h in g:
             for f in h["anbieter"]:
@@ -164,6 +166,10 @@ def quelle_lesen(netz, q):
                 break  # letzte Seite erreicht
             for u, h in neu.items():
                 gefunden.setdefault(u, h)
+        except urllib.error.HTTPError as f:
+            if f.code == 404 and nummer:
+                break  # Seite gibt es nicht mehr, die Liste ist kürzer geworden
+            fehler.append(str(f))
         except Exception as f:  # eine kaputte Quelle darf den Ticker nicht anhalten
             fehler.append(str(f) or type(f).__name__)
             if isinstance(f, Gesperrt):
@@ -203,7 +209,7 @@ def exposes_ergaenzen(netz, treffer, speicher):
                 print("    Exposé nicht lesbar:", h["url"][:90], f)
         return min(len(offen), MAX_DETAILS)
 
-    quellen = ("reichenbach", "kleinanzeigen")
+    quellen = ("reichenbach", "fn", "prill", "willuhn", "kleinanzeigen", "ohnemakler", "engel", "regio24")
     with ThreadPoolExecutor(len(quellen)) as pool:
         print(f"    {sum(pool.map(laden, quellen))} neue Exposés gelesen")
     for h in treffer:

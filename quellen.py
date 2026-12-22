@@ -1,4 +1,4 @@
-"""Eine Funktion je Anbieter. Jede liefert eine Liste einfacher Haus-Dicts (nur Fakten, keine Bilder)."""
+"""Eine Funktion je Anbieter. Jede liefert eine Liste einfacher Haus-Dicts (Fakten und die Adresse des Titelfotos)."""
 import html
 import json
 import re
@@ -232,18 +232,133 @@ def kip(t):
     return liste
 
 
-# ---------- Exposés: liefern Baujahr und Grundstück ----------
+def ort_in(x):
+    return (such(PLZ + r" ([A-ZÄÖÜ][^|,·(]+)", x) or "Bad Düben").strip()
+
+
+def _karten(muster, t):
+    """Trefferkarten einer Maklerseite. Keine einzige Karte heißt: Seitenaufbau geändert. Keine in 04849 ist dagegen normal."""
+    karten = re.split(muster, ohne_ballast(t))[1:]
+    if not karten:
+        raise ValueError("keine Trefferkarten gefunden, Seitenaufbau geändert?")
+    return karten
+
+
+KEIN_HAUS = re.compile(r"wohnung\b|büro|praxis|gewerbe|laden|\| (?:- )?(?:bau)?grundstück|stellplatz \|", re.I)
+
+
+def willuhn(t):
+    liste = []
+    for k in _karten(r'(?=<div class="item-listing-wrap)', t):
+        x = " | ".join(felder(k))
+        art = such(r"m² \| ([^|]+) \| Details", x) or ""
+        if PLZ not in x or "Zu Verkaufen" not in x or KEIN_HAUS.search("| " + art):
+            continue
+        link = re.search(r'item-title">\s*<a href="([^"]+)">(.*?)</a>', k, re.S)
+        liste.append(haus(
+            html.unescape(link[1]), text(link[2]), preis=preis(re.sub(r"(\d)€", r"\1 €", x)), wohnflaeche=zahl(such(r"\| ([\d.,]+) \| m²", x)),
+            zimmer=zahl(such(r"Zimmer: \| ([\d.,]+)", x)), typ=art, ort=ort_in(x), anbieter=["Willuhn Immobilien e.K."],
+            bild=such(r'<img[^>]+src="(https://vvv-leipzig-immobilien\.de/wp-content/[^"]+)"', k)))
+    return liste
+
+
+def prill(t):
+    liste = []
+    for k in _karten(r'(?=<div class="inx-property-list-item__body)', t):
+        x = " | ".join(felder(k))
+        ort = text(such(r'title="Lage"></i>\s*<div>(.*?)</div>', k) or "")
+        art = text(such(r'item__property-type">.*?<div>(.*?)</div>', k) or "")
+        if not re.search(r"Düben|Laußig", ort) or "vermarktungsart--kauf" not in k or KEIN_HAUS.search("| " + art):
+            continue
+        link = re.search(r'item__title[^>]*>\s*<a href="([^"?]+)[^>]*>(.*?)</a>', k, re.S)
+        wert = lambda feld: zahl(text(such(rf'title="{feld}"></i>(.*?)</div>', k) or "").replace("m²", ""))
+        liste.append(haus(html.unescape(link[1]), text(link[2]), preis=preis(x), wohnflaeche=wert("Wohnfläche"), grundstueck=wert("Grundstücksfläche"),
+                          zimmer=wert("Zimmer"), typ=art, ort=ort, anbieter=["Prill Immobilien"]))
+    return liste
+
+
+def fn(t):
+    liste = []
+    for k in _karten(r'(?=<div class="property" role="listitem")', t):
+        x = " | ".join(felder(k))
+        link = re.search(r'property-title">\s*<a href="([^"]+/haus-[^"]*kaufen[^"]*)">(.*?)</a>', k, re.S)
+        if not link or PLZ not in x:
+            continue
+        wert = lambda feld: zahl(such(rf"{feld}: \| ([\d.,]+)", x))
+        liste.append(haus(html.unescape(link[1]), text(link[2]), preis=preis(such(r"Kaufpreis: \| ([^|]+)", x) or ""), wohnflaeche=wert(r"Wohnfläche ca\."),
+                          grundstueck=wert(r"Grundstück ca\."), zimmer=wert("Zimmer"), typ=text(such(r'property-subtitle">(.*?)</div>', k) or "").split(", ")[-1],
+                          ort=ort_in(x), bild=such(r'<img[^>]+src="(https://www\.fn-real-estate\.de/wp-content/[^"]+)"', k), anbieter=["FN Real Estate GmbH"]))
+    return liste
+
+
+def regio24(t):
+    liste = []
+    for k in _karten(r'(?=<article id="oid-)', t):
+        x, nummer = " | ".join(felder(k)), such(r'^<article id="oid-(\d+)"', k)
+        link = such(rf'(https://www\.regionalimmobilien24\.de/[a-z-]+/kaufen/[a-z-]+/{nummer}/)', k)
+        if not link or PLZ not in text(such(r'listentry-adress[^>]*>(.*?)</p>', k) or ""):
+            continue
+        firma = such(r'images/makler/[^>]+alt="([^"]+)"', k)
+        liste.append(haus(
+            link, text(such(r"<h2[^>]*>(.*?)</h2>", k) or ""), preis=preis(such(r"([\d.,]+ €) \| Kaufpreis", x) or ""), wohnflaeche=zahl(such(r"([\d.,]+) m² \| Wohnfläche", x)),
+            zimmer=zahl(such(r"\| ([\d.,]+) \| Räume", x)), ort=ort_in(x), anbieter=[html.unescape(firma)] if firma else [],
+            bild=such(rf'(https://bilder\.regionalimmobilien24\.de/get-file/img/images/immo/[^/"]+/{nummer}/[^"\s)]+\.(?:jpe?g|png|webp))', t)))
+    return liste
+
+
+def ohnemakler(t):
+    liste = []
+    for k in _karten(r'(?=<a\s[^<]*data-om-id="\d+")', t):
+        k = k.split("</a>")[0]
+        x = " | ".join(felder(k))
+        link = such(r'href="(/immobilie/\d+/)"', k)
+        if not link or PLZ not in x:
+            continue
+        flaechen = re.findall(r"\| ([\d.,]+)\s?m²", x)
+        liste.append(haus(
+            urljoin("https://www.ohne-makler.net", link), text(such(r"<h4[^>]*>(.*?)</h4>", k) or ""), preis=preis(x), ort=ort_in(x), zimmer=zahl(such(PLZ + r"[^|]+\| (\d+) \|", x)),
+            wohnflaeche=zahl(flaechen[0]) if flaechen else None, grundstueck=zahl(flaechen[1]) if len(flaechen) > 1 else None,
+            bild=html.unescape(such(r'<img[^>]+src="(https://media\.ohne-makler\.net/[^"]+)"', k) or "") or None))
+    return liste
+
+
+def engel(t):
+    m = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)</script>', t, re.S)
+    if not m:
+        raise ValueError("Datenblock nicht gefunden, Seitenaufbau geändert?")
+    liste = []
+    for abfrage in json.loads(m[1])["props"]["pageProps"]["dehydratedState"]["queries"]:
+        daten = abfrage["state"].get("data")
+        for e in (daten.get("listings") or [] if isinstance(daten, dict) else []):
+            e = e["listing"]
+            orte = [a["text"] for a in e.get("addressComponents") or []]
+            if e.get("propertyType") != "house" or e.get("propertyMarketingType") != "sale" or "Düben" not in " ".join(orte):
+                continue
+            wert = lambda d, feld: ((d or {}).get(feld) or {}).get("min")
+            fotos = e.get("uploadCareImageIds")
+            liste.append(haus(
+                f"https://www.engelvoelkers.com/de/de/exposes/{e['id']}", e["profile"]["title"], preis=wert(e.get("price"), "salesPrice"), wohnflaeche=wert(e.get("area"), "livingSurface"),
+                grundstueck=wert(e.get("area"), "plotSurface"), zimmer=wert(e, "rooms"), anbieter=[e.get("shopName") or "Engel & Völkers"],
+                bauzustand="PROJECTED" if e.get("isDevelopmentProject") or e.get("isDevelopmentUnit") else "",
+                bild=f"https://uploadcare.engelvoelkers.com/{fotos[0]}/-/resize/640x/" if fotos else None))
+    return liste
+
+
+# ---------- Exposés: liefern Baujahr, Grundstück und Heizung ----------
+_ENDE = re.compile(r"Durch das Absenden|Ähnliche Immobilien|Kontaktieren Sie uns bei Bedarf|Ich stimme der Verarbeitung|Bildergalerie")
+
+
 def details(url, t):
-    x = " | ".join(felder(t[t.find("<h1"):] if "<h1" in t else t))
-    jahr = such(r"Baujahr \| (\d{4})", x)
-    d = dict(baujahr=int(jahr) if jahr else None, grundstueck=zahl(such(r"Grundstück(?:sfläche)? \| ([\d.,]+) m²", x)),
-             wohnflaeche=zahl(such(r"Wohnfläche \| ([\d.,]+) m²", x)), haustyp=such(r"Haustyp \| ([^|]+)", x),
-             zustand=(such(r"Objektzustand \| ([^|]+)", x) or "").strip())
+    x = _ENDE.split(" | ".join(felder(t[t.find("<h1"):] if "<h1" in t else t)))[0]
+    jahr = such(r"(?<!Energiepass )Baujahr:?(?: \|)? (\d{4})", x)
+    d = dict(baujahr=int(jahr) if jahr else None, grundstueck=zahl(such(r"Grundstück(?:sfläche| ca\.)?:? \| ~?([\d.,]+) m²", x)),
+             wohnflaeche=zahl(such(r"Wohnfläche(?: ca\.)?:? \| ~?([\d.,]+) m²(?! (?:\| )?Grundst)", x)), haustyp=such(r"Haustyp \| ([^|]+)", x),
+             zustand=(such(r"(?:Objektz|\| Z)ustand:? \| ([^|]+)", x) or "").strip())
     if "kleinanzeigen.de" in url:
         volltext = text(such(r'id="viewad-description-text"[^>]*>(.*?)</p>', t) or "")
         d["beschreibung"] = volltext[:3000]
     else:
-        volltext = x.split("Bildergalerie")[0].replace(" | ", " ")
+        volltext = x.replace(" | ", " ")
     d = {k: (v.strip() if isinstance(v, str) else v) for k, v in d.items() if v and v != "No information"}
     return dict(d, heizung=heizung.erkennen(volltext))
 
@@ -255,10 +370,22 @@ _ZVG = {"ger_name": "", "order_by": "2", "land_abk": "sn", "ger_id": "0", "plz":
 QUELLEN = [
     dict(id="reichenbach", name="A. Reichenbach Immobilien", art="Makler vor Ort", leser=reichenbach, start="https://reichenbach-immobilien.de/immobilien/immobilienangebote.html",
          abrufe=["https://reichenbach-immobilien.de/immobilien/immobilienangebote.html"] + [f"https://reichenbach-immobilien.de/immobilien/immobilienangebote.html?page={n}" for n in (2, 3, 4)]),
+    dict(id="fn", name="FN Real Estate", art="Makler, Leipzig", leser=fn, leer_ok=True, start="https://www.fn-real-estate.de/immobilien/",
+         abrufe=["https://www.fn-real-estate.de/immobilien/"] + [f"https://www.fn-real-estate.de/immobilien/page/{n}/" for n in (2, 3, 4)]),
+    dict(id="prill", name="Prill Immobilien", art="Makler, Leipzig", leser=prill, leer_ok=True, start="https://www.prill-immobilienmakler-leipzig.de/alle-immobilienangebote.html",
+         abrufe=["https://www.prill-immobilienmakler-leipzig.de/alle-immobilienangebote.html"]),
+    dict(id="willuhn", name="Willuhn Immobilien", art="Makler, Leipzig", leser=willuhn, leer_ok=True, start="https://vvv-leipzig-immobilien.de/immobilienangebote-haeuser-wohnungen-zum-kauf/",
+         abrufe=["https://vvv-leipzig-immobilien.de/immobilienangebote-haeuser-wohnungen-zum-kauf/"]),
     dict(id="immowelt", name="Immowelt / Immonet", art="Portal", leser=immowelt, start=_IW.format(""),
          abrufe=[_IW.format(s) for s in ("", "einfamilienhaus/", "doppelhaus/", "bungalow/", "mehrfamilienhaus/", "renovierungsbeduerftig/", "mit-keller/")]),
     dict(id="kleinanzeigen", name="Kleinanzeigen", art="Portal", leser=kleinanzeigen, start="https://www.kleinanzeigen.de/s-haus-kaufen/bad-dueben/c208l3923",
          abrufe=["https://www.kleinanzeigen.de/s-haus-kaufen/bad-dueben/c208l3923"] + [f"https://www.kleinanzeigen.de/s-haus-kaufen/04849/seite:{n}/c208l3923" for n in (2, 3)]),
+    dict(id="ohnemakler", name="ohne-makler.net", art="Portal, Verkauf von privat", leser=ohnemakler, leer_ok=True, start="https://www.ohne-makler.net/immobilien/haus-kaufen/sachsen/bad-duben/",
+         abrufe=["https://www.ohne-makler.net/immobilien/haus-kaufen/sachsen/bad-duben/"]),
+    dict(id="engel", name="Engel & Völkers", art="Maklerkette", leser=engel, leer_ok=True, start="https://www.engelvoelkers.com/de/de/immobilien/res/kaufen/haus/sachsen/bad-dueben",
+         abrufe=["https://www.engelvoelkers.com/de/de/immobilien/res/kaufen/haus/sachsen/bad-dueben"]),
+    dict(id="regio24", name="Regionalimmobilien24", art="Portal", leser=regio24, leer_ok=True, start="https://www.regionalimmobilien24.de/nordsachsen/bad-dueben/kaufen/haus/",
+         abrufe=["https://www.regionalimmobilien24.de/nordsachsen/bad-dueben/kaufen/haus/"]),
     dict(id="immosuchmaschine", name="Immosuchmaschine", art="Sammelsuche, auch ImmoScout24", leser=immosuchmaschine, start="https://www.immosuchmaschine.de/g/04849-bad-dueben/haus-kaufen",
          abrufe=["https://www.immosuchmaschine.de/g/04849-bad-dueben/haus-kaufen", "https://www.immosuchmaschine.de/g/04849-bad-dueben/einfamilienhaus-kaufen"]),
     dict(id="trovit", name="Trovit", art="Sammelsuche, auch immobilien.de", leser=trovit, start="https://de.trovit.com/immobilien/haus-bad-d%C3%BCben",
@@ -274,13 +401,15 @@ QUELLEN = [
 ]
 RANG = {q["id"]: i for i, q in enumerate(QUELLEN)}
 
-# Diese Anbieter lehnen automatische Abrufe ab. Sie werden nicht umgangen, sondern verlinkt.
+# Lehnen automatische Abrufe ab oder haben keine lesbare Trefferliste. Sie werden nicht umgangen, sondern verlinkt.
 NUR_LINK = [
     ("ImmoScout24", "https://www.immobilienscout24.de/Suche/de/sachsen/nordsachsen-kreis/bad-dueben/haus-kaufen"),
     ("immobilien.de", "https://www.immobilien.de/"),
     ("Sparkassen-Immobilien", "https://immobilien.sparkasse.de/"),
-    ("ohne-makler.net", "https://www.ohne-makler.net/immobilien/haus-kaufen/sachsen/"),
-    ("Regionalimmobilien24", "https://www.regionalimmobilien24.de/"),
+    ("Busch Immobilien", "https://www.busch-immobilien-leipzig.de/"),
+    ("HausHirsch", "https://haushirsch.de/suche/"),
+    ("Estelle Immobilien", "https://estelle-immobilien.de/immobilien-angebote/"),
+    ("Heimat Makler", "https://www.heimat-makler.de/immobilien/"),
     ("Nestoria", "https://www.nestoria.de/haus/kaufen/bad-dueben"),
     ("Quoka", "https://www.quoka.de/immobilien/haus-kaufen/"),
     ("LVZ-Immo", "https://www.lvz-immo.de/"),

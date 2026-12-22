@@ -82,6 +82,45 @@ class Heizung(unittest.TestCase):
             self.assertEqual(heizung.erkennen(t), a, t)
 
 
+class Makler(unittest.TestCase):
+    """Kurze Ausschnitte im Aufbau der echten Trefferlisten."""
+
+    def test_fn(self):
+        karte = """<div class="property" role="listitem"><img src="https://www.fn-real-estate.de/wp-content/a.jpeg"><h3 class="property-title"> <a href="https://www.fn-real-estate.de/immobilien/{0}/">Haus mit Garten</a></h3>
+            <div class="property-subtitle"> 04849 {1}, Einfamilienhaus </div><div>Zimmer:</div><div>5</div><div>Wohn&shy;fläche&nbsp;ca.:</div><div>160&#8239;m²</div><div>Grund&shy;stück&nbsp;ca.:</div><div>860&#8239;m²</div><div>{2}:</div><div>145.000&#8239;EUR</div></div>"""
+        l = quellen.fn(karte.format("haus-efh-in-bad-dueben-kaufen-1", "Bad Düben", "Kaufpreis") + karte.format("haus-efh-mieten-2", "Bad Düben", "Miete") + karte.format("haus-dhh-kaufen-3", "Laußig", "Kaufpreis"))
+        self.assertEqual([(h["preis"], h["wohnflaeche"], h["grundstueck"], h["zimmer"], h["typ"], h["ort"]) for h in l],
+                         [(145000, 160, 860, 5, "Einfamilienhaus", "Bad Düben"), (145000, 160, 860, 5, "Einfamilienhaus", "Laußig")])
+        self.assertTrue(l[0]["bild"])
+
+    def test_willuhn(self):
+        karte = """<div class="item-listing-wrap x"><a>Zu {0}</a><h2 class="item-title"> <a href="https://vvv-leipzig-immobilien.de/property/a{1}/">Ruhe &amp; Wald</a> </h2><li>99.900€</li><address>04849 Bad Düben</address>
+            <span>Zimmer:</span> <span>1</span><span>40</span> <span>m²</span><li>{1}</li><a>Details</a></div>"""
+        l = quellen.willuhn(karte.format("Verkaufen", "Bungalow") + karte.format("Vermieten", "Bungalow") + karte.format("Verkaufen", "Erdgeschosswohnung"))
+        self.assertEqual([(h["titel"], h["preis"], h["wohnflaeche"], h["zimmer"], h["typ"]) for h in l], [("Ruhe & Wald", 99900, 40, 1, "Bungalow")])
+
+    def test_regio24(self):
+        karte = """<article id="oid-{0}"><h2 class="x">Haus am Park</h2><p class="listentry-adress y">{1} Laußig</p><i data-u="https://www.regionalimmobilien24.de/leipzig/kaufen/haus/{0}/"></i>
+            <div>150.000,00 €</div><div>Kaufpreis</div><div>112,86 m²</div><div>Wohnfläche</div><div>4</div><div>Räume</div></article>"""
+        l = quellen.regio24(karte.format("0995", "04849") + karte.format("0996", "04509"))
+        self.assertEqual([(h["preis"], h["wohnflaeche"], h["zimmer"], h["ort"]) for h in l], [(150000, 112.86, 4, "Laußig")])
+
+    def test_ohnemakler(self):
+        karte = """<a class="z" href="/immobilie/{0}/" data-om-id="{0}"><span>120.000 €</span><h4 class="q">Haus mit Hof</h4><span>{1}</span><span>6</span><span>120m²</span><span>464m²</span></a>"""
+        l = quellen.ohnemakler(karte.format(1, "04849 Bad Düben") + karte.format(2, "06901 Kemberg"))
+        self.assertEqual([(h["preis"], h["zimmer"], h["wohnflaeche"], h["grundstueck"]) for h in l], [(120000, 6, 120, 464)])
+
+    def test_leere_seite_faellt_auf(self):
+        for leser in (quellen.fn, quellen.willuhn, quellen.prill, quellen.regio24, quellen.ohnemakler, quellen.engel):
+            self.assertRaises(ValueError, leser, "<html><p>Wartungsarbeiten</p></html>")
+
+    def test_expose(self):
+        d = quellen.details("https://www.fn-real-estate.de/x", "<h1>Haus</h1><b>Grundstück ca.</b><i>860 m²</i><b>Wesentlicher Energieträger</b><i>Gas</i><b>Baujahr</b><i>1935</i><b>Baujahr lt. Energieausweis</b><i>1994</i>")
+        self.assertEqual((d["baujahr"], d["grundstueck"], d["heizung"]), (1935, 860, ["Gas"]))
+        d = quellen.details("https://www.regionalimmobilien24.de/x", "<h1>Haus</h1><b>Befeuerung</b><i>Befeuerung mit Oel</i><b>Energiepass Baujahr</b><i>1990</i>")
+        self.assertEqual((d.get("baujahr"), d["heizung"]), (None, ["Öl"]))
+
+
 class Robots(unittest.TestCase):
     R = "User-agent: *\nDisallow: */classified-search?*\nDisallow: /ad/\nAllow: /ad/ok$\n\nUser-agent: boese\nDisallow: /"
 
