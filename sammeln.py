@@ -1,0 +1,288 @@
+"""Holt alle Quellen, sortiert Neubau aus, führt Dubletten zusammen und schreibt docs/data/haeuser.json."""
+import gzip
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta, timezone
+from difflib import SequenceMatcher
+from pathlib import Path
+
+import bestand
+from quellen import NUR_LINK, QUELLEN, RANG, details
+from robots import erlaubt
+
+ZIEL = Path(__file__).parent / "docs" / "data" / "haeuser.json"
+KENNUNG = "Mozilla/5.0 (compatible; HausTicker/1.0)"
+PAUSE = 2.5            # Sekunden zwischen zwei Abrufen beim selben Anbieter
+MAX_DETAILS = 25       # neue Exposés je Lauf
+VERSCHWUNDEN_TAGE = 45 # so lange bleibt ein verschwundenes Haus sichtbar
+
+
+ZWISCHEN = os.environ.get("HAUSTICKER_ZWISCHENSPEICHER")
+
+
+class Gesperrt(Exception):
+    pass
+
+
+class Netz:
+    def __init__(self):
+        self.robots, self.zuletzt = {}, {}
+
+    def _roh(self, url, daten=None):
+        kopf = {"User-Agent": KENNUNG, "Accept-Language": "de-DE,de;q=0.9", "Accept": "text/html,*/*;q=0.8", "Accept-Encoding": "gzip"}
+        if daten:
+            daten = urllib.parse.urlencode(daten).encode()
+        with urllib.request.urlopen(urllib.request.Request(url, data=daten, headers=kopf), timeout=40) as a:
+            b = a.read()
+            if a.headers.get("Content-Encoding") == "gzip":
+                b = gzip.decompress(b)
+            zs = a.headers.get_content_charset() or "utf-8"
+            return b.decode(zs, "replace")
+
+    def holen(self, url, daten=None):
+        if ZWISCHEN:  # nur für die Entwicklung: Seiten einmal holen, danach von der Platte lesen
+            datei = Path(ZWISCHEN) / (hashlib.sha1(url.encode()).hexdigest() + ".html")
+            if datei.exists():
+                return datei.read_text("utf-8")
+            seite = self._holen(url, daten)
+            datei.write_text(seite, "utf-8")
+            return seite
+        return self._holen(url, daten)
+
+    def _holen(self, url, daten=None):
+        t = urllib.parse.urlsplit(url)
+        wirt = f"{t.scheme}://{t.netloc}"
+        if wirt not in self.robots:
+            try:
+                self.robots[wirt] = self._roh(wirt + "/robots.txt")
+            except urllib.error.HTTPError as f:
+                if f.code in (401, 403) or f.code >= 500:
+                    raise Gesperrt(f"robots.txt nicht zugänglich ({f.code})")
+                self.robots[wirt] = ""
+        if not erlaubt(self.robots[wirt], url):
+            raise Gesperrt("laut robots.txt nicht erlaubt")
+        warten = PAUSE - (time.monotonic() - self.zuletzt.get(wirt, -99))
+        if warten > 0:
+            time.sleep(warten)
+        try:
+            return self._roh(url, daten)
+        except urllib.error.HTTPError as f:
+            if f.code in (401, 403, 429):
+                raise Gesperrt(f"Anbieter lehnt den Abruf ab ({f.code})")
+            raise
+        finally:
+            self.zuletzt[wirt] = time.monotonic()
+
+
+# ---------- Dubletten ----------
+def _nah(a, b, anteil, fest=0):
+    return a and b and abs(a - b) <= max(fest, anteil * max(a, b))
+
+
+def _titel(h):
+    return re.sub(r"ab mtl.*|[^a-zäöüß0-9 ]", "", (h["titel"] or "").lower()).strip()
+
+
+def gleich(a, b):
+    if a["url"] == b["url"]:
+        return True
+    fl, gr, pr = (_nah(a["wohnflaeche"], b["wohnflaeche"], .01, 1), _nah(a["grundstueck"], b["grundstueck"], .01, 1), _nah(a["preis"], b["preis"], .005))
+    if a["wohnflaeche"] and b["wohnflaeche"] and not fl:
+        return False
+    ta, tb = _titel(a), _titel(b)
+    aehnlich = bool(ta and tb) and SequenceMatcher(None, ta, tb).ratio() > .72
+    zi = not (a["zimmer"] and b["zimmer"]) or a["zimmer"] == b["zimmer"]
+    if fl and pr:
+        return True
+    # wortgleiche, ausreichend lange Überschrift und kein Widerspruch beim Preis
+    if ta == tb and len(ta) > 25 and (pr or not (a["preis"] and b["preis"])):
+        return True
+    if fl and gr and (zi or aehnlich):
+        return True
+    return aehnlich and (pr or fl) and not (a["preis"] and b["preis"] and not _nah(a["preis"], b["preis"], .25))
+
+
+def zusammenfuehren(treffer):
+    gruppen = []
+    for h in sorted(treffer, key=lambda h: RANG[h["quelle"]]):
+        passend = [g for g in gruppen if any(gleich(h, x) for x in g)]
+        if passend:
+            passend[0].append(h)
+            for g in passend[1:]:
+                passend[0].extend(g)
+                gruppen.remove(g)
+        else:
+            gruppen.append([h])
+    ergebnis = []
+    for g in gruppen:
+        g.sort(key=lambda h: RANG[h["quelle"]])
+        e = dict(g[0])
+        for feld in ("preis", "wohnflaeche", "grundstueck", "zimmer", "bauzustand", "energieklasse", "typ", "versteigerung", "zustand"):
+            e[feld] = next((h.get(feld) for h in g if h.get(feld)), None)
+        belegt = next((h["baujahr"] for h in g if h.get("baujahr_belegt")), None)
+        e["baujahr"] = belegt or next((h["baujahr"] for h in g if h["baujahr"]), None)
+        e["baujahr_belegt"] = bool(belegt)
+        e["titel"] = next((h["titel"] for h in g if not re.match(r"haus (zum kaufen|- \d)", h["titel"], re.I)), g[0]["titel"])
+        e["text"] = " . ".join(dict.fromkeys(f"{h['titel']} {h['text']} {h.get('beschreibung', '')}" for h in g))
+        firmen = {}
+        for h in g:
+            for f in h["anbieter"]:
+                firmen.setdefault(re.sub(r"[^a-z]", "", f.lower())[:11], f)
+        e["anbieter"] = list(firmen.values())
+        e["eingestellt"] = min((h["eingestellt"] for h in g if h["eingestellt"]), default=None)
+        links = {}
+        for h in g:
+            links.setdefault(h["quelle"], h["url"])
+        e["links"] = [dict(quelle=q, url=u) for q, u in links.items()]
+        e["alle_urls"] = sorted({h["url"] for h in g})
+        ergebnis.append(e)
+    return ergebnis
+
+
+# ---------- Ablauf ----------
+def quelle_lesen(netz, q):
+    s = dict(id=q["id"], name=q["name"], art=q["art"], start=q["start"], ok=False, anzahl=0, hinweis="")
+    gefunden, fehler = {}, []
+    for nummer, abruf in enumerate(q["abrufe"]):
+        url, daten = abruf if isinstance(abruf, tuple) else (abruf, None)
+        try:
+            neu = {h["url"]: h for h in q["leser"](netz.holen(url, daten))}
+            s["ok"] = True
+            if not neu and nummer and q["id"] == "kleinanzeigen":
+                break  # letzte Seite erreicht
+            for u, h in neu.items():
+                gefunden.setdefault(u, h)
+        except Exception as f:  # eine kaputte Quelle darf den Ticker nicht anhalten
+            fehler.append(str(f) or type(f).__name__)
+            if isinstance(f, Gesperrt):
+                break
+    s["anzahl"] = len(gefunden)
+    if fehler:
+        s["hinweis"] = fehler[0][:140]
+    elif not gefunden and not q.get("leer_ok"):
+        s["ok"], s["hinweis"] = False, "keine Treffer gelesen, Seitenaufbau vielleicht geändert"
+    s["vollstaendig"] = s["ok"] and not fehler
+    for h in gefunden.values():
+        h["quelle"] = q["id"]
+        h["baujahr"] = h["baujahr"] or bestand.baujahr_aus_text(f"{h['titel']} {h['text']}")
+    return list(gefunden.values()), s
+
+
+def abrufen(netz):
+    """Verschiedene Anbieter gleichzeitig, beim selben Anbieter nacheinander und mit Pause."""
+    with ThreadPoolExecutor(len(QUELLEN)) as pool:
+        ergebnisse = list(pool.map(lambda q: quelle_lesen(netz, q), QUELLEN))
+    for _, s in ergebnisse:
+        print(f"{'ok ' if s['ok'] else 'AUS'} {s['name']:30} {s['anzahl']:3}  {s['hinweis']}")
+    return [h for t, _ in ergebnisse for h in t], [s for _, s in ergebnisse]
+
+
+def exposes_ergaenzen(netz, treffer, speicher):
+    """Baujahr und Grundstück aus Exposés nachladen: nur wo erlaubt, nur einmal je Anzeige, nicht für erkannten Neubau."""
+    def laden(quelle):
+        offen = [h for h in treffer if h["quelle"] == quelle and h["url"] not in speicher and bestand.einordnen(h)[0] != "neubau"]
+        for h in offen[:MAX_DETAILS]:
+            try:
+                speicher[h["url"]] = details(h["url"], netz.holen(h["url"]))
+            except Gesperrt as f:
+                print("    Exposés gesperrt:", quelle, f)
+                break
+            except Exception as f:
+                print("    Exposé nicht lesbar:", h["url"][:90], f)
+        return min(len(offen), MAX_DETAILS)
+
+    quellen = ("reichenbach", "kleinanzeigen")
+    with ThreadPoolExecutor(len(quellen)) as pool:
+        print(f"    {sum(pool.map(laden, quellen))} neue Exposés gelesen")
+    for h in treffer:
+        d = speicher.get(h["url"])
+        if not d:
+            continue
+        h["baujahr_belegt"] = bool(d.get("baujahr"))
+        h["baujahr"] = d.get("baujahr") or h["baujahr"] or d.get("baujahr_text") or bestand.baujahr_aus_text(d.get("beschreibung"))
+        h["grundstueck"] = h["grundstueck"] or d.get("grundstueck")
+        h["wohnflaeche"] = h["wohnflaeche"] or d.get("wohnflaeche")
+        h["typ"] = h["typ"] or d.get("haustyp") or ""
+        h["zustand"] = d.get("zustand")
+        h["beschreibung"] = d.get("beschreibung", "")
+
+
+def fortschreiben(gruppen, alt, stand, jetzt):
+    """Mit dem letzten Stand abgleichen: Entdeckungsdatum, Preisverlauf, verschwundene Häuser."""
+    heute = jetzt[:10]
+    erstlauf = not alt.get("haeuser")
+    bekannt = {u: h for h in alt.get("haeuser", []) for u in h["alle_urls"]}
+    benutzt, liste = set(), []
+    for g in gruppen:
+        vor = next((bekannt[u] for u in g["alle_urls"] if u in bekannt and bekannt[u]["id"] not in benutzt), None)
+        if vor:
+            benutzt.add(vor["id"])
+        status, grund = bestand.einordnen(g)
+        h = dict(
+            id=vor["id"] if vor else hashlib.sha1(g["alle_urls"][0].encode()).hexdigest()[:10],
+            titel=re.sub(r"[\s!–-]*\bab mtl\..*", "", g["titel"], flags=re.I).strip(), art=bestand.art(g), status=status, grund=grund, preis=g["preis"], wohnflaeche=g["wohnflaeche"],
+            grundstueck=g["grundstueck"], zimmer=g["zimmer"], baujahr=g["baujahr"] if status == "bestand" else None, energieklasse=g["energieklasse"] or None,
+            zustand=g.get("zustand"), versteigerung=g.get("versteigerung"), plz=g["plz"], ort=g["ort"], anbieter=[re.split(r" - | in Vertretung| Inh\. ", f)[0].strip() for f in g["anbieter"]], links=g["links"],
+            alle_urls=sorted(set(g["alle_urls"]) | set(vor["alle_urls"] if vor else [])),
+            eingestellt=min((d for d in (g["eingestellt"], vor and vor["eingestellt"]) if d), default=None),
+            entdeckt=vor["entdeckt"] if vor else (None if erstlauf else jetzt), zuletzt=jetzt, weg=None,
+            preise=list(vor["preise"]) if vor else [])
+        if h["preis"] and (not h["preise"] or h["preise"][-1]["preis"] != h["preis"]):
+            h["preise"].append(dict(datum=heute, preis=h["preis"]))
+        liste.append(h)
+    voll = {s["id"] for s in stand if s["vollstaendig"]}
+    grenze = (date.fromisoformat(heute) - timedelta(days=VERSCHWUNDEN_TAGE)).isoformat()
+    for h in alt.get("haeuser", []):
+        if h["id"] in benutzt:
+            continue
+        # nur dann "weg", wenn alle Quellen dieses Hauses diesmal sauber gelesen wurden
+        if not h["weg"] and all(l["quelle"] in voll for l in h["links"]):
+            h["weg"] = heute
+        if not h["weg"] or (h["status"] == "bestand" and h["weg"] >= grenze):
+            liste.append(h)
+    liste.sort(key=lambda h: (h["eingestellt"] or (h["entdeckt"] or "")[:10] or "0", h["id"]), reverse=True)
+    return liste
+
+
+def main():
+    jetzt = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    alt = json.loads(ZIEL.read_text("utf-8")) if ZIEL.exists() else {}
+    speicher_datei = ZIEL.with_name("exposes.json")
+    speicher = json.loads(speicher_datei.read_text("utf-8")) if speicher_datei.exists() else {}
+    netz = Netz()
+    treffer, stand = abrufen(netz)
+    if not treffer:
+        print("Keine einzige Quelle lieferte Daten, der alte Stand bleibt.")
+        return 1
+    exposes_ergaenzen(netz, treffer, speicher)
+    # letzten Erfolg je Quelle merken
+    frueher = {s["id"]: s for s in alt.get("quellen", [])}
+    for s in stand:
+        s["letzter_erfolg"] = jetzt if s["ok"] else frueher.get(s["id"], {}).get("letzter_erfolg")
+    haeuser = fortschreiben(zusammenfuehren(treffer), alt, stand, jetzt)
+    aktuell = {u for h in haeuser for u in h["alle_urls"]}
+    # Beschreibungstexte werden nicht veröffentlicht, nur das daraus gelesene Baujahr
+    for d in speicher.values():
+        jahr = bestand.baujahr_aus_text(d.pop("beschreibung", None))
+        if jahr and not d.get("baujahr"):
+            d["baujahr_text"] = jahr
+    speicher = {u: d for u, d in speicher.items() if u in aktuell}
+    ZIEL.parent.mkdir(parents=True, exist_ok=True)
+    ZIEL.write_text(json.dumps(dict(stand=jetzt, ort="Bad Düben", plz="04849", quellen=stand,
+        nur_link=[dict(name=n, url=u) for n, u in NUR_LINK], haeuser=haeuser), ensure_ascii=False, indent=1), "utf-8", newline="\n")
+    speicher_datei.write_text(json.dumps(speicher, ensure_ascii=False, indent=1), "utf-8", newline="\n")
+    n = lambda s: sum(h["status"] == s and not h["weg"] for h in haeuser)
+    print(f"{len(treffer)} Anzeigen -> {len(haeuser)} Häuser: {n('bestand')} Bestand, {n('unklar')} unklar, {n('neubau')} Neubau aussortiert")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

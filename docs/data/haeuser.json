@@ -1,0 +1,4106 @@
+{
+ "stand": "2026-12-22T16:19:05+00:00",
+ "ort": "Bad Düben",
+ "plz": "04849",
+ "quellen": [
+  {
+   "id": "reichenbach",
+   "name": "A. Reichenbach Immobilien",
+   "art": "Makler vor Ort",
+   "start": "https://reichenbach-immobilien.de/immobilien/immobilienangebote.html",
+   "ok": true,
+   "anzahl": 9,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-22T16:19:05+00:00"
+  },
+  {
+   "id": "immowelt",
+   "name": "Immowelt / Immonet",
+   "art": "Portal",
+   "start": "https://www.immowelt.de/suche/kaufen/haus/sachsen/bad-duben-04849/ad08de10201",
+   "ok": true,
+   "anzahl": 63,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-22T16:19:05+00:00"
+  },
+  {
+   "id": "kleinanzeigen",
+   "name": "Kleinanzeigen",
+   "art": "Portal",
+   "start": "https://www.kleinanzeigen.de/s-haus-kaufen/bad-dueben/c208l3923",
+   "ok": true,
+   "anzahl": 52,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-22T16:19:05+00:00"
+  },
+  {
+   "id": "immosuchmaschine",
+   "name": "Immosuchmaschine",
+   "art": "Sammelsuche, auch ImmoScout24",
+   "start": "https://www.immosuchmaschine.de/g/04849-bad-dueben/haus-kaufen",
+   "ok": true,
+   "anzahl": 18,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-22T16:19:05+00:00"
+  },
+  {
+   "id": "trovit",
+   "name": "Trovit",
+   "art": "Sammelsuche, auch immobilien.de",
+   "start": "https://de.trovit.com/immobilien/haus-bad-d%C3%BCben",
+   "ok": true,
+   "anzahl": 15,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-22T16:19:05+00:00"
+  },
+  {
+   "id": "markt",
+   "name": "markt.de",
+   "art": "Portal",
+   "start": "https://www.markt.de/bad-dueben/immobilien/kaufen/haeuser/",
+   "ok": true,
+   "anzahl": 20,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-22T16:19:05+00:00"
+  },
+  {
+   "id": "1a",
+   "name": "1A-Immobilienmarkt",
+   "art": "Portal",
+   "start": "https://www.1a-immobilienmarkt.de/suchen/bad-dueben/haus-kaufen.html",
+   "ok": true,
+   "anzahl": 10,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-22T16:19:05+00:00"
+  },
+  {
+   "id": "zvg",
+   "name": "ZVG-Portal der Justiz",
+   "art": "Zwangsversteigerungen",
+   "start": "https://www.zvg-portal.de/index.php?button=Termine%20suchen",
+   "ok": true,
+   "anzahl": 0,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-22T16:19:05+00:00"
+  },
+  {
+   "id": "kip",
+   "name": "Kommunales Immobilienportal",
+   "art": "Stadt Bad Düben",
+   "start": "https://www.kip.net/sachsen/bad-dueben",
+   "ok": true,
+   "anzahl": 0,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-22T16:19:05+00:00"
+  }
+ ],
+ "nur_link": [
+  {
+   "name": "ImmoScout24",
+   "url": "https://www.immobilienscout24.de/Suche/de/sachsen/nordsachsen-kreis/bad-dueben/haus-kaufen"
+  },
+  {
+   "name": "immobilien.de",
+   "url": "https://www.immobilien.de/"
+  },
+  {
+   "name": "Sparkassen-Immobilien",
+   "url": "https://immobilien.sparkasse.de/"
+  },
+  {
+   "name": "ohne-makler.net",
+   "url": "https://www.ohne-makler.net/immobilien/haus-kaufen/sachsen/"
+  },
+  {
+   "name": "Regionalimmobilien24",
+   "url": "https://www.regionalimmobilien24.de/"
+  },
+  {
+   "name": "Nestoria",
+   "url": "https://www.nestoria.de/haus/kaufen/bad-dueben"
+  },
+  {
+   "name": "Quoka",
+   "url": "https://www.quoka.de/immobilien/haus-kaufen/"
+  },
+  {
+   "name": "LVZ-Immo",
+   "url": "https://www.lvz-immo.de/"
+  }
+ ],
+ "haeuser": [
+  {
+   "id": "d66934c80f",
+   "titel": "Bebautes Grundstück im Aussenbereich",
+   "art": "Einfamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1949",
+   "preis": 90000,
+   "wohnflaeche": 100,
+   "grundstueck": 13239,
+   "zimmer": 4,
+   "baujahr": 1949,
+   "energieklasse": "H",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "LBS NordOst AG Immobilienpartner der Sparkasse Leipzig"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/0a3ee450-1024-4fb0-aaa4-27ab5dae4f99"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/bebautes-grundstueck-im-aussenbereich/3601517604-208-3923"
+    },
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/61034629"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/bebautes-grundstueck-im-aussenbereich/a/26cc024e/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/61034629",
+    "https://www.immowelt.de/expose/0a3ee450-1024-4fb0-aaa4-27ab5dae4f99",
+    "https://www.kleinanzeigen.de/s-anzeige/bebautes-grundstueck-im-aussenbereich/3601517604-208-3923",
+    "https://www.markt.de/bebautes-grundstueck-im-aussenbereich/a/26cc024e/"
+   ],
+   "eingestellt": "2026-12-17",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 90000
+    }
+   ]
+  },
+  {
+   "id": "803f533bc5",
+   "titel": "Freistehendes EFH, 4 Zimmer, ca. 112 m² Wohnfläche und 1.580 m² Grundstück",
+   "art": "Einfamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1990",
+   "preis": 150000,
+   "wohnflaeche": 112.86,
+   "grundstueck": 1580,
+   "zimmer": 4,
+   "baujahr": 1990,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/freistehendes-efh-4-zimmer-ca-112-m-wohnflaeche-und-1-580-m-grundstueck/3601460238-208-3923"
+    },
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.regionalimmobilien24.de/immobilien/expose/?id=116942545"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/freistehendes-efh-4-zimmer-ca-112-m-wohnflaeche-und-1-580-m-grundstueck/3601460238-208-3923",
+    "https://www.regionalimmobilien24.de/immobilien/expose/?id=116942545"
+   ],
+   "eingestellt": "2026-12-17",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 150000
+    }
+   ]
+  },
+  {
+   "id": "cfbfdc8fe0",
+   "titel": "Mehrgenerationenhaus in Wellaune: Ihr Traum vom Leben mit viel Platz und Garten",
+   "art": "Mehrfamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1932",
+   "preis": 185000,
+   "wohnflaeche": 210,
+   "grundstueck": 1187.25,
+   "zimmer": 10,
+   "baujahr": 1932,
+   "energieklasse": "F",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "McMakler GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/6c03a51a-9e3e-4bf3-84da-a3567a576067"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/mehrgenerationenhaus-in-wellaune-ihr-traum-vom-leben-mit-viel-platz-und-garten/3536011655-208-3923"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-4560004797501946804"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/mehrgenerationenhaus-in-wellaune-ihr-traum-vom-leben-mit-viel-platz-und-garten/a/8f73fbdf/"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-4560004797501946804",
+    "https://www.immowelt.de/expose/6c03a51a-9e3e-4bf3-84da-a3567a576067",
+    "https://www.kleinanzeigen.de/s-anzeige/mehrgenerationenhaus-in-wellaune-ihr-traum-vom-leben-mit-viel-platz-und-garten/3536011655-208-3923",
+    "https://www.markt.de/mehrgenerationenhaus-in-wellaune-ihr-traum-vom-leben-mit-viel-platz-und-garten/a/8f73fbdf/"
+   ],
+   "eingestellt": "2026-12-16",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 185000
+    }
+   ]
+  },
+  {
+   "id": "ce3e163ecc",
+   "titel": "Die schönste Überraschung liegt manchmal nebenan.",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "krummer Katalogpreis, kein Baujahr genannt",
+   "preis": 497200,
+   "wohnflaeche": 147,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/61027386"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/61027386"
+   ],
+   "eingestellt": "2026-12-16",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 497200
+    }
+   ]
+  },
+  {
+   "id": "a193f640f4",
+   "titel": "Nicht mitten im Trubel. Sondern mitten im Leben.",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "krummer Katalogpreis, kein Baujahr genannt",
+   "preis": 415740,
+   "wohnflaeche": 131,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/61027385"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/61027385"
+   ],
+   "eingestellt": "2026-12-16",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 415740
+    }
+   ]
+  },
+  {
+   "id": "4f3e3cfbb8",
+   "titel": "Ein- bzw. Zweifamilienhaus in bevorzugter Wohnlage mit herrlichem Ausblick zu verkaufen!",
+   "art": "Zweifamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1936",
+   "preis": 150000,
+   "wohnflaeche": 125,
+   "grundstueck": 1400,
+   "zimmer": 7,
+   "baujahr": 1936,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "A. Reichenbach Immobilien"
+   ],
+   "links": [
+    {
+     "quelle": "reichenbach",
+     "url": "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=ein-bzw-zweifamilienhaus-in-bevorzugter-wohnlage-mit-herrlichem-ausblick-zu-verkaufen-04849"
+    },
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/d3536f31-ab7d-45dd-8be2-ba52fc34f22d"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ein-bzw-zweifamilienhaus-in-bevorzugter-wohnlage-mit-herrlichem-ausblick-und-grosszuegigem-grundstueck-zu-verkaufen-/3601612772-208-3923"
+    },
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/61035490"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/ein-bzw-zweifamilienhaus-in-bevorzugter-wohnlage-mit-herrlichem-ausblick-und-grosszuegigem/a/7f905dc7/"
+    }
+   ],
+   "alle_urls": [
+    "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=ein-bzw-zweifamilienhaus-in-bevorzugter-wohnlage-mit-herrlichem-ausblick-zu-verkaufen-04849",
+    "https://www.immosuchmaschine.de/expose/61035490",
+    "https://www.immowelt.de/expose/d3536f31-ab7d-45dd-8be2-ba52fc34f22d",
+    "https://www.kleinanzeigen.de/s-anzeige/ein-bzw-zweifamilienhaus-in-bevorzugter-wohnlage-mit-herrlichem-ausblick-und-grosszuegigem-grundstueck-zu-verkaufen-/3601612772-208-3923",
+    "https://www.markt.de/ein-bzw-zweifamilienhaus-in-bevorzugter-wohnlage-mit-herrlichem-ausblick-und-grosszuegigem/a/7f905dc7/"
+   ],
+   "eingestellt": "2026-12-16",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 150000
+    }
+   ]
+  },
+  {
+   "id": "ff46baa6e7",
+   "titel": "Hier beginnt Ihre Familiengeschichte.",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "krummer Katalogpreis, kein Baujahr genannt",
+   "preis": 423180,
+   "wohnflaeche": 141,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/61010722"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/61010722"
+   ],
+   "eingestellt": "2026-12-15",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 423180
+    }
+   ]
+  },
+  {
+   "id": "d6a3c9cdfa",
+   "titel": "Wohnen, wie du es dir wünschst! - Stadtvilla von LivingHaus inkl. Grundstück",
+   "art": "Villa",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 572064,
+   "wohnflaeche": 167,
+   "grundstueck": 2355,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": "A+",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Living Fertighaus GmbH Vertriebsbüro"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/09ab31d2-925d-462e-9644-2123e63366e6"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/wohnen-wie-du-es-dir-wuenschst-stadtvilla-von-livinghaus-inkl-grundstueck/3599930629-208-3923"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/wohnen-wie-du-es-dir-wuenschst-stadtvilla-von-livinghaus-inkl-grundstueck/a/722de86e/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/09ab31d2-925d-462e-9644-2123e63366e6",
+    "https://www.kleinanzeigen.de/s-anzeige/wohnen-wie-du-es-dir-wuenschst-stadtvilla-von-livinghaus-inkl-grundstueck/3599930629-208-3923",
+    "https://www.markt.de/wohnen-wie-du-es-dir-wuenschst-stadtvilla-von-livinghaus-inkl-grundstueck/a/722de86e/"
+   ],
+   "eingestellt": "2026-12-15",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 572064
+    }
+   ]
+  },
+  {
+   "id": "2dffac4f98",
+   "titel": "Endlich mehr Platz für das Leben.",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 596448,
+   "wohnflaeche": 154,
+   "grundstueck": 854,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": "A+",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Living Fertighaus GmbH Vertriebsbüro"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/9f24f74c-9450-4ac4-a582-6e684b839351"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/endlich-mehr-platz-fuer-das-leben-/3599930651-208-3923"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/endlich-mehr-platz-fuer-das-leben/a/15be9c37/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/9f24f74c-9450-4ac4-a582-6e684b839351",
+    "https://www.kleinanzeigen.de/s-anzeige/endlich-mehr-platz-fuer-das-leben-/3599930651-208-3923",
+    "https://www.markt.de/endlich-mehr-platz-fuer-das-leben/a/15be9c37/"
+   ],
+   "eingestellt": "2026-12-15",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 596448
+    }
+   ]
+  },
+  {
+   "id": "c0095139d5",
+   "titel": "Moderne City Villa 6 - Ihr neues Stadthaus mit großzügigem Wohnkonzept",
+   "art": "Villa",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 450000,
+   "wohnflaeche": 166.76,
+   "grundstueck": 610,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "allkauf haus"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/a5e9c8bc-3ef9-4232-a01f-d3f19a4fdded"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/moderne-city-villa-6-ihr-neues-stadthaus-mit-grosszuegigem-wohnkonzept/3599732448-208-3923"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-3040004790503448898"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/moderne-city-villa-6-ihr-neues-stadthaus-mit-grosszuegigem-wohnkonzept/a/6b2db36f/"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-3040004790503448898",
+    "https://www.immowelt.de/expose/a5e9c8bc-3ef9-4232-a01f-d3f19a4fdded",
+    "https://www.kleinanzeigen.de/s-anzeige/moderne-city-villa-6-ihr-neues-stadthaus-mit-grosszuegigem-wohnkonzept/3599732448-208-3923",
+    "https://www.markt.de/moderne-city-villa-6-ihr-neues-stadthaus-mit-grosszuegigem-wohnkonzept/a/6b2db36f/"
+   ],
+   "eingestellt": "2026-12-14",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 450000
+    }
+   ]
+  },
+  {
+   "id": "88b08d8e1e",
+   "titel": "Himmlische Ruhe in der Dübener Heide: Idyllisches Wochenendhaus auf großem Grundstück",
+   "art": "Wochenendhaus",
+   "status": "bestand",
+   "grund": "Sanierung/Modernisierung im Text",
+   "preis": 99900,
+   "wohnflaeche": 40,
+   "grundstueck": 2061,
+   "zimmer": 1,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Willuhn Immobilien e.K."
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/eff37c12-4b02-4343-879d-53d8112a724c"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/himmlische-ruhe-in-der-duebener-heide-idyllisches-wochenendhaus-auf-grossem-grundstueck/3593087972-208-3923"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/himmlische-ruhe-in-der-duebener-heide-idyllisches-wochenendhaus-auf-grossem-grundstueck/a/a87dfef4/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/eff37c12-4b02-4343-879d-53d8112a724c",
+    "https://www.kleinanzeigen.de/s-anzeige/himmlische-ruhe-in-der-duebener-heide-idyllisches-wochenendhaus-auf-grossem-grundstueck/3593087972-208-3923",
+    "https://www.markt.de/himmlische-ruhe-in-der-duebener-heide-idyllisches-wochenendhaus-auf-grossem-grundstueck/a/a87dfef4/"
+   ],
+   "eingestellt": "2026-12-07",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 99900
+    }
+   ]
+  },
+  {
+   "id": "de1bbf7915",
+   "titel": "Stil beginnt bereits vor der Haustür",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "krummer Katalogpreis, kein Baujahr genannt",
+   "preis": 621340,
+   "wohnflaeche": 215,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/60846077"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/60846077"
+   ],
+   "eingestellt": "2026-12-04",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 621340
+    }
+   ]
+  },
+  {
+   "id": "87a7e33ad2",
+   "titel": "Ihr neues Kapitel beginnt genau hier",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "krummer Katalogpreis, kein Baujahr genannt",
+   "preis": 487340,
+   "wohnflaeche": 154,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/60846076"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/60846076"
+   ],
+   "eingestellt": "2026-12-04",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 487340
+    }
+   ]
+  },
+  {
+   "id": "471a382547",
+   "titel": "Ankommen. Durchatmen. Zuhause sein.",
+   "art": "Einfamilienhaus",
+   "status": "unklar",
+   "grund": "kein Baujahr und keine eindeutigen Angaben",
+   "preis": 532500,
+   "wohnflaeche": 189,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/60846097"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/60846097"
+   ],
+   "eingestellt": "2026-12-04",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 532500
+    }
+   ]
+  },
+  {
+   "id": "e24353fa81",
+   "titel": "Ihr individuelles Einfamilienhaus in Bad Düben - maßgeschneidert und flexibel projektiert",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 299750,
+   "wohnflaeche": 123.94,
+   "grundstueck": 540,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04838",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "allkauf haus"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/8156a33f-62a4-46c7-ac26-65aa8da84bf4"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/8156a33f-62a4-46c7-ac26-65aa8da84bf4"
+   ],
+   "eingestellt": "2026-12-01",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 299750
+    }
+   ]
+  },
+  {
+   "id": "caefe496e6",
+   "titel": "Eleganz in Struktur: Ihr Traumhaus für hohe Ansprüche wartet!",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 459117,
+   "wohnflaeche": 131,
+   "grundstueck": 711,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Schwabenhaus Leipzig"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/03303508-583c-4619-ad41-bea07867a505"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/eleganz-in-struktur-ihr-traumhaus-fuer-hohe-ansprueche-wartet/a/331b3590/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/03303508-583c-4619-ad41-bea07867a505",
+    "https://www.markt.de/eleganz-in-struktur-ihr-traumhaus-fuer-hohe-ansprueche-wartet/a/331b3590/"
+   ],
+   "eingestellt": "2026-11-28",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 459117
+    }
+   ]
+  },
+  {
+   "id": "b79f2cee91",
+   "titel": "Innovative Bautechnik - Zukunftssicher wohnen",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 428376,
+   "wohnflaeche": 154,
+   "grundstueck": 711,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Schwabenhaus Leipzig"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/4dcd2ed6-e284-4448-8b7c-f8e70bb3ce9c"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/innovative-bautechnik-zukunftssicher-wohnen/a/56dee6e0/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/4dcd2ed6-e284-4448-8b7c-f8e70bb3ce9c",
+    "https://www.markt.de/innovative-bautechnik-zukunftssicher-wohnen/a/56dee6e0/"
+   ],
+   "eingestellt": "2026-11-28",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 428376
+    }
+   ]
+  },
+  {
+   "id": "3cf21608ab",
+   "titel": "Großzügiges Reihenhaus in Bad Düben zu verkaufen - Sanierungsbedarf und viel Platz für neue Ideen",
+   "art": "Reihenhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1870",
+   "preis": 67000,
+   "wohnflaeche": 210,
+   "grundstueck": 393,
+   "zimmer": 10,
+   "baujahr": 1870,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Busch Immobilien GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/f861f308-3c49-4501-923b-b90f115e5d5f"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-reihenhaus-in-bad-dueben-zu-verkaufen-sanierungsbedarf-und-viel-platz-fuer-neue-ideen/3583773954-208-3923"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-7810003795860256878"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/grosszuegiges-reihenhaus-in-bad-dueben-zu-verkaufen-sanierungsbedarf-und-viel-platz-fuer-neue-ideen/a/d4e00a8f/"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-7810003795860256878",
+    "https://www.immowelt.de/expose/f861f308-3c49-4501-923b-b90f115e5d5f",
+    "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-reihenhaus-in-bad-dueben-zu-verkaufen-sanierungsbedarf-und-viel-platz-fuer-neue-ideen/3583773954-208-3923",
+    "https://www.markt.de/grosszuegiges-reihenhaus-in-bad-dueben-zu-verkaufen-sanierungsbedarf-und-viel-platz-fuer-neue-ideen/a/d4e00a8f/"
+   ],
+   "eingestellt": "2026-11-27",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 67000
+    }
+   ]
+  },
+  {
+   "id": "cbe2b1694c",
+   "titel": "Geborgenheit trifft modernes Design (inkl. PV-Anlage)",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 355000,
+   "wohnflaeche": 135,
+   "grundstueck": 435,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "massa haus"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/f79a5930-e921-46a1-b4e1-18ac0d3e14c3"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/geborgenheit-trifft-modernes-design-inkl-pv-anlage-/3505721531-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/f79a5930-e921-46a1-b4e1-18ac0d3e14c3",
+    "https://www.kleinanzeigen.de/s-anzeige/einziehen-und-wohlfuehlen-modernes-zuhause-mit-a-energieeffizienz/3573399210-208-3923",
+    "https://www.kleinanzeigen.de/s-anzeige/geborgenheit-trifft-modernes-design-inkl-pv-anlage-/3505721531-208-3923",
+    "https://www.kleinanzeigen.de/s-anzeige/geborgenheit-trifft-modernes-design-inkl-pv-anlage-/3575792404-208-3923"
+   ],
+   "eingestellt": "2026-11-18",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 355000
+    }
+   ]
+  },
+  {
+   "id": "f2b036b89e",
+   "titel": "Handwerker-Traum in Bad Düben: Sanierungsbedürftiges EFH mit Potenzial!",
+   "art": "Einfamilienhaus",
+   "status": "bestand",
+   "grund": "Zustand laut Portal: renovierungsbedürftig",
+   "preis": null,
+   "wohnflaeche": 160,
+   "grundstueck": 860,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": "E",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "FN Real Estate GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/e36ab5d5-8415-45c8-a35b-106fa8d6744f"
+    },
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/60872344"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/60872344",
+    "https://www.immowelt.de/expose/e36ab5d5-8415-45c8-a35b-106fa8d6744f"
+   ],
+   "eingestellt": "2026-11-16",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": []
+  },
+  {
+   "id": "f4bccdd4f6",
+   "titel": "Schicke Eleganz mit perfektem Grundriss (inkl. PV-Anlage)",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 431000,
+   "wohnflaeche": 135,
+   "grundstueck": 599,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "massa haus"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/01775fae-0fc3-4cac-bfa4-273c7bd318a6"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/schicke-eleganz-mit-perfektem-grundriss-inkl-pv-anlage-/3572616082-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/01775fae-0fc3-4cac-bfa4-273c7bd318a6",
+    "https://www.kleinanzeigen.de/s-anzeige/schicke-eleganz-mit-perfektem-grundriss-inkl-pv-anlage-/3572616082-208-3923"
+   ],
+   "eingestellt": "2026-11-15",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 431000
+    }
+   ]
+  },
+  {
+   "id": "5b459ffe44",
+   "titel": "Dein Haus wartet auf dich! massa + Grundstück + Top-Konditionen! inkl. PV",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 355000,
+   "wohnflaeche": 99,
+   "grundstueck": 540,
+   "zimmer": 3,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "massa haus"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/26deded6-6606-45c5-9fc2-98ac5406002a"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/dein-foerderhaus-wartet-massa-grundstueck-top-konditionen-inkl-pv/3579895024-208-3923"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/dein-foerderhaus-wartet-massa-grundstueck-top-konditionen-inkl-pv/a/b11f6fcf/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/26deded6-6606-45c5-9fc2-98ac5406002a",
+    "https://www.immowelt.de/expose/a54722f7-353f-4d8c-811e-64e43b9c09cb",
+    "https://www.kleinanzeigen.de/s-anzeige/dein-foerderhaus-wartet-massa-grundstueck-top-konditionen-inkl-pv/3579895024-208-3923",
+    "https://www.kleinanzeigen.de/s-anzeige/dein-haus-wartet-auf-dich-massa-grundstueck-top-konditionen-inkl-pv/3572623568-208-3923",
+    "https://www.kleinanzeigen.de/s-anzeige/dein-qng-vorteil-massa-haus-mit-grundstueck-zum-top-preis-/3392512478-208-3923",
+    "https://www.markt.de/dein-foerderhaus-wartet-massa-grundstueck-top-konditionen-inkl-pv/a/b11f6fcf/"
+   ],
+   "eingestellt": "2026-11-15",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 355000
+    }
+   ]
+  },
+  {
+   "id": "c99d4e81e6",
+   "titel": "100 Prozent Raumwunder. 100 Prozent Zuhause. – Raumwunder 100 in Bad Düben",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 321220,
+   "wohnflaeche": 98,
+   "grundstueck": 1421,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": "A+",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "HIS Hausbau GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/620d1de0-e028-483b-8627-7f54d350f0f3"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-2150005794737112064"
+    },
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/27819191.html"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-2150005794737112064",
+    "https://www.1a-immobilienmarkt.de/expose/27819191.html",
+    "https://www.immowelt.de/expose/620d1de0-e028-483b-8627-7f54d350f0f3"
+   ],
+   "eingestellt": "2026-11-12",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 321220
+    }
+   ]
+  },
+  {
+   "id": "a58c1f9a03",
+   "titel": "Treppen? Können Sie sich sparen. – Bungalow 78 in Bad Düben",
+   "art": "Bungalow",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 285750,
+   "wohnflaeche": 77,
+   "grundstueck": 1421,
+   "zimmer": 3,
+   "baujahr": null,
+   "energieklasse": "A",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "HIS Hausbau GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/d712f62a-f24b-481c-a410-9e466e6859cb"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-2170005794737112066"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-2170005794737112066",
+    "https://www.immowelt.de/expose/d712f62a-f24b-481c-a410-9e466e6859cb"
+   ],
+   "eingestellt": "2026-11-12",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 285750
+    }
+   ]
+  },
+  {
+   "id": "44fae64f34",
+   "titel": "Modern geplant. Fürs Familienleben gemacht. – Flair 134 in Bad Düben",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 430380,
+   "wohnflaeche": 131,
+   "grundstueck": 854,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": "A+",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "HIS Hausbau GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/6a99b4a0-1c0d-44b0-885a-a21a839fb487"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-2320005794737112077"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-2320005794737112077",
+    "https://www.immowelt.de/expose/6a99b4a0-1c0d-44b0-885a-a21a839fb487"
+   ],
+   "eingestellt": "2026-11-12",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 430380
+    }
+   ]
+  },
+  {
+   "id": "44a1f4604c",
+   "titel": "Familienplanung trifft Hausplanung – Mitwachshaus Flair 148 in Bad Düben",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 375500,
+   "wohnflaeche": 148,
+   "grundstueck": 1421,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": "A+",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "HIS Hausbau GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/30bf308a-6178-4d57-87b9-fe57d6af911d"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-2160005794737112065"
+    },
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/27819190.html"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-2160005794737112065",
+    "https://www.1a-immobilienmarkt.de/expose/27819190.html",
+    "https://www.immowelt.de/expose/30bf308a-6178-4d57-87b9-fe57d6af911d"
+   ],
+   "eingestellt": "2026-11-12",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 375500
+    }
+   ]
+  },
+  {
+   "id": "38e810b925",
+   "titel": "Bad Düben trifft entspanntes Wohnen – Bungalow 100 in Bad Düben",
+   "art": "Bungalow",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 387760,
+   "wohnflaeche": 102,
+   "grundstueck": 854,
+   "zimmer": 3,
+   "baujahr": null,
+   "energieklasse": "A",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "HIS Hausbau GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/ca6c83cc-2a59-479e-af82-222af658bf92"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-2220005794737112069"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-2220005794737112069",
+    "https://www.immowelt.de/expose/ca6c83cc-2a59-479e-af82-222af658bf92"
+   ],
+   "eingestellt": "2026-11-12",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 387760
+    }
+   ]
+  },
+  {
+   "id": "385285795f",
+   "titel": "Familienglück clever geplant – Raumwunder 90 in Bad Düben",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 375410,
+   "wohnflaeche": 88,
+   "grundstueck": 854,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": "A+",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "HIS Hausbau GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/f176241e-b1c3-4c62-a380-8302e24cb8c6"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-2190005794737112067"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-2190005794737112067",
+    "https://www.immowelt.de/expose/f176241e-b1c3-4c62-a380-8302e24cb8c6"
+   ],
+   "eingestellt": "2026-11-12",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 375410
+    }
+   ]
+  },
+  {
+   "id": "2d50ad0d2b",
+   "titel": "Ihr Weg ins Familienleben: Flair 110 Standardvariante in Bad Düben",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 329220,
+   "wohnflaeche": 107,
+   "grundstueck": 1421,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": "A+",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "HIS Hausbau GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/3c65cac5-887d-417d-8607-4ad99d3f542b"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-2140005794737112064"
+    },
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/27827832.html"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-2140005794737112064",
+    "https://de.trovit.com/immobilien/detail/trovit-DE-2180005794737112067",
+    "https://www.1a-immobilienmarkt.de/expose/27819188.html",
+    "https://www.1a-immobilienmarkt.de/expose/27827832.html",
+    "https://www.immowelt.de/expose/3c65cac5-887d-417d-8607-4ad99d3f542b",
+    "https://www.immowelt.de/expose/aa9712c6-34a2-4f79-91e3-a9ba6c3ef219"
+   ],
+   "eingestellt": "2026-11-12",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 329220
+    }
+   ]
+  },
+  {
+   "id": "2b6768acc5",
+   "titel": "Mehr Licht. Mehr Leben. Mehr Zuhause. – Lichthaus 121 in Bad Düben",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 426970,
+   "wohnflaeche": 121,
+   "grundstueck": 854,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": "A+",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "HIS Hausbau GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/d8dacd93-4898-4703-8b15-1d6e3e3bb3f4"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-2200005794737112068"
+    },
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/27819186.html"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-2200005794737112068",
+    "https://www.1a-immobilienmarkt.de/expose/27819186.html",
+    "https://www.immowelt.de/expose/d8dacd93-4898-4703-8b15-1d6e3e3bb3f4"
+   ],
+   "eingestellt": "2026-11-12",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 426970
+    }
+   ]
+  },
+  {
+   "id": "0b17a95159",
+   "titel": "Eine Aura zum Verlieben – Aura 125 in Bad Düben",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 421910,
+   "wohnflaeche": 125,
+   "grundstueck": 854,
+   "zimmer": 3.5,
+   "baujahr": null,
+   "energieklasse": "A+",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "HIS Hausbau GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/6368418c-a7a5-4e71-b253-1c1eee350fea"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-2210005794737112069"
+    },
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/27819185.html"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-2210005794737112069",
+    "https://www.1a-immobilienmarkt.de/expose/27819185.html",
+    "https://www.immowelt.de/expose/6368418c-a7a5-4e71-b253-1c1eee350fea"
+   ],
+   "eingestellt": "2026-11-12",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 421910
+    }
+   ]
+  },
+  {
+   "id": "42f36632c0",
+   "titel": "Traumhaftes Grundstück mit kleinem Haus",
+   "art": "Einfamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1963",
+   "preis": 280000,
+   "wohnflaeche": 73,
+   "grundstueck": 2223,
+   "zimmer": 2,
+   "baujahr": 1963,
+   "energieklasse": "H",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "LBS NordOst AG Immobilienpartner der Sparkasse Leipzig"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/12768fa2-328d-4ea2-957f-65c142f23acb"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/traumhaftes-grundstueck-mit-kleinem-haus/3563078871-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/12768fa2-328d-4ea2-957f-65c142f23acb",
+    "https://www.kleinanzeigen.de/s-anzeige/traumhaftes-grundstueck-mit-kleinem-haus/3563078871-208-3923"
+   ],
+   "eingestellt": "2026-11-06",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 280000
+    }
+   ]
+  },
+  {
+   "id": "f14563ac09",
+   "titel": "RAUM FÜR FAMILIE UND DESIGN",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 405700,
+   "wohnflaeche": 135,
+   "grundstueck": 895,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "OKAL Haus Mitte",
+    "Schwabenhaus Leipzig",
+    "OKAL Haus Ost"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/ef83b520-c78e-491e-a07a-1185d23b0a10"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/bauen-mit-vertrauen-die-zukunft-fuer-ihre-familie/a/ae463a56/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/c7616451-6e64-4be9-bdf4-54a259f10580",
+    "https://www.immowelt.de/expose/ef83b520-c78e-491e-a07a-1185d23b0a10",
+    "https://www.immowelt.de/expose/f80c4eb9-e111-4ddb-9152-53841cdc7778",
+    "https://www.markt.de/bauen-mit-vertrauen-die-zukunft-fuer-ihre-familie/a/ae463a56/"
+   ],
+   "eingestellt": "2026-10-27",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 405700
+    }
+   ]
+  },
+  {
+   "id": "b2415a8d3a",
+   "titel": "EINFAMILIENHAUS MIT OFFENER ARCHITEKTUR",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 386500,
+   "wohnflaeche": 135,
+   "grundstueck": 895,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "OKAL Haus Mitte",
+    "OKAL Haus Ost"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/e2c27386-04a3-49bd-981e-983174d0e030"
+    },
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/60187970"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/einfamilienhaus-mit-offener-architektur/a/df6c682a/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/60185634",
+    "https://www.immosuchmaschine.de/expose/60187970",
+    "https://www.immowelt.de/expose/e2c27386-04a3-49bd-981e-983174d0e030",
+    "https://www.immowelt.de/expose/f0b532fc-ab71-41e6-b8e8-91da1d9b027d",
+    "https://www.markt.de/einfamilienhaus-mit-offener-architektur/a/df6c682a/"
+   ],
+   "eingestellt": "2026-10-27",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 386500
+    }
+   ]
+  },
+  {
+   "id": "6e2335190c",
+   "titel": "KLASSISCH - PRAKTISCH - BUNGALOW",
+   "art": "Bungalow",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 418600,
+   "wohnflaeche": 118,
+   "grundstueck": 895,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "OKAL Haus Mitte",
+    "OKAL Haus Ost"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/aced3f80-5d43-4dc0-abf4-808160e67a02"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/klassisch-praktisch-bungalow/a/e098931e/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/4afc6ce8-7fd6-45ce-83dd-7efe4f870ae4",
+    "https://www.immowelt.de/expose/aced3f80-5d43-4dc0-abf4-808160e67a02",
+    "https://www.markt.de/klassisch-praktisch-bungalow/a/e098931e/"
+   ],
+   "eingestellt": "2026-10-27",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 418600
+    }
+   ]
+  },
+  {
+   "id": "322b083049",
+   "titel": "MODERNES WOHNHAUS MIT ELEGANTEM WALMDACH",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 439700,
+   "wohnflaeche": 155,
+   "grundstueck": 895,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "OKAL Haus Mitte",
+    "OKAL Haus Ost"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/ad9e7d14-1379-44de-822d-6b2a80a78eab"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/97460684-cf22-4ad8-a35b-4f1a4defc17b",
+    "https://www.immowelt.de/expose/ad9e7d14-1379-44de-822d-6b2a80a78eab"
+   ],
+   "eingestellt": "2026-10-27",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 439700
+    }
+   ]
+  },
+  {
+   "id": "9ed52a3f0f",
+   "titel": "Historisches Denkmalobjekt: Ausbaufähiges Gutshofanwesen unweit des Schlosses",
+   "art": "Mehrfamilienhaus",
+   "status": "bestand",
+   "grund": "Zustand laut Portal: renovierungsbedürftig",
+   "preis": 150000,
+   "wohnflaeche": 400,
+   "grundstueck": 1200,
+   "zimmer": 8,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "HausHirsch GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/4f2816ff-0426-4968-ab36-a68ab793841c"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/historisches-denkmalobjekt-ausbaufaehiges-gutshofanwesen-unweit-des-schlosses/3553305654-208-3923"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/historisches-denkmalobjekt-ausbaufaehiges-gutshofanwesen-unweit-des-schlosses/a/e7492b84/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/4f2816ff-0426-4968-ab36-a68ab793841c",
+    "https://www.kleinanzeigen.de/s-anzeige/historisches-denkmalobjekt-ausbaufaehiges-gutshofanwesen-unweit-des-schlosses/3553305654-208-3923",
+    "https://www.markt.de/historisches-denkmalobjekt-ausbaufaehiges-gutshofanwesen-unweit-des-schlosses/a/e7492b84/"
+   ],
+   "eingestellt": "2026-10-26",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 150000
+    }
+   ]
+  },
+  {
+   "id": "558a9b4518",
+   "titel": "Bezugsfertige Doppelhaushälfte in Bad Düben OT Hammermühle zu verkaufen",
+   "art": "Doppelhaushälfte",
+   "status": "bestand",
+   "grund": "Baujahr 1932",
+   "preis": 239000,
+   "wohnflaeche": 119,
+   "grundstueck": 1000,
+   "zimmer": 4,
+   "baujahr": 1932,
+   "energieklasse": null,
+   "zustand": "Saniert",
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "A. Reichenbach Immobilien"
+   ],
+   "links": [
+    {
+     "quelle": "reichenbach",
+     "url": "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=bezugsfertige-doppelhaushaelfte-in-bad-dueben-ot-hammermuehle-zu-verkaufen-ab-mtl-1077-00-eur-rate-04849"
+    },
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/4a753ff1-f0cc-446e-a2a0-c173bf18ac72"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/einziehen-wohlfuehlen-ankommen-gepflegte-doppelhaushaelfte-in-bad-dueben-ot-hammermuehle-zu-verkaufen-ab-mtl-993-84-eur-rate-/3528002431-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=bezugsfertige-doppelhaushaelfte-in-bad-dueben-ot-hammermuehle-zu-verkaufen-ab-mtl-1077-00-eur-rate-04849",
+    "https://www.immowelt.de/expose/4a753ff1-f0cc-446e-a2a0-c173bf18ac72",
+    "https://www.kleinanzeigen.de/s-anzeige/einziehen-wohlfuehlen-ankommen-gepflegte-doppelhaushaelfte-in-bad-dueben-ot-hammermuehle-zu-verkaufen-ab-mtl-993-84-eur-rate-/3528002431-208-3923"
+   ],
+   "eingestellt": "2026-10-01",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 239000
+    }
+   ]
+  },
+  {
+   "id": "51e05180e7",
+   "titel": "KLARE LINIEN, OFFENES LEBEN",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 425600,
+   "wohnflaeche": 155,
+   "grundstueck": 880,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "OKAL Haus Mitte",
+    "OKAL Haus Ost"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/13450cb7-384d-425c-aede-6a18045bbaeb"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/13450cb7-384d-425c-aede-6a18045bbaeb",
+    "https://www.immowelt.de/expose/95db1d7e-cd52-499e-bd4a-115134f933da"
+   ],
+   "eingestellt": "2026-09-20",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 425600
+    }
+   ]
+  },
+  {
+   "id": "c1b236fb29",
+   "titel": "gepflegter Bungalow (BJ 2021) mit Photovoltaikanlage und großzügigem Pool, Sauna und Gartenhaus",
+   "art": "Bungalow",
+   "status": "bestand",
+   "grund": "Baujahr 2021",
+   "preis": 750000,
+   "wohnflaeche": 114,
+   "grundstueck": 1168,
+   "zimmer": 4,
+   "baujahr": 2021,
+   "energieklasse": "A",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "i+p projektmanagement"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/baa78935-d654-4849-b0df-6850ffb82ae9"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/baa78935-d654-4849-b0df-6850ffb82ae9"
+   ],
+   "eingestellt": "2026-09-10",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 750000
+    }
+   ]
+  },
+  {
+   "id": "6b359b0560",
+   "titel": "Einziehen und loswohnen - Bungalow in schöner Siedlung zu verkaufen!",
+   "art": "Bungalow",
+   "status": "bestand",
+   "grund": "Baujahr 2006",
+   "preis": 295000,
+   "wohnflaeche": 95,
+   "grundstueck": 404,
+   "zimmer": 4,
+   "baujahr": 2006,
+   "energieklasse": "C",
+   "zustand": "Gepflegt",
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "A. Reichenbach Immobilien"
+   ],
+   "links": [
+    {
+     "quelle": "reichenbach",
+     "url": "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=einziehen-und-loswohnen-bungalow-in-schoener-siedlung-zu-verkaufen-04849"
+    },
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/bba6d682-4c23-4adf-9955-d0cc509ceaee"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/einziehen-und-loswohnen-bungalow-in-schoener-siedlung-zu-verkaufen-/3553748723-208-3923"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-2720004793181890507"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-2720004793181890507",
+    "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=einziehen-und-loswohnen-bungalow-in-schoener-siedlung-zu-verkaufen-04849",
+    "https://www.immowelt.de/expose/bba6d682-4c23-4adf-9955-d0cc509ceaee",
+    "https://www.kleinanzeigen.de/s-anzeige/einziehen-und-loswohnen-bungalow-in-schoener-siedlung-zu-verkaufen-/3553748723-208-3923"
+   ],
+   "eingestellt": "2026-09-08",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 295000
+    }
+   ]
+  },
+  {
+   "id": "cbbfdc79e1",
+   "titel": "Ihr Traum vom Eigenheim - mit ScanHaus in Bad Düben",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 359710,
+   "wohnflaeche": 153.4,
+   "grundstueck": 617,
+   "zimmer": 6,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Immobilienberatung Behrendt"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/1e2b9272-40f9-40d3-89c8-f56669cc74bf"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/1e2b9272-40f9-40d3-89c8-f56669cc74bf"
+   ],
+   "eingestellt": "2026-07-30",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 359710
+    }
+   ]
+  },
+  {
+   "id": "636f8bcb1c",
+   "titel": "Ihr neues Zuhause mit Stil - Drempelhaus von ScanHaus in Bad Düben",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 412310,
+   "wohnflaeche": 157.8,
+   "grundstueck": 617,
+   "zimmer": 6,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Immobilienberatung Behrendt"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/e3a00409-58b6-4669-9755-2d841588f23f"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/e3a00409-58b6-4669-9755-2d841588f23f"
+   ],
+   "eingestellt": "2026-07-30",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 412310
+    }
+   ]
+  },
+  {
+   "id": "38b1bc3fdc",
+   "titel": "Mit ScanHaus in Bad Düben den Wohntraum verwirklichen",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 427800,
+   "wohnflaeche": 144.7,
+   "grundstueck": 1010,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Immobilienberatung Behrendt"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/49edd913-bc01-4261-a33a-e83a5d9b3dea"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/49edd913-bc01-4261-a33a-e83a5d9b3dea"
+   ],
+   "eingestellt": "2026-07-30",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 427800
+    }
+   ]
+  },
+  {
+   "id": "60303ccda6",
+   "titel": "Doppelhaushälfte in beliebter Wohnlage von Bad Düben zu verkaufen",
+   "art": "Doppelhaushälfte",
+   "status": "bestand",
+   "grund": "Baujahr 1936",
+   "preis": 130000,
+   "wohnflaeche": 100,
+   "grundstueck": 729,
+   "zimmer": 4,
+   "baujahr": 1936,
+   "energieklasse": null,
+   "zustand": "Need of renovation",
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "A. Reichenbach Immobilien"
+   ],
+   "links": [
+    {
+     "quelle": "reichenbach",
+     "url": "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=doppelhaushaelfte-in-beliebter-wohnlage-von-bad-dueben-zu-verkaufen-ab-mtl-623-75-eur-04849"
+    },
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/f8ec3f2a-4412-495d-8c20-9897c3b41f3b"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/doppelhaushaelfte-in-beliebter-wohnlage-von-bad-dueben-zu-verkaufen-ab-mtl-540-58-eur-/3464636752-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=doppelhaushaelfte-in-beliebter-wohnlage-von-bad-dueben-zu-verkaufen-ab-mtl-623-75-eur-04849",
+    "https://www.immowelt.de/expose/f8ec3f2a-4412-495d-8c20-9897c3b41f3b",
+    "https://www.kleinanzeigen.de/s-anzeige/doppelhaushaelfte-in-beliebter-wohnlage-von-bad-dueben-zu-verkaufen-ab-mtl-540-58-eur-/3464636752-208-3923"
+   ],
+   "eingestellt": "2026-07-20",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 130000
+    }
+   ]
+  },
+  {
+   "id": "54c14e503b",
+   "titel": "Einziehen und wohlfühlen – Bezugsfertiges Einfamilienhaus mit Terrasse, Balkon und Naturteich",
+   "art": "Einfamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1998",
+   "preis": 220000,
+   "wohnflaeche": 150,
+   "grundstueck": 373,
+   "zimmer": 4,
+   "baujahr": 1998,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "A. REICHENBACH IMMOBILIEN & FINANZIERUNG"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/3d8f0d33-6270-4c7a-b119-a9527240fba4"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/einziehen-und-wohlfuehlen-bezugsfertiges-einfamilienhaus-mit-terrasse-balkon-und-naturteich-ab-mtl-914-83-eur-/3466291917-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/3d8f0d33-6270-4c7a-b119-a9527240fba4",
+    "https://www.kleinanzeigen.de/s-anzeige/einziehen-und-wohlfuehlen-bezugsfertiges-einfamilienhaus-mit-terrasse-balkon-und-naturteich-ab-mtl-914-83-eur-/3466291917-208-3923"
+   ],
+   "eingestellt": "2026-07-16",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 220000
+    }
+   ]
+  },
+  {
+   "id": "89a5428b20",
+   "titel": "2-stöckiges massives Gebäude als Ausbauhaus mit Garagen",
+   "art": "Mehrfamilienhaus",
+   "status": "bestand",
+   "grund": "Zustand laut Portal: renovierungsbedürftig",
+   "preis": 140000,
+   "wohnflaeche": 350,
+   "grundstueck": 960,
+   "zimmer": 1,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "BACH Projektentwicklung GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/eb542745-d247-4441-a0bb-037863fca493"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/eb542745-d247-4441-a0bb-037863fca493"
+   ],
+   "eingestellt": "2026-07-13",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 140000
+    }
+   ]
+  },
+  {
+   "id": "b69f034c79",
+   "titel": "Charmantes kleines Einfamilienhaus in zentrumsnaher Lage von Bad Düben zu verkaufen!",
+   "art": "Einfamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1970",
+   "preis": 109000,
+   "wohnflaeche": 102,
+   "grundstueck": 174,
+   "zimmer": 3,
+   "baujahr": 1970,
+   "energieklasse": null,
+   "zustand": "Gepflegt",
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "A. Reichenbach Immobilien"
+   ],
+   "links": [
+    {
+     "quelle": "reichenbach",
+     "url": "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=charmantes-kleines-einfamilienhaus-in-zentrumsnaher-lage-von-bad-dueben-zu-verkaufen-04849"
+    },
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/99490422-1a87-4877-b53f-72156478d41b"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/charmantes-kleines-einfamilienhaus-in-zentrumsnaher-lage-von-bad-dueben-zu-verkaufen-/3419196596-208-3923"
+    },
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/57314785"
+    }
+   ],
+   "alle_urls": [
+    "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=charmantes-kleines-einfamilienhaus-in-zentrumsnaher-lage-von-bad-dueben-zu-verkaufen-04849",
+    "https://www.immosuchmaschine.de/expose/57314785",
+    "https://www.immowelt.de/expose/99490422-1a87-4877-b53f-72156478d41b",
+    "https://www.kleinanzeigen.de/s-anzeige/charmantes-kleines-einfamilienhaus-in-zentrumsnaher-lage-von-bad-dueben-zu-verkaufen-/3419196596-208-3923"
+   ],
+   "eingestellt": "2026-05-27",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 109000
+    }
+   ]
+  },
+  {
+   "id": "f4fafb9a55",
+   "titel": "Sanierte Doppelhaushälfte in ruhiger Siedlungslage in Bad Düben zu verkaufen",
+   "art": "Doppelhaushälfte",
+   "status": "bestand",
+   "grund": "Baujahr 1940",
+   "preis": 155000,
+   "wohnflaeche": 116,
+   "grundstueck": 609,
+   "zimmer": 3,
+   "baujahr": 1940,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "A. Reichenbach Immobilien"
+   ],
+   "links": [
+    {
+     "quelle": "reichenbach",
+     "url": "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=sanierte-doppelhaushaelfte-in-ruhiger-siedlungslage-in-bad-dueben-zu-verkaufen-ab-mtl-869-09-eur-04849"
+    },
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/5caf7a8c-61a4-4fb7-9d82-7a6b40cd3754"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/sanierte-doppelhaushaelfte-in-ruhiger-siedlungslage-in-bad-dueben-zu-verkaufen-ab-mtl-644-54-eur-/3401738591-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=sanierte-doppelhaushaelfte-in-ruhiger-siedlungslage-in-bad-dueben-zu-verkaufen-ab-mtl-869-09-eur-04849",
+    "https://www.immowelt.de/expose/5caf7a8c-61a4-4fb7-9d82-7a6b40cd3754",
+    "https://www.kleinanzeigen.de/s-anzeige/sanierte-doppelhaushaelfte-in-ruhiger-siedlungslage-in-bad-dueben-zu-verkaufen-ab-mtl-644-54-eur-/3401738591-208-3923"
+   ],
+   "eingestellt": "2026-05-05",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 155000
+    }
+   ]
+  },
+  {
+   "id": "6c28ef4ae4",
+   "titel": "Zweifamilienhaus mit Ausbaupotenzial in zentraler Lage von Bad Düben zu verkaufen!",
+   "art": "Zweifamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1906",
+   "preis": 199000,
+   "wohnflaeche": 172,
+   "grundstueck": 482,
+   "zimmer": 6,
+   "baujahr": 1906,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "A. Reichenbach Immobilien"
+   ],
+   "links": [
+    {
+     "quelle": "reichenbach",
+     "url": "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=zweifamilienhaus-mit-ausbaupotenzial-in-zentraler-lage-von-bad-dueben-zu-verkaufen-04849"
+    },
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/0859d4e1-e9c8-4e89-a329-f3dc339cec50"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/zweifamilienhaus-mit-ausbaupotenzial-in-zentraler-lage-von-bad-dueben-zu-verkaufen-/3414362718-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=zweifamilienhaus-mit-ausbaupotenzial-in-zentraler-lage-von-bad-dueben-zu-verkaufen-04849",
+    "https://www.immowelt.de/expose/0859d4e1-e9c8-4e89-a329-f3dc339cec50",
+    "https://www.kleinanzeigen.de/s-anzeige/zweifamilienhaus-mit-ausbaupotenzial-in-zentraler-lage-von-bad-dueben-zu-verkaufen-/3414362718-208-3923"
+   ],
+   "eingestellt": "2026-05-04",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 199000
+    }
+   ]
+  },
+  {
+   "id": "4d53539cca",
+   "titel": "LIMITED EDITION! Luxusbungalow mit Vollausstattung... Outstanding! Vollmöblierte Rarität mit modernster Effizienz und Charakterstärke AB SOFORT...",
+   "art": "Bungalow",
+   "status": "bestand",
+   "grund": "Baujahr 2012",
+   "preis": 589000,
+   "wohnflaeche": 210,
+   "grundstueck": 639,
+   "zimmer": 7,
+   "baujahr": 2012,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "WIK24 Immobilien"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/a41acd70-ba0e-45ef-a5e5-c26e8e7464bf"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/a41acd70-ba0e-45ef-a5e5-c26e8e7464bf"
+   ],
+   "eingestellt": "2026-02-26",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 589000
+    }
+   ]
+  },
+  {
+   "id": "e70c30bee9",
+   "titel": "Zukunftsorientiert bauen - modernes Familienhaus in Bad Düben mit ScanHaus",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 340450,
+   "wohnflaeche": 121,
+   "grundstueck": 541,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Immobilienberatung Behrendt"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/5c4244d1-e211-40a9-a6c2-d8498b84ad2b"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/zukunftsorientiert-bauen-modernes-familienhaus-in-bad-dueben-mit-scanhaus/a/754642f7/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/5c4244d1-e211-40a9-a6c2-d8498b84ad2b",
+    "https://www.markt.de/zukunftsorientiert-bauen-modernes-familienhaus-in-bad-dueben-mit-scanhaus/a/754642f7/"
+   ],
+   "eingestellt": "2026-02-08",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 340450
+    }
+   ]
+  },
+  {
+   "id": "c18d9e9211",
+   "titel": "Naturnah wohnen mit der Familie - Ihr Haus in Bad Düben mit ScanHaus",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 322560,
+   "wohnflaeche": 119.83,
+   "grundstueck": 541,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Immobilienberatung Behrendt"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/bed6be8d-eee5-48e2-a272-dbdf08b540c0"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/naturnah-wohnen-mit-der-familie-ihr-haus-in-bad-dueben-mit-scanhaus/a/88a60b58/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/bed6be8d-eee5-48e2-a272-dbdf08b540c0",
+    "https://www.markt.de/naturnah-wohnen-mit-der-familie-ihr-haus-in-bad-dueben-mit-scanhaus/a/88a60b58/"
+   ],
+   "eingestellt": "2026-02-08",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 322560
+    }
+   ]
+  },
+  {
+   "id": "d607d36d59",
+   "titel": "Bad Düben: Drempelhaus mit effizienter Planung und großzügigem Wohnkomfort",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 484650,
+   "wohnflaeche": 159,
+   "grundstueck": 1112,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Immobilienberatung Behrendt"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/57d54b78-9f21-432c-b846-9f2b0496a0c3"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/bad-dueben-drempelhaus-mit-effizienter-planung-und-grosszuegigem-wohnkomfort/a/7e197939/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/57d54b78-9f21-432c-b846-9f2b0496a0c3",
+    "https://www.markt.de/bad-dueben-drempelhaus-mit-effizienter-planung-und-grosszuegigem-wohnkomfort/a/7e197939/"
+   ],
+   "eingestellt": "2026-02-07",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 484650
+    }
+   ]
+  },
+  {
+   "id": "b1048992e5",
+   "titel": "Bad Düben: Stadtvilla individuell planen und komfortabel wohnen",
+   "art": "Villa",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 448690,
+   "wohnflaeche": 151,
+   "grundstueck": 1010,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Immobilienberatung Behrendt"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/0e726e98-8f67-4377-ac4c-0311a99dc4ea"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/bad-dueben-stadtvilla-individuell-planen-und-komfortabel-wohnen/a/790a61b0/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/0e726e98-8f67-4377-ac4c-0311a99dc4ea",
+    "https://www.markt.de/bad-dueben-stadtvilla-individuell-planen-und-komfortabel-wohnen/a/790a61b0/"
+   ],
+   "eingestellt": "2026-02-07",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 448690
+    }
+   ]
+  },
+  {
+   "id": "1dec05d2a4",
+   "titel": "Bad Düben: Alles auf einer Ebene - Ihr Zuhause mit ScanHaus",
+   "art": "Bungalow",
+   "status": "neubau",
+   "grund": "vom Portal als projektiert/Neubau gekennzeichnet",
+   "preis": 315100,
+   "wohnflaeche": 101,
+   "grundstueck": 485,
+   "zimmer": 3,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Immobilienberatung Behrendt"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/929d554f-53c0-4590-ba5c-61c991018519"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/bad-dueben-alles-auf-einer-ebene-ihr-zuhause-mit-scanhaus/a/dc415252/"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/929d554f-53c0-4590-ba5c-61c991018519",
+    "https://www.markt.de/bad-dueben-alles-auf-einer-ebene-ihr-zuhause-mit-scanhaus/a/dc415252/"
+   ],
+   "eingestellt": "2026-02-07",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 315100
+    }
+   ]
+  },
+  {
+   "id": "44984556ff",
+   "titel": "Großes, ruhiges Grundstück mit Haus in bester Wohnlage",
+   "art": "Einfamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1945",
+   "preis": 190000,
+   "wohnflaeche": 79,
+   "grundstueck": 1859,
+   "zimmer": 2,
+   "baujahr": 1945,
+   "energieklasse": "H",
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "IBG-Immobilienberatung Peter Hantke"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/e033fad6-e2e1-474f-81d8-85dfa34bdbb6"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/kleines-efh-mit-grossem-gruenen-grundstueck/3374870606-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/e033fad6-e2e1-474f-81d8-85dfa34bdbb6",
+    "https://www.kleinanzeigen.de/s-anzeige/kleines-efh-mit-grossem-gruenen-grundstueck/3374870606-208-3923"
+   ],
+   "eingestellt": "2025-10-23",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 190000
+    }
+   ]
+  },
+  {
+   "id": "aa271ba58d",
+   "titel": "Freizeitbungalow auf Erholungs- und Waldgrundstück im Ortsteil Hammermühle zu verkaufen!",
+   "art": "Wochenendhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1986",
+   "preis": 60000,
+   "wohnflaeche": 49,
+   "grundstueck": 587,
+   "zimmer": 2,
+   "baujahr": 1986,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "A. Reichenbach Immobilien"
+   ],
+   "links": [
+    {
+     "quelle": "reichenbach",
+     "url": "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=freizeitbungalow-auf-erholungs-und-waldgrundstueck-im-ortsteil-hammermuehle-zu-verkaufen-04849"
+    },
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/6574a675-5e92-4b40-9d68-226b41e86dfe"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/freizeitbungalow-auf-erholungs-und-waldgrundstueck-im-ortsteil-hammermuehle-zu-verkaufen-/3514955547-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=freizeitbungalow-auf-erholungs-und-waldgrundstueck-im-ortsteil-hammermuehle-zu-verkaufen-04849",
+    "https://www.immowelt.de/expose/6574a675-5e92-4b40-9d68-226b41e86dfe",
+    "https://www.kleinanzeigen.de/s-anzeige/freizeitbungalow-auf-erholungs-und-waldgrundstueck-im-ortsteil-hammermuehle-zu-verkaufen-/3514955547-208-3923"
+   ],
+   "eingestellt": "2025-07-08",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 60000
+    }
+   ]
+  },
+  {
+   "id": "58faa792dd",
+   "titel": "Effizienzhaus 40! Familien herzlich willkommen! Ihr Traum-ScanHaus mit Grundstück in Bad Düben!",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 321800,
+   "wohnflaeche": 142,
+   "grundstueck": 490,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "ScanHaus Marlow"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/3e2e60db-0c47-4bfa-8574-c30e3a3ed7a7"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/3e2e60db-0c47-4bfa-8574-c30e3a3ed7a7"
+   ],
+   "eingestellt": "2024-03-21",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 321800
+    }
+   ]
+  },
+  {
+   "id": "c0645163c3",
+   "titel": "Neu errichteter Bungalow zum kleinen Preis! Ideal als Alterssitz oder für eine kleine Familie.",
+   "art": "Bungalow",
+   "status": "neubau",
+   "grund": "neu errichtet",
+   "preis": 199900,
+   "wohnflaeche": 112,
+   "grundstueck": 112,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "A. Reichenbach Immobilien"
+   ],
+   "links": [
+    {
+     "quelle": "reichenbach",
+     "url": "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=neu-errichteter-bungalow-zum-kleinen-preis-ideal-als-alterssitz-oder-fuer-eine-kleine-familie-04849"
+    },
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/9829aaa5-3a3c-44c0-98e4-7f49e6faa515"
+    }
+   ],
+   "alle_urls": [
+    "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=neu-errichteter-bungalow-zum-kleinen-preis-ideal-als-alterssitz-oder-fuer-eine-kleine-familie-04849",
+    "https://www.immowelt.de/expose/9829aaa5-3a3c-44c0-98e4-7f49e6faa515"
+   ],
+   "eingestellt": "2024-01-18",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 199900
+    }
+   ]
+  },
+  {
+   "id": "8e2c232f3e",
+   "titel": "Effizienzhaus 40! Familien herzlich willkommen! Ihr Traum-ScanHaus mit Grundstück in Bad Düben!",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 304000,
+   "wohnflaeche": 122,
+   "grundstueck": 490,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "ScanHaus Marlow"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/48db65f1-c2e3-412f-945d-6412a53bd8b3"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/48db65f1-c2e3-412f-945d-6412a53bd8b3"
+   ],
+   "eingestellt": "2022-01-19",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 304000
+    }
+   ]
+  },
+  {
+   "id": "30c075077b",
+   "titel": "Wunderschöner ScanHaus Winkel Bungalow KfW 40 mit Grundstück in Bad Düben",
+   "art": "Bungalow",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 361000,
+   "wohnflaeche": 136,
+   "grundstueck": 650,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "ScanHaus Marlow"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/87288ce9-56e4-4060-9656-276d1f1888a7"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immowelt.de/expose/87288ce9-56e4-4060-9656-276d1f1888a7"
+   ],
+   "eingestellt": "2021-10-11",
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 361000
+    }
+   ]
+  },
+  {
+   "id": "f4ff2517a5",
+   "titel": "Hausverkauf Privatverkauf",
+   "art": "Hof",
+   "status": "bestand",
+   "grund": "Baujahr 1950",
+   "preis": null,
+   "wohnflaeche": 70,
+   "grundstueck": 665,
+   "zimmer": 5,
+   "baujahr": 1950,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/hausverkauf-privatverkauf/3563535939-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/hausverkauf-privatverkauf/3563535939-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": []
+  },
+  {
+   "id": "e24611eff3",
+   "titel": "Einfamilienhaus in sehr ruhiger Lage - in 5 Jahren bezugsfrei",
+   "art": "Einfamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1980",
+   "preis": 143000,
+   "wohnflaeche": 122,
+   "grundstueck": 466,
+   "zimmer": 4,
+   "baujahr": 1980,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-in-sehr-ruhiger-lage-in-5-jahren-bezugsfrei/2413486566-208-3923"
+    },
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/32690288"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/32690288",
+    "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-in-sehr-ruhiger-lage-in-5-jahren-bezugsfrei/2413486566-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 143000
+    }
+   ]
+  },
+  {
+   "id": "d238ec3ea3",
+   "titel": "Haus zum Kaufen in Bad Düben 236.500,00 € 83.85 m²",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 236500,
+   "wohnflaeche": 83.85,
+   "grundstueck": null,
+   "zimmer": 3,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "ELMBAU GmbH Dresden"
+   ],
+   "links": [
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/25805048.html"
+    }
+   ],
+   "alle_urls": [
+    "https://www.1a-immobilienmarkt.de/expose/25805048.html"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 236500
+    }
+   ]
+  },
+  {
+   "id": "cab485df85",
+   "titel": "Modern, stilvoll und energieeffizient wohnen",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 378000,
+   "wohnflaeche": 136,
+   "grundstueck": null,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "massa haus"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/modern-stilvoll-und-energieeffizient-wohnen/3459095564-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/modern-stilvoll-und-energieeffizient-wohnen/3459095564-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 378000
+    }
+   ]
+  },
+  {
+   "id": "c2754c6e9c",
+   "titel": "In reichlich 20 Auto-Minuten in Leipzig! Vielleicht reichen 4 Zimmer ja doch! Ruhiges Siedlungs-Grundstück BAD DÜBEN inklusive! Z 012",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "krummer Katalogpreis, kein Baujahr genannt",
+   "preis": 329430,
+   "wohnflaeche": 115,
+   "grundstueck": null,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/in-reichlich-20-auto-minuten-in-leipzig-vielleicht-reichen-4-zimmer-ja-doch-ruhiges-siedlungs-grundstueck-bad-dueben-inklusive-z-012/3575645331-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/in-reichlich-20-auto-minuten-in-leipzig-vielleicht-reichen-4-zimmer-ja-doch-ruhiges-siedlungs-grundstueck-bad-dueben-inklusive-z-012/3575645331-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 329430
+    }
+   ]
+  },
+  {
+   "id": "bf5f4008ff",
+   "titel": "Haus zum Kaufen in Bad Düben 510.000,00 EUR 289.83 m²",
+   "art": "Einfamilienhaus",
+   "status": "unklar",
+   "grund": "kein Baujahr und keine eindeutigen Angaben",
+   "preis": 510000,
+   "wohnflaeche": 289,
+   "grundstueck": null,
+   "zimmer": 8,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-6790005794737112435"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-6790005794737112435"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 510000
+    }
+   ]
+  },
+  {
+   "id": "bde166aed9",
+   "titel": "Ländliches Anwesen mit vielseitigem Potenzial",
+   "art": "Einfamilienhaus",
+   "status": "bestand",
+   "grund": "alte Bausubstanz",
+   "preis": null,
+   "wohnflaeche": 75,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.regionalimmobilien24.de/immobilien/expose/?id=076341617"
+    }
+   ],
+   "alle_urls": [
+    "https://wohnglueck.de/property/2036383",
+    "https://www.regionalimmobilien24.de/immobilien/expose/?id=076341617"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": []
+  },
+  {
+   "id": "bd41170dfe",
+   "titel": "Designed with Care – Weil gutes Design den Unterschied macht.",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 378975,
+   "wohnflaeche": 220,
+   "grundstueck": null,
+   "zimmer": 6,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Schwabenhaus Leipzig"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/designed-with-care-weil-gutes-design-den-unterschied-macht-/3496470180-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/designed-with-care-weil-gutes-design-den-unterschied-macht-/3496470180-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 378975
+    }
+   ]
+  },
+  {
+   "id": "b1507f8d4c",
+   "titel": "Heute dein Zuhause, morgen deine Zukunft.",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 344811,
+   "wohnflaeche": 122,
+   "grundstueck": null,
+   "zimmer": 3,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Schwabenhaus Leipzig"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/heute-dein-zuhause-morgen-deine-zukunft-/3496470114-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/heute-dein-zuhause-morgen-deine-zukunft-/3496470057-208-3923",
+    "https://www.kleinanzeigen.de/s-anzeige/heute-dein-zuhause-morgen-deine-zukunft-/3496470114-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 344811
+    }
+   ]
+  },
+  {
+   "id": "a91b7abaaf",
+   "titel": "Viel Platz für Ihre Wohnträume – Einfamilienhaus mit Potenzial für 2 Wohneinheiten!",
+   "art": "Einfamilienhaus",
+   "status": "unklar",
+   "grund": "kein Baujahr und keine eindeutigen Angaben",
+   "preis": 300000,
+   "wohnflaeche": 145,
+   "grundstueck": null,
+   "zimmer": 7,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/60218889"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/60218889"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 300000
+    }
+   ]
+  },
+  {
+   "id": "9fa3aca2d4",
+   "titel": "Leerstehendes Gastronomiegebäude",
+   "art": "Gewerbe",
+   "status": "unklar",
+   "grund": "Gewerbeobjekt, kein reines Wohnhaus",
+   "preis": 149000,
+   "wohnflaeche": 450,
+   "grundstueck": null,
+   "zimmer": null,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/leerstehendes-gastronomiegebaeude/3561316157-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/leerstehendes-gastronomiegebaeude/3561316157-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 149000
+    }
+   ]
+  },
+  {
+   "id": "9f71b9fee3",
+   "titel": "Einfamilienhaus",
+   "art": "Einfamilienhaus",
+   "status": "unklar",
+   "grund": "kein Baujahr und keine eindeutigen Angaben",
+   "preis": null,
+   "wohnflaeche": 135,
+   "grundstueck": null,
+   "zimmer": null,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus/3470090375-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus/3470090375-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": []
+  },
+  {
+   "id": "9d189978ea",
+   "titel": "Dein Zuhause, so individuell wie du.",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 426815,
+   "wohnflaeche": 220,
+   "grundstueck": null,
+   "zimmer": 6,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Schwabenhaus Leipzig"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/dein-zuhause-so-individuell-wie-du-/3496470105-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/dein-zuhause-so-individuell-wie-du-/3496470105-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 426815
+    }
+   ]
+  },
+  {
+   "id": "9ccfe7aef9",
+   "titel": "CasaMia 6 - Vielseitigkeit für jede Lebensphase",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 349000,
+   "wohnflaeche": 142.23,
+   "grundstueck": null,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "allkauf haus GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/casamia-6-vielseitigkeit-fuer-jede-lebensphase/3599732570-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/casamia-6-vielseitigkeit-fuer-jede-lebensphase/3599732570-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 349000
+    }
+   ]
+  },
+  {
+   "id": "99df6d2a67",
+   "titel": "Bad Düben - Mitbauen.Mitgestalten.Zuhause schaffen! Inkl. Grundstück",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Haus wird samt Baugrundstück angeboten",
+   "preis": 314700,
+   "wohnflaeche": 120,
+   "grundstueck": null,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/bad-dueben-mitbauen-mitgestalten-zuhause-schaffen-inkl-grundstueck/3476180274-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/bad-dueben-mitbauen-mitgestalten-zuhause-schaffen-inkl-grundstueck/3476180274-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 314700
+    }
+   ]
+  },
+  {
+   "id": "96b7db74f1",
+   "titel": "Haus zum Kaufen in Bad Düben 348.500,00 € 175.43 m²",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 348500,
+   "wohnflaeche": 175.43,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "ELMBAU GmbH Dresden"
+   ],
+   "links": [
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/25804948.html"
+    }
+   ],
+   "alle_urls": [
+    "https://www.1a-immobilienmarkt.de/expose/25804948.html"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 348500
+    }
+   ]
+  },
+  {
+   "id": "93ef47cae6",
+   "titel": "Ihr habt eine Vision - wir bauen sie",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 438000,
+   "wohnflaeche": 185,
+   "grundstueck": null,
+   "zimmer": 6,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "massa haus"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ihr-habt-eine-vision-wir-bauen-sie/3459097665-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/ihr-habt-eine-vision-wir-bauen-sie/3459097665-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 438000
+    }
+   ]
+  },
+  {
+   "id": "79fa7abcb8",
+   "titel": "Wohn und Geschäftshaus in zentraler aber ruhiger Lage",
+   "art": "Mehrfamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1992",
+   "preis": 490000,
+   "wohnflaeche": 340,
+   "grundstueck": 1536,
+   "zimmer": 12,
+   "baujahr": 1992,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/wohn-und-geschaeftshaus-in-zentraler-aber-ruhiger-lage/3596152937-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/wohn-und-geschaeftshaus-in-zentraler-aber-ruhiger-lage/3596152937-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 490000
+    }
+   ]
+  },
+  {
+   "id": "720c618d8b",
+   "titel": "Haus zum Kaufen in Bad Düben 299.500,00 € 131 m²",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 299500,
+   "wohnflaeche": 131,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "ELMBAU GmbH Dresden"
+   ],
+   "links": [
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/25804894.html"
+    }
+   ],
+   "alle_urls": [
+    "https://www.1a-immobilienmarkt.de/expose/25804894.html"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 299500
+    }
+   ]
+  },
+  {
+   "id": "70939d724e",
+   "titel": "Deine Chance ist jetzt! Werde Bauherr 2026 (inkl. PV-Anlage)",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 405000,
+   "wohnflaeche": 144,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "massa haus"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/deine-chance-ist-jetzt-werde-bauherr-2026-inkl-pv-anlage-/3429223376-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/deine-chance-ist-jetzt-werde-bauherr-2026-inkl-pv-anlage-/3399750570-208-3923",
+    "https://www.kleinanzeigen.de/s-anzeige/deine-chance-ist-jetzt-werde-bauherr-2026-inkl-pv-anlage-/3429223376-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 405000
+    }
+   ]
+  },
+  {
+   "id": "6c779d23ee",
+   "titel": "Dein Zuhause, so individuell wie du.",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 405611,
+   "wohnflaeche": 122,
+   "grundstueck": null,
+   "zimmer": 3,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Schwabenhaus Leipzig"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/dein-zuhause-so-individuell-wie-du-/3496470132-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/dein-zuhause-so-individuell-wie-du-/3496470132-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 405611
+    }
+   ]
+  },
+  {
+   "id": "6b76347b2a",
+   "titel": "Ein Haus für Sie - und die nächste Generation",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 328000,
+   "wohnflaeche": 137,
+   "grundstueck": null,
+   "zimmer": 4,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "massa haus"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ein-haus-fuer-sie-und-die-naechste-generation/3459099746-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/ein-haus-fuer-sie-und-die-naechste-generation/3459099746-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 328000
+    }
+   ]
+  },
+  {
+   "id": "59543c1d81",
+   "titel": "Ihr Rückzugsort im Grünen – liebevoll gepflegtes Mehrgenerationenhaus mit Charme",
+   "art": "Mehrfamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1906",
+   "preis": 199000,
+   "wohnflaeche": 266,
+   "grundstueck": 1020,
+   "zimmer": 12,
+   "baujahr": 1906,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ihr-rueckzugsort-im-gruenen-liebevoll-gepflegtes-mehrgenerationenhaus-mit-charme/3470634441-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/ihr-rueckzugsort-im-gruenen-liebevoll-gepflegtes-mehrgenerationenhaus-mit-charme/3470634441-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 199000
+    }
+   ]
+  },
+  {
+   "id": "5906a1f073",
+   "titel": "Ihr 149qm Haus auf einem Traumgrundstück",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 170000,
+   "wohnflaeche": 149,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "massa haus"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ihr-149qm-haus-auf-einem-traumgrundstueck/3572596207-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/ihr-149qm-haus-auf-einem-traumgrundstueck/3572596207-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 170000
+    }
+   ]
+  },
+  {
+   "id": "4e1ca14ed7",
+   "titel": "Heute dein Zuhause, morgen deine Zukunft.",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 318175,
+   "wohnflaeche": 220,
+   "grundstueck": null,
+   "zimmer": 6,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "Schwabenhaus Leipzig"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/heute-dein-zuhause-morgen-deine-zukunft-/3496470121-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/heute-dein-zuhause-morgen-deine-zukunft-/3496470121-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 318175
+    }
+   ]
+  },
+  {
+   "id": "49c2d8083d",
+   "titel": "Jetzt euren Traum vom Eigenheim erfüllen! (inkl. PV-Anlage)",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 335000,
+   "wohnflaeche": 99,
+   "grundstueck": null,
+   "zimmer": 3,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "massa haus"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/jetzt-euren-traum-vom-eigenheim-erfuellen-inkl-pv-anlage-/3399749722-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/jetzt-euren-traum-vom-eigenheim-erfuellen-inkl-pv-anlage-/3399749722-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 335000
+    }
+   ]
+  },
+  {
+   "id": "452e8e91de",
+   "titel": "Haus zum Kaufen in Bad Düben 353.500,00 € 170.27 m²",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 353500,
+   "wohnflaeche": 170.27,
+   "grundstueck": null,
+   "zimmer": 6,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "ELMBAU GmbH Dresden"
+   ],
+   "links": [
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/25804956.html"
+    }
+   ],
+   "alle_urls": [
+    "https://www.1a-immobilienmarkt.de/expose/25804956.html"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 353500
+    }
+   ]
+  },
+  {
+   "id": "39d0f18f7c",
+   "titel": "Bauen Sie Vermögen, das Sie bewohnen können",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Anbieter ist eine Hausbaufirma",
+   "preis": 296000,
+   "wohnflaeche": 98,
+   "grundstueck": null,
+   "zimmer": 3,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [
+    "massa haus"
+   ],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/bauen-sie-vermoegen-das-sie-bewohnen-koennen/3459103014-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/bauen-sie-vermoegen-das-sie-bewohnen-koennen/3459103014-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 296000
+    }
+   ]
+  },
+  {
+   "id": "2cc711bd85",
+   "titel": "BAD DÜBEN: 5 Zi. auf 1 Ebene (nicht nur für Pensionäre), u.a.m. FuBoHz., Wärmepumpe, Ton-Dachst., Grundriss variabel / Grundstückspreis inklusive! Z 013",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Haus wird samt Baugrundstück angeboten",
+   "preis": 345450,
+   "wohnflaeche": 116,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/bad-dueben-5-zi-auf-1-ebene-nicht-nur-fuer-pensionaere-u-a-m-fubohz-waermepumpe-ton-dachst-grundriss-variabel-grundstueckspreis-inklusive-z-013/3575649809-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/bad-dueben-5-zi-auf-1-ebene-nicht-nur-fuer-pensionaere-u-a-m-fubohz-waermepumpe-ton-dachst-grundriss-variabel-grundstueckspreis-inklusive-z-013/3575649809-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 345450
+    }
+   ]
+  },
+  {
+   "id": "1fea152d3e",
+   "titel": "Vielseitiges Potenzial in ländlichem Wohnanwesen",
+   "art": "Einfamilienhaus",
+   "status": "unklar",
+   "grund": "kein Baujahr und keine eindeutigen Angaben",
+   "preis": null,
+   "wohnflaeche": null,
+   "grundstueck": null,
+   "zimmer": null,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/59773494"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/59773494"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": []
+  },
+  {
+   "id": "137d4f6f43",
+   "titel": "Siedlungs-Grundstück BAD DÜBEN im Preis enthalten / 5 Zimmer als Vorschlag (gern realisieren wir auch Ihr Raum-Konzept oder einen anderen Haustyp)! Z 014",
+   "art": "Einfamilienhaus",
+   "status": "neubau",
+   "grund": "Bauangebot",
+   "preis": 382525,
+   "wohnflaeche": 150,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "zustand": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/siedlungs-grundstueck-bad-dueben-im-preis-enthalten-5-zimmer-als-vorschlag-gern-realisieren-wir-auch-ihr-raum-konzept-oder-einen-anderen-haustyp-z-014/3575658493-208-3923"
+    }
+   ],
+   "alle_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/siedlungs-grundstueck-bad-dueben-im-preis-enthalten-5-zimmer-als-vorschlag-gern-realisieren-wir-auch-ihr-raum-konzept-oder-einen-anderen-haustyp-z-014/3575658493-208-3923"
+   ],
+   "eingestellt": null,
+   "entdeckt": null,
+   "zuletzt": "2026-12-22T16:19:05+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-22",
+     "preis": 382525
+    }
+   ]
+  }
+ ]
+}
