@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T17:23:50+00:00",
+ "stand": "2026-12-22T17:25:39+00:00",
  "ort": "Bad Düben",
  "plz": "04849",
  "quellen": [
@@ -12,7 +12,7 @@
    "anzahl": 9,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "fn",
@@ -23,7 +23,7 @@
    "anzahl": 3,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "prill",
@@ -34,7 +34,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "willuhn",
@@ -45,7 +45,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "immowelt",
@@ -56,17 +56,17 @@
    "anzahl": 63,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "kleinanzeigen",
    "name": "Kleinanzeigen",
    "art": "Portal",
    "start": "https://www.kleinanzeigen.de/s-haus-kaufen/bad-dueben/c208l3923",
-   "ok": true,
-   "anzahl": 52,
-   "hinweis": "",
-   "vollstaendig": true,
+   "ok": false,
+   "anzahl": 0,
+   "hinweis": "robots.txt nicht zugänglich (403)",
+   "vollstaendig": false,
    "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
@@ -78,7 +78,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "engel",
@@ -89,7 +89,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "regio24",
@@ -100,7 +100,7 @@
    "anzahl": 2,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "immosuchmaschine",
@@ -111,7 +111,7 @@
    "anzahl": 18,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "trovit",
@@ -122,7 +122,7 @@
    "anzahl": 15,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "markt",
@@ -133,7 +133,7 @@
    "anzahl": 20,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "1a",
@@ -144,7 +144,7 @@
    "anzahl": 10,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "zvg",
@@ -155,7 +155,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   },
   {
    "id": "kip",
@@ -166,7 +166,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
+   "letzter_erfolg": "2026-12-22T17:25:39+00:00"
   }
  ],
  "nur_link": [
@@ -249,7 +249,7 @@
    ],
    "eingestellt": null,
    "entdeckt": "2026-12-22T16:42:28+00:00",
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": []
   },
@@ -270,8 +270,8 @@
    ],
    "bilder": [
     "https://mms.immowelt.de/9/f/8/5/9f8507d8-68a8-4e27-a313-6a3155720715.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/52730f8e-7e8f-417b-87ad-16c540d9897f?rule=$_2.AUTO",
-    "https://www.immosuchmaschine.de/fotos/thumbs/061/034/61034629-1797570971.jpg"
+    "https://www.immosuchmaschine.de/fotos/thumbs/061/034/61034629-1797570971.jpg",
+    "https://imagecache.markt.de/KWp-Nh-5kZ-5BKqjzIaY0okqZKE=/260x340/images_classifieds/2a/d7/ff27-8ae2-40fd-8d2d-87c0d15d2936/image"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -310,7 +310,7 @@
    ],
    "eingestellt": "2026-12-17",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -335,14 +335,13 @@
     "Öl"
    ],
    "bilder": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41ac6bad-42a7-47ac-82f6-b9cd401898d5?rule=$_2.AUTO",
     "https://bilder.regionalimmobilien24.de/get-file/img/images/immo/d48fb31468f5b364a24944a23c8b1f12/116942545/v/480x339/crop/png/102326678e1f2f3227a84e7a8a7f7499_1797503215.png",
     "https://www.immosuchmaschine.de/fotos/thumbs/061/033/61033124-1797570351.jpg"
    ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Laußig-Pressel",
+   "ort": "Laußig",
    "anbieter": [
     "Prill Immobilien"
    ],
@@ -376,7 +375,7 @@
    ],
    "eingestellt": "2026-12-17",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -402,8 +401,8 @@
    ],
    "bilder": [
     "https://mms.immowelt.de/b/8/3/4/b8348390-8c5e-476d-82d7-b48febf380e9.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/2100161a-e7d3-42a0-ad3a-1e90f68a7b4c?rule=$_2.AUTO",
-    "https://bilder.regionalimmobilien24.de/get-file/img/images/immo/7d647163e9b4455f9da5f2569ecf7db8/099532955/v/480x339/crop/jpg/27def552438874225190b838e384d04a.jpg"
+    "https://bilder.regionalimmobilien24.de/get-file/img/images/immo/7d647163e9b4455f9da5f2569ecf7db8/099532955/v/480x339/crop/jpg/27def552438874225190b838e384d04a.jpg",
+    "https://images.trovit.com/v1/eyJrZXkiOiJtZWhyZ2VuZXJhdGlvbmVuaGF1c19pbl93ZWxsYXVuZV9paHJfdHJhdW1fdm9tX2xlYmVuX21pdF92aWVsX3BsYXR6X3VuZF9nYXJ0ZW5fNDU2MDAwNDc5NzUwMTkxMjU3MC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJERSIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ=="
    ],
    "zustand": "Teil-/ Vollrenovierungsbeduerftig",
    "versteigerung": null,
@@ -448,7 +447,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -490,7 +489,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -532,7 +531,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -559,7 +558,7 @@
    "bilder": [
     "https://mms.immowelt.de/5/d/2/c/5d2cbb04-22d8-49d5-81af-97241a132a28.jpg?w=525&h=394",
     "https://reichenbach-immobilien.de/files/immobilien/400149114/400149114_01.jpg",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/5593fe5c-eef9-4dd2-ae32-f4c0678f0438?rule=$_2.AUTO"
+    "https://www.immosuchmaschine.de/fotos/thumbs/061/035/61035490-1797570678.jpg"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -604,7 +603,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -646,7 +645,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -670,7 +669,6 @@
    "heizung": [],
    "bilder": [
     "https://mms.immowelt.de/3/1/5/8/31584216-e2d2-4cd3-8d89-5a42913e7cd9.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ec96c332-77af-4e49-abcb-01e09c5c55c2?rule=$_2.AUTO",
     "https://imagecache.markt.de/JIpwGsJIIUEslPXahGok1T2xR94=/260x340/images_classifieds/a1/ca/7edd-bc75-4ac7-affe-9cc8b962c1b7/image"
    ],
    "zustand": null,
@@ -704,7 +702,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -728,7 +726,6 @@
    "heizung": [],
    "bilder": [
     "https://mms.immowelt.de/4/1/e/3/41e3c055-46c1-4b12-a8c2-2f49dc106e40.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b3706c8f-83fb-41b2-af6f-46a35170c152?rule=$_2.AUTO",
     "https://imagecache.markt.de/5b6d2Td8IT3ODnjrT5xm26O0R20=/260x340/images_classifieds/a5/1e/664f-2fa5-42e7-bbcc-7adae6f15288/image"
    ],
    "zustand": null,
@@ -762,7 +759,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -786,8 +783,8 @@
    "heizung": [],
    "bilder": [
     "https://mms.immowelt.de/d/c/3/f/dc3fb392-a2e5-4da6-a6c7-3bdd4797ced0.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d127d7d-2b43-44ed-b503-de05027d81e5?rule=$_2.AUTO",
-    "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzQ1MF8wMDBfMDBfZXVyXzE2Nl83Nl9tXzkyMjAwMDU3OTc0MTU1NDYxMjUuanBnIiwiYnJhbmQiOiJ0cm92aXQiLCJjb3VudHJ5IjoiREUiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0="
+    "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzQ1MF8wMDBfMDBfZXVyXzE2Nl83Nl9tXzkyMjAwMDU3OTc0MTU1NDYxMjUuanBnIiwiYnJhbmQiOiJ0cm92aXQiLCJjb3VudHJ5IjoiREUiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0=",
+    "https://imagecache.markt.de/3h6jxFDHcvv29JDh63DjcXIny9I=/260x340/images_classifieds/88/76/8831-ae6f-4794-9fb5-340fdc191506/image"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -826,7 +823,7 @@
    ],
    "eingestellt": "2026-12-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -840,7 +837,7 @@
    "titel": "Himmlische Ruhe in der Dübener Heide: Idyllisches Wochenendhaus auf großem Grundstück",
    "art": "Wochenendhaus",
    "status": "bestand",
-   "grund": "Sanierung/Modernisierung im Text",
+   "grund": "typische Bestandsbeschreibung",
    "preis": 99900,
    "wohnflaeche": 40,
    "grundstueck": 2061,
@@ -853,7 +850,7 @@
    "bilder": [
     "https://mms.immowelt.de/2/b/5/7/2b57001f-fe15-4f3f-b1a9-fa045150c290.jpg?w=525&h=394",
     "https://vvv-leipzig-immobilien.de/wp-content/uploads/2026/12/6712778-5p7THwpBMdrepmNTAqDeXUAA-Bungalow-592x444.jpg",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bf967d8a-141c-46fa-be85-533a3ad43b6f?rule=$_2.AUTO"
+    "https://imagecache.markt.de/myiSQh5bMXzrAVTbmmrGIar3sKU=/260x340/images_classifieds/72/a1/a837-08e6-41a1-86b9-ebd07e753732/image"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -892,7 +889,7 @@
    ],
    "eingestellt": "2026-12-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -934,7 +931,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -976,7 +973,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1018,7 +1015,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1062,7 +1059,7 @@
    ],
    "eingestellt": "2026-12-01",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1113,7 +1110,7 @@
    ],
    "eingestellt": "2026-11-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1164,7 +1161,7 @@
    ],
    "eingestellt": "2026-11-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1190,8 +1187,8 @@
    ],
    "bilder": [
     "https://mms.immowelt.de/6/8/3/f/683fb468-9564-442c-a55a-d1e3f029ddb2.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93698b4b-2060-4d7e-a392-d21385024c65?rule=$_2.AUTO",
-    "https://images.trovit.com/v1/eyJrZXkiOiJncm9zc3p1Z2lnZXNfcmVpaGVuaGF1c19pbl9iYWRfZHViZW5fenVfdmVya2F1ZmVuX3NhbmllcnVuZ3NiZWRhcmZfdW5kX3ZpZWxfcGxhdHpfZnVyX25ldWVfaWRlZW5fNzgxMDAwMzc5NTg2MDIyMjY0NC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJERSIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ=="
+    "https://images.trovit.com/v1/eyJrZXkiOiJncm9zc3p1Z2lnZXNfcmVpaGVuaGF1c19pbl9iYWRfZHViZW5fenVfdmVya2F1ZmVuX3NhbmllcnVuZ3NiZWRhcmZfdW5kX3ZpZWxfcGxhdHpfZnVyX25ldWVfaWRlZW5fNzgxMDAwMzc5NTg2MDIyMjY0NC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJERSIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ==",
+    "https://imagecache.markt.de/cDWp6MoYnoNETCRVdUkyXOeB-eA=/260x340/images_classifieds/94/2a/dba5-cefd-4aa6-b21c-8b828c8e6355/image"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -1230,7 +1227,7 @@
    ],
    "eingestellt": "2026-11-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1253,9 +1250,7 @@
    "energieklasse": null,
    "heizung": [],
    "bilder": [
-    "https://mms.immowelt.de/0/0/d/d/00dd0118-1760-4535-99af-64eec4f5a3ca.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a0/a0cd4481-2731-4113-b996-ceabb8a9906b?rule=$_1.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5e48ffdb-f1a2-4b95-abca-88e859a9c937?rule=$_2.AUTO"
+    "https://mms.immowelt.de/0/0/d/d/00dd0118-1760-4535-99af-64eec4f5a3ca.jpg?w=525&h=394"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -1284,7 +1279,7 @@
    ],
    "eingestellt": "2026-11-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1345,7 +1340,7 @@
    ],
    "eingestellt": "2026-11-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": []
   },
@@ -1363,8 +1358,7 @@
    "energieklasse": null,
    "heizung": [],
    "bilder": [
-    "https://mms.immowelt.de/2/7/4/7/27473137-8114-4ea3-82be-718259432c5f.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e5/e551dcbe-8434-4437-a677-6635ee7af481?rule=$_2.AUTO"
+    "https://mms.immowelt.de/2/7/4/7/27473137-8114-4ea3-82be-718259432c5f.jpg?w=525&h=394"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -1391,7 +1385,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1416,7 +1410,7 @@
    "bilder": [
     "https://mms.immowelt.de/2/e/a/b/2eab3ba1-9b72-425c-baf4-6685fbf74e7d.jpg?w=525&h=394",
     "https://mms.immowelt.de/9/1/9/8/919808bc-1289-4ce2-a1b3-81562f78c4c7.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/aea70faf-1011-4903-9536-c0d4bdf1623b?rule=$_1.AUTO"
+    "https://imagecache.markt.de/ek4ji28Dil-RDrJG6A9EfhLxLhI=/260x340/images_classifieds/56/c3/d328-4c9a-4dfc-9bd2-3db1b9a8b5ac/image"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -1452,7 +1446,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1509,7 +1503,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1559,7 +1553,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1610,7 +1604,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1667,7 +1661,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1717,7 +1711,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1768,7 +1762,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1829,7 +1823,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1885,7 +1879,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1941,7 +1935,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -1966,8 +1960,7 @@
     "Öl"
    ],
    "bilder": [
-    "https://mms.immowelt.de/b/1/6/c/b16c87f7-43ba-4ffe-ada5-6e81345b0cf5.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d9abb06-234b-4dc3-91fa-b58533c8e122?rule=$_2.AUTO"
+    "https://mms.immowelt.de/b/1/6/c/b16c87f7-43ba-4ffe-ada5-6e81345b0cf5.jpg?w=525&h=394"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -1994,7 +1987,7 @@
    ],
    "eingestellt": "2026-11-06",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2050,7 +2043,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2111,7 +2104,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2165,7 +2158,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2212,7 +2205,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2236,7 +2229,6 @@
    "heizung": [],
    "bilder": [
     "https://mms.immowelt.de/2/5/c/3/25c33e9b-e240-4f25-bd67-0f615051cff6.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd461be4-eaeb-448b-b1da-c4eaef712a0c?rule=$_2.AUTO",
     "https://imagecache.markt.de/xfnQBT5lh9m-ztG0mJEXFCpKyDE=/260x340/images_classifieds/22/af/17a9-0865-41c8-8ad3-b5e59726e9e6/image"
    ],
    "zustand": null,
@@ -2270,7 +2262,7 @@
    ],
    "eingestellt": "2026-10-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2296,8 +2288,7 @@
    ],
    "bilder": [
     "https://mms.immowelt.de/d/8/7/e/d87e7419-73dd-454f-bcd1-4da3559c13cb.jpg?w=525&h=394",
-    "https://reichenbach-immobilien.de/files/immobilien/171398590/171398590_01.jpg",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a1/a1a3d84e-586d-4c00-83e0-459b31f49917?rule=$_1.AUTO"
+    "https://reichenbach-immobilien.de/files/immobilien/171398590/171398590_01.jpg"
    ],
    "zustand": "Saniert",
    "versteigerung": null,
@@ -2330,7 +2321,7 @@
    ],
    "eingestellt": "2026-10-01",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2377,7 +2368,7 @@
    ],
    "eingestellt": "2026-09-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2421,7 +2412,7 @@
    ],
    "eingestellt": "2026-09-10",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2448,7 +2439,7 @@
    "bilder": [
     "https://mms.immowelt.de/0/3/a/1/03a19d02-6cb7-4705-88a3-eddefb7658d3.jpg?w=525&h=394",
     "https://reichenbach-immobilien.de/files/immobilien/170430516/170430516_01.jpg",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/9608a173-c89e-4b98-ad52-53300a436032?rule=$_1.AUTO"
+    "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzI5NV8wMDBfMDBfZXVyXzk1X21fMjcyMDAwNDc5MzE4MTg1NjI3My5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJERSIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ=="
    ],
    "zustand": "Gepflegt",
    "versteigerung": null,
@@ -2487,7 +2478,7 @@
    ],
    "eingestellt": "2026-09-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2531,7 +2522,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2575,7 +2566,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2619,7 +2610,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2645,8 +2636,7 @@
    ],
    "bilder": [
     "https://mms.immowelt.de/e/3/e/7/e3e70e56-bdf4-40d0-ac89-594c3cd6474f.jpg?w=525&h=394",
-    "https://reichenbach-immobilien.de/files/immobilien/169440391/169440391_01.jpg",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd2b4927-34f2-45d5-9fd5-4522aaeba856?rule=$_2.AUTO"
+    "https://reichenbach-immobilien.de/files/immobilien/169440391/169440391_01.jpg"
    ],
    "zustand": "Need of renovation",
    "versteigerung": null,
@@ -2679,7 +2669,7 @@
    ],
    "eingestellt": "2026-07-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2704,8 +2694,7 @@
     "Gas"
    ],
    "bilder": [
-    "https://mms.immowelt.de/6/e/3/f/6e3f131f-2259-42c1-9d58-ffa51f63aaf2.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/144764e0-5eb9-4629-a5f1-915bfc354ae6?rule=$_1.AUTO"
+    "https://mms.immowelt.de/6/e/3/f/6e3f131f-2259-42c1-9d58-ffa51f63aaf2.jpg?w=525&h=394"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -2732,7 +2721,7 @@
    ],
    "eingestellt": "2026-07-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2776,7 +2765,7 @@
    ],
    "eingestellt": "2026-07-13",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2803,7 +2792,7 @@
    "bilder": [
     "https://mms.immowelt.de/7/0/7/a/707ac672-5bec-49e6-8f5f-aa1c33638fc9.jpg?w=525&h=394",
     "https://reichenbach-immobilien.de/files/immobilien/168027692/168027692_01.jpg",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b8bd56f-93db-4345-b04f-cabf5a77acd7?rule=$_2.AUTO"
+    "https://www.immosuchmaschine.de/fotos/thumbs/057/314/57314785-1795965332.jpg"
    ],
    "zustand": "Gepflegt",
    "versteigerung": null,
@@ -2842,7 +2831,7 @@
    ],
    "eingestellt": "2026-05-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2868,8 +2857,7 @@
    ],
    "bilder": [
     "https://mms.immowelt.de/1/2/e/b/12eb6819-befd-4636-bb6d-b2779fb0fbb8.jpg?w=525&h=394",
-    "https://reichenbach-immobilien.de/files/immobilien/167502949/167502949_01.jpg",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/dd31232b-0e71-4210-a26d-abe5296884b3?rule=$_1.AUTO"
+    "https://reichenbach-immobilien.de/files/immobilien/167502949/167502949_01.jpg"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -2902,7 +2890,7 @@
    ],
    "eingestellt": "2026-05-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -2928,8 +2916,7 @@
    ],
    "bilder": [
     "https://mms.immowelt.de/6/c/9/6/6c968d1c-2d67-4318-9bf7-02c62c2b6117.jpg?w=525&h=394",
-    "https://reichenbach-immobilien.de/files/immobilien/172360839/172360839_01.jpg",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0c/0cdc1cc9-74ea-480f-b387-78f07b1f8ce0?rule=$_2.AUTO"
+    "https://reichenbach-immobilien.de/files/immobilien/172360839/172360839_01.jpg"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -2962,7 +2949,7 @@
    ],
    "eingestellt": "2026-05-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3006,7 +2993,7 @@
    ],
    "eingestellt": "2026-02-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3057,7 +3044,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3108,7 +3095,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3159,7 +3146,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3210,7 +3197,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3261,7 +3248,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3284,8 +3271,7 @@
    "energieklasse": "H",
    "heizung": [],
    "bilder": [
-    "https://mms.immowelt.de/a/7/8/6/a78682ec-0ee7-4ebe-a09b-6f67ba928820.jpg?w=525&h=394",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2dc5791-ee58-492f-ad73-06950d5c00d3?rule=$_2.AUTO"
+    "https://mms.immowelt.de/a/7/8/6/a78682ec-0ee7-4ebe-a09b-6f67ba928820.jpg?w=525&h=394"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -3312,7 +3298,7 @@
    ],
    "eingestellt": "2025-10-23",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3339,8 +3325,7 @@
    ],
    "bilder": [
     "https://mms.immowelt.de/3/3/5/9/335937d1-6d7d-4806-8733-287ff87d6eac.jpg?w=525&h=394",
-    "https://reichenbach-immobilien.de/files/immobilien/160333600/160333600_01.jpg",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f585645-f7f2-479c-a90c-b294ee139069?rule=$_2.AUTO"
+    "https://reichenbach-immobilien.de/files/immobilien/160333600/160333600_01.jpg"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -3373,7 +3358,7 @@
    ],
    "eingestellt": "2025-07-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3417,7 +3402,7 @@
    ],
    "eingestellt": "2024-03-21",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3468,7 +3453,7 @@
    ],
    "eingestellt": "2024-01-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3512,7 +3497,7 @@
    ],
    "eingestellt": "2022-01-19",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3556,7 +3541,7 @@
    ],
    "eingestellt": "2021-10-11",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3619,7 +3604,6 @@
     "Strom"
    ],
    "bilder": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/02e877b2-1b93-4599-809e-58552331a937?rule=$_1.AUTO",
     "https://www.immosuchmaschine.de/fotos/thumbs/032/690/32690288-1795518108.jpg"
    ],
    "zustand": null,
@@ -3645,7 +3629,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3687,7 +3671,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3815,7 +3799,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -3859,7 +3843,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": []
   },
@@ -3988,7 +3972,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -4239,7 +4223,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -4369,7 +4353,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -4721,7 +4705,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": [
     {
@@ -4847,7 +4831,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T17:23:50+00:00",
+   "zuletzt": "2026-12-22T17:25:39+00:00",
    "weg": null,
    "preise": []
   },
