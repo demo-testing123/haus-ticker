@@ -15,6 +15,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 import bestand
+import heizung
 from quellen import NUR_LINK, QUELLEN, RANG, details
 from robots import erlaubt
 
@@ -133,6 +134,8 @@ def zusammenfuehren(treffer):
         e["baujahr_belegt"] = bool(belegt)
         e["titel"] = next((h["titel"] for h in g if not re.match(r"haus (zum kaufen|- \d)", h["titel"], re.I)), g[0]["titel"])
         e["text"] = " . ".join(dict.fromkeys(f"{h['titel']} {h['text']} {h.get('beschreibung', '')}" for h in g))
+        e["heizung"] = list(dict.fromkeys([a for h in g for a in h.get("heizung") or []] + heizung.erkennen(e["text"])))
+        e["bilder"] = list(dict.fromkeys(h["bild"] for h in sorted(g, key=lambda h: h["quelle"] != "immowelt") if h.get("bild")))[:3]
         firmen = {}
         for h in g:
             for f in h["anbieter"]:
@@ -189,7 +192,7 @@ def abrufen(netz):
 def exposes_ergaenzen(netz, treffer, speicher):
     """Baujahr und Grundstück aus Exposés nachladen: nur wo erlaubt, nur einmal je Anzeige, nicht für erkannten Neubau."""
     def laden(quelle):
-        offen = [h for h in treffer if h["quelle"] == quelle and h["url"] not in speicher and bestand.einordnen(h)[0] != "neubau"]
+        offen = [h for h in treffer if h["quelle"] == quelle and "heizung" not in speicher.get(h["url"], {}) and bestand.einordnen(h)[0] != "neubau"]
         for h in offen[:MAX_DETAILS]:
             try:
                 speicher[h["url"]] = details(h["url"], netz.holen(h["url"]))
@@ -213,6 +216,7 @@ def exposes_ergaenzen(netz, treffer, speicher):
         h["wohnflaeche"] = h["wohnflaeche"] or d.get("wohnflaeche")
         h["typ"] = h["typ"] or d.get("haustyp") or ""
         h["zustand"] = d.get("zustand")
+        h["heizung"] = d.get("heizung")
         h["beschreibung"] = d.get("beschreibung", "")
 
 
@@ -235,6 +239,8 @@ def fortschreiben(gruppen, alt, stand, jetzt):
             benutzt.add(vor["id"])
             for feld in ("baujahr", "grundstueck", "wohnflaeche", "zimmer"):  # Angaben aus gerade gesperrten Quellen behalten
                 g[feld] = g[feld] or vor[feld]
+            for feld in ("heizung", "bilder"):
+                g[feld] = g[feld] or vor.get(feld) or []
         links = [dict(l, gesehen=heute) for l in g["links"]]
         da = {l["quelle"] for l in links}
         links += [l for l in (vor["links"] if vor else []) if l["quelle"] not in da and noch_gueltig(l)]
@@ -243,7 +249,7 @@ def fortschreiben(gruppen, alt, stand, jetzt):
         h = dict(
             id=vor["id"] if vor else hashlib.sha1(g["alle_urls"][0].encode()).hexdigest()[:10],
             titel=re.sub(r"[\s!–-]*\bab mtl\..*", "", g["titel"], flags=re.I).strip(), art=bestand.art(g), status=status, grund=grund, preis=g["preis"], wohnflaeche=g["wohnflaeche"],
-            grundstueck=g["grundstueck"], zimmer=g["zimmer"], baujahr=g["baujahr"] if status == "bestand" else None, energieklasse=g["energieklasse"] or None,
+            grundstueck=g["grundstueck"], zimmer=g["zimmer"], baujahr=g["baujahr"] if status == "bestand" else None, energieklasse=g["energieklasse"] or None, heizung=g["heizung"] if status != "neubau" else [], bilder=g["bilder"],
             zustand=g.get("zustand"), versteigerung=g.get("versteigerung"), plz=g["plz"], ort=g["ort"], anbieter=[re.split(r" - | in Vertretung| Inh\. ", f)[0].strip() for f in g["anbieter"]] or (vor["anbieter"] if vor else []), links=links,
             alle_urls=sorted(set(g["alle_urls"]) | set(vor["alle_urls"] if vor else [])),
             eingestellt=min((d for d in (g["eingestellt"], vor and vor["eingestellt"]) if d), default=None),

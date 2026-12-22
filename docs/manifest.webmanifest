@@ -1,1 +1,19 @@
-{"name":"Haus-Ticker Bad Düben","short_name":"Haus-Ticker","start_url":"./","display":"standalone","background_color":"#e9eeea","theme_color":"#ffd400","lang":"de","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{
+ "id": "/haus-ticker/",
+ "name": "Haus-Ticker Bad Düben",
+ "short_name": "Haus-Ticker",
+ "description": "Bestandshäuser in Bad Düben aus neun Quellen, ohne Neubau-Werbung.",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffd400",
+ "theme_color": "#ffd400",
+ "categories": ["lifestyle"],
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ],
+ "shortcuts": [{"name": "Gemerkte Häuser", "url": "./#/gemerkt", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}]
+}

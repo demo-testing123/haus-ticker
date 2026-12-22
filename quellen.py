@@ -5,6 +5,7 @@ import re
 from datetime import date, timedelta
 from urllib.parse import unquote, urljoin
 
+import heizung
 from lzstring import entpacken
 
 PLZ = "04849"
@@ -62,7 +63,7 @@ def vor_tagen(t, heute=None):
 
 def haus(url, titel, **k):
     h = dict(url=url, titel=titel, text="", preis=None, wohnflaeche=None, grundstueck=None, zimmer=None, baujahr=None,
-             typ="", ort="Bad Düben", plz=PLZ, anbieter=[], eingestellt=None, bauzustand="", energieklasse="")
+             typ="", ort="Bad Düben", plz=PLZ, anbieter=[], eingestellt=None, bauzustand="", energieklasse="", bild=None)
     h.update(k)
     return h
 
@@ -84,8 +85,10 @@ def immowelt(t):
         p = c.get("provider") or {}
         firma = "Privatanbieter" if p.get("isPrivateOwner") else (p.get("intermediaryCard") or {}).get("title")
         titel = b.get("headline") or hf.get("title") or "Haus zum Kauf"
+        fotos = (c.get("gallery") or {}).get("images") or []
+        foto = next((f for f in fotos if "FACADE" in ((f.get("classification") or {}).get("name") or "")), fotos[0] if fotos else None)
         liste.append(haus(
-            c["url"].split("?")[0], text(titel), text=text(b.get("description") or ""),
+            c["url"].split("?")[0], text(titel), bild=foto["url"].split("?")[0] + "?w=525&h=394" if foto else None, text=text(b.get("description") or ""),
             preis=roh.get("price") or None, wohnflaeche=fl.get("main"), grundstueck=fl.get("plot"), zimmer=roh.get("nbroom"),
             typ=(hf.get("title") or "").replace(" zum Kauf", ""), plz=a.get("zipCode") or PLZ,
             anbieter=[firma] if firma else [], eingestellt=(c.get("metadata", {}).get("creationDate") or "")[:10] or None,
@@ -109,6 +112,7 @@ def kleinanzeigen(t):
             urljoin("https://www.kleinanzeigen.de", link), titel,
             text=text(such(r"</h3>\s*<p[^>]*>(.*?)</p>", k) or ""), preis=preis(" | ".join(f)),
             wohnflaeche=zahl(such(r"([\d.,]+) m²", flaeche)), zimmer=zahl(such(r"([\d.,]+) Zi", flaeche)),
+            bild=such(r'<img[^>]+src="(https://img\.kleinanzeigen\.de/api/v1/prod-ads/images/[^"]+)"', k),
             anbieter=[html.unescape(firma)] if firma else []))
     return liste
 
@@ -129,7 +133,8 @@ def immosuchmaschine(t):
             preis=preis(such(r"Kaufpreis \| (€[^|]+)", x) or ""),
             wohnflaeche=zahl(such(r"Wohnfläche \| ([\d.,]+)", x) or such(r"([\d.,]+)\s*m² Wohnfl", x)),
             grundstueck=zahl(such(r"([\d.,]+)\s*m² Grundst", x)), zimmer=zahl(such(r"Zimmer \| ([\d.,]+)", x)),
-            typ=such(r"• ([^|]+?) kaufen", x) or "", eingestellt=vor_tagen(x)))
+            typ=such(r"• ([^|]+?) kaufen", x) or "",
+            bild=such(r'<img[^>]+src="(https://www\.immosuchmaschine\.de/fotos/[^"]+)"', k), eingestellt=vor_tagen(x)))
     return liste
 
 
@@ -148,7 +153,8 @@ def trovit(t):
             f"https://de.trovit.com/immobilien/detail/{nummer}", titel,
             text=such(r"Land Sachsen \| (.*?) \| [\d.,]+ \| zimmer", x) or "", preis=preis(x),
             wohnflaeche=zahl(such(r"\| ([\d.,]+) m² \|", x)), zimmer=zahl(such(r"\| ([\d.,]+) \| zimmer", x)),
-            anbieter=[firma] if firma else [], eingestellt=vor_tagen(x), portal=portal.split(" - ")[0].title()))
+            anbieter=[firma] if firma else [], eingestellt=vor_tagen(x),
+            bild=such(r'<img[^>]+src="(https://images\.trovit\.com/[^"]+)"', k), portal=portal.split(" - ")[0].title()))
     return liste
 
 
@@ -180,6 +186,7 @@ def markt(t):
             html.unescape(link), text(such(r'__title">(.*?)</h2>', k) or ""), text=b, preis=preis(such(r'__price-amount">(.*?)</div>', k) or ""),
             wohnflaeche=zahl(such(r"([\d.,]+)\s*m² (?:große )?Wohnfl", b)), zimmer=zahl(such(r"(\d+)[- ]Zimmer", b)),
             grundstueck=zahl(such(r"([\d.]+)\s*m² (?:großes )?Grundst", b)),
+            bild=such(r'<img[^>]+src="(https://imagecache\.markt\.de/[^"]+)"', k),
             eingestellt=f"{tag[3]}-{tag[2]}-{tag[1]}" if tag else None))
     return liste
 
@@ -194,7 +201,8 @@ def reichenbach(t):
             html.unescape(such(r'href="([^"]+)"', k)), text(such(r'thd-card__title">(.*?)</div>', k) or ""), preis=preis(x),
             wohnflaeche=zahl(text(such(r'title="Wohnfläche">(.*?)</span>', k) or "")),
             grundstueck=zahl(text(such(r'title="Grundstücksfläche">(.*?)</span>', k) or "")),
-            zimmer=zahl(text(such(r'title="Zimmer">(.*?)</span>', k) or "")), anbieter=["A. Reichenbach Immobilien"]))
+            zimmer=zahl(text(such(r'title="Zimmer">(.*?)</span>', k) or "")),
+            bild=urljoin("https://reichenbach-immobilien.de", such(r'<img src="(/files/immobilien/[^"]+)"', k) or "") or None, anbieter=["A. Reichenbach Immobilien"]))
     return liste
 
 
@@ -232,8 +240,12 @@ def details(url, t):
              wohnflaeche=zahl(such(r"Wohnfläche \| ([\d.,]+) m²", x)), haustyp=such(r"Haustyp \| ([^|]+)", x),
              zustand=(such(r"Objektzustand \| ([^|]+)", x) or "").strip())
     if "kleinanzeigen.de" in url:
-        d["beschreibung"] = text(such(r'id="viewad-description-text"[^>]*>(.*?)</p>', t) or "")[:3000]
-    return {k: (v.strip() if isinstance(v, str) else v) for k, v in d.items() if v and v != "No information"}
+        volltext = text(such(r'id="viewad-description-text"[^>]*>(.*?)</p>', t) or "")
+        d["beschreibung"] = volltext[:3000]
+    else:
+        volltext = x.split("Bildergalerie")[0].replace(" | ", " ")
+    d = {k: (v.strip() if isinstance(v, str) else v) for k, v in d.items() if v and v != "No information"}
+    return dict(d, heizung=heizung.erkennen(volltext))
 
 
 _IW = "https://www.immowelt.de/suche/kaufen/haus/{}sachsen/bad-duben-04849/ad08de10201"

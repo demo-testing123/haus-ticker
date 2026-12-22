@@ -1,0 +1,254 @@
+"use strict";
+const $ = s => document.querySelector(s);
+const nr = n => n.toLocaleString("de-DE", { maximumFractionDigits: 0 });
+const eur = n => nr(n) + " €";
+const datum = (t, o = { day: "numeric", month: "short", year: "numeric" }) => new Date(t.length === 10 ? t + "T00:00" : t).toLocaleDateString("de-DE", o);
+const lager = {
+  lies(k, d) { try { return JSON.parse(localStorage.getItem("hausticker." + k)) ?? d; } catch { return d; } },
+  schreib(k, v) { try { localStorage.setItem("hausticker." + k, JSON.stringify(v)); } catch { /* privates Fenster */ } },
+};
+const letzterBesuch = lager.lies("besuch", null);
+const gemerkt = new Set(lager.lies("gemerkt", []));
+const namen = {};
+const offen = new Set(); // aufgeklappte Häuser, bleiben beim Neuzeichnen offen
+let daten = null, bereich = "haeuser", gesucht = null, zaehler = 0;
+
+const STERN = "m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z";
+const TEILEN = "M12 15V4m0 0L8 8m4-4 4 4M5 12v7.5h14V12";
+const PFEIL = "m6 9 6 6 6-6";
+
+function el(tag, attr = {}, ...kinder) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attr)) {
+    if (v === false || v == null) continue;
+    if (k === "class") e.className = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  e.append(...kinder.flat().filter(k => k != null && k !== false));
+  return e;
+}
+function bild(pfad) {
+  const s = document.createElementNS("http://www.w3.org/2000/svg", "svg"), p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("aria-hidden", "true"); p.setAttribute("d", pfad); s.append(p);
+  return s;
+}
+const HAUS = "M3 11.5 12 4l9 7.5M5.5 10v10h13V10M10 20v-6h4v6";
+const TEUER_AB = 4000; // € je m² Wohnfläche. Immowelt nennt für Häuser in Bad Düben rund 770 bis 3.260 €
+
+const sicher = u => /^https?:\/\//.test(u) ? u : "#";
+const aussen = (url, attr, ...k) => el("a", { href: sicher(url), target: "_blank", rel: "noopener noreferrer", ...attr }, ...k);
+
+// ---------- Angaben zu einem Haus ----------
+const tag = h => h.eingestellt || (h.entdeckt || "").slice(0, 10) || null;
+const alter = h => tag(h) ? Math.floor((Date.now() - new Date(tag(h) + "T00:00")) / 864e5) : null;
+const istNeu = h => !h.weg && ((h.entdeckt && letzterBesuch && h.entdeckt > letzterBesuch) || (alter(h) !== null && alter(h) <= 7));
+function wann(h) {
+  if (h.weg) return "weg seit " + datum(h.weg);
+  const a = alter(h);
+  return a === null ? "Datum unbekannt" : a <= 0 ? "heute" : a === 1 ? "gestern" : a < 14 ? `vor ${a} Tagen` : datum(tag(h));
+}
+const preis = h => h.preis ? eur(h.preis) : "Preis auf Anfrage";
+const zimmer = h => h.zimmer && String(h.zimmer).replace(".", ",");
+const eckdaten = h => [h.art, h.wohnflaeche && nr(h.wohnflaeche) + " m²", h.zimmer && zimmer(h) + " Zi.", h.baujahr && "Bj. " + h.baujahr].filter(Boolean).map(t => t.replaceAll(" ", "\u00a0")).join(" · ");
+const qm = h => h.preis && h.wohnflaeche ? h.preis / h.wohnflaeche : null;
+const hatGas = h => (h.heizung || []).includes("Gas");
+const zuTeuer = h => qm(h) > TEUER_AB;
+const nachUnten = h => hatGas(h) || zuTeuer(h);
+/** Reihenfolge behalten, aber Gasheizung und Überteuertes ans Ende stellen */
+const ordnen = l => [...l.filter(h => !nachUnten(h)), ...l.filter(nachUnten)];
+const heizung = h => h.heizung?.length ? h.heizung.join(" und ") : null;
+/** Titelfoto direkt vom Portal; klappt eines nicht, das nächste, sonst ein Platzhalter */
+function foto(h, klasse, alt) {
+  const rahmen = el("div", { class: klasse }), quellen = (h.bilder || []).filter(u => /^https:\/\//.test(u));
+  const naechstes = () => {
+    const u = quellen.shift();
+    if (!u) { rahmen.replaceChildren(bild(HAUS)); return; }
+    const i = el("img", { alt, loading: klasse === "foto" ? "lazy" : null, decoding: "async", onerror: naechstes }); i.src = u;
+    rahmen.replaceChildren(i);
+  };
+  naechstes();
+  return rahmen;
+}
+function preissprung(h) {
+  if (h.preise.length < 2) return null;
+  const d = h.preise.at(-1).preis - h.preise.at(-2).preis;
+  return el("span", { class: d < 0 ? "runter" : "rauf" }, (d < 0 ? "▼ " : "▲ ") + eur(Math.abs(d)));
+}
+function merkknopf(h) {
+  const k = el("button", { class: "merken", type: "button", "data-merken": h.id, "aria-pressed": String(gemerkt.has(h.id)), "aria-label": "Merken: " + h.titel }, bild(STERN));
+  k.addEventListener("click", () => {
+    gemerkt.has(h.id) ? gemerkt.delete(h.id) : gemerkt.add(h.id);
+    lager.schreib("gemerkt", [...gemerkt]);
+    document.querySelectorAll(`[data-merken="${h.id}"]`).forEach(x => x.setAttribute("aria-pressed", String(gemerkt.has(h.id))));
+    merkzahl();
+    if (bereich === "gemerkt") zeichneGemerkt();
+  });
+  return k;
+}
+/** Alle Angaben zu einem Haus; wird erst beim Aufklappen gebaut */
+function angaben(h) {
+  const status = { bestand: "Bestandshaus", neubau: "Neubau, aussortiert", unklar: "nicht sicher zuzuordnen" }[h.status];
+  const zeilen = [["Hausart", h.art], ["Wohnfläche", h.wohnflaeche && nr(h.wohnflaeche) + " m²"], ["Grundstück", h.grundstueck && nr(h.grundstueck) + " m²"], ["Zimmer", zimmer(h)], ["Baujahr", h.baujahr],
+    ["Heizung", h.status !== "neubau" && (heizung(h) || "nicht angegeben, bitte nachfragen")], ["Energieklasse", h.energieklasse], ["Zustand", h.zustand], ["Preis je m²", qm(h) && eur(qm(h))],
+    ["Einordnung", h.baujahr ? status : `${status} (${h.grund})`], ["Versteigerung", h.versteigerung], ["Ort", `${h.plz} ${h.ort}`], ["Anbieter", h.anbieter.join(", ")],
+    ["Online", wann(h)], ["Preisverlauf", h.preise.length > 1 && h.preise.map(p => `${datum(p.datum)}: ${eur(p.preis)}`).join(", ")]].filter(z => z[1]);
+  return [foto(h, "titelfoto", "Titelfoto der Anzeige"),
+    el("div", { class: "blatt" },
+      el("h3", {}, h.titel),
+      el("dl", { class: "tafel" }, ...zeilen.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, String(v))])),
+      el("div", { class: "ziele" }, ...h.links.map((l, i) => aussen(l.url, { class: i ? "knopf zweit" : "knopf" }, (i ? "Auch bei " : "Anzeige öffnen bei ") + (namen[l.quelle] || l.quelle))),
+        el("button", { class: "knopf zweit", type: "button", onclick: e => teilen(h, e.currentTarget) }, bild(TEILEN), el("span", {}, "Teilen"))),
+      el("p", { class: "leise" }, "Weitere Bilder und die Beschreibung stehen in der Originalanzeige."))];
+}
+function karte(h) {
+  const id = "a" + ++zaehler, mehr = el("div", { class: "mehr", id, hidden: true });
+  const knopf = el("button", { class: "haus", type: "button", "aria-expanded": "false", "aria-controls": id, onclick() { umklappen(mehr.hidden); } },
+    foto(h, "foto", ""),
+    el("span", { class: "text" },
+      el("span", { class: "zeile" }, el("span", { class: "preis" }, preis(h)), istNeu(h) && el("span", { class: "neu" }, "NEU"), preissprung(h), el("span", { class: "wann" }, wann(h))),
+      el("span", { class: "eck" }, eckdaten(h)),
+      h.status === "neubau" ? el("span", { class: "merkmale" }, h.grund) : el("span", { class: "merkmale" }, el("span", { class: hatGas(h) ? "minus" : null }, heizung(h) ? "Heizung: " + heizung(h) : "Heizung unbekannt"),
+        qm(h) && el("span", { class: zuTeuer(h) ? "minus" : null }, eur(qm(h)) + " je m²"))),
+    el("span", { class: "pfeil" }, bild(PFEIL)));
+  function umklappen(auf) {
+    if (auf && !mehr.firstChild) mehr.append(...angaben(h));
+    mehr.hidden = !auf; knopf.setAttribute("aria-expanded", String(auf));
+    auf ? offen.add(h.id) : offen.delete(h.id);
+  }
+  if (offen.has(h.id)) umklappen(true);
+  return el("li", { "data-haus": h.id }, knopf, merkknopf(h), mehr);
+}
+function karten(l) {
+  const oben = l.filter(h => !nachUnten(h)), unten = l.filter(nachUnten);
+  return [...oben.map(karte), unten.length && oben.length ? el("li", { class: "trenner" }, `Mit Gasheizung oder über ${eur(TEUER_AB)} je m²`) : null, ...unten.map(karte)].filter(Boolean);
+}
+const leer = t => el("li", { class: "leer" }, t);
+
+// ---------- Bereiche ----------
+function zeichneHaeuser() {
+  const f = new FormData($("#filter")), g = k => f.get(k), best = daten.haeuser.filter(h => !h.weg && h.status === "bestand");
+  const l = best.filter(h => h.id === gesucht || (g("freizeit") || g("art") === "Wochenendhaus" || h.art !== "Wochenendhaus") && (!g("preis") || (h.preis && h.preis <= +g("preis")))
+    && (!g("flaeche") || h.wohnflaeche >= +g("flaeche")) && (!g("art") || h.art === g("art")) && !(g("ohnegas") && hatGas(h)));
+  const inf = x => x || Infinity;
+  if (g("sort") === "preis") l.sort((a, b) => inf(a.preis) - inf(b.preis));
+  if (g("sort") === "qm") l.sort((a, b) => inf(qm(a)) - inf(qm(b)));
+  if (g("sort") === "grund") l.sort((a, b) => (b.grundstueck || 0) - (a.grundstueck || 0));
+  $("#liste").replaceChildren(...(l.length ? karten(l) : [leer("Mit diesen Filtern ist kein Haus dabei. Preis oder Wohnfläche lockerer einstellen.")]));
+  $("#zahl").textContent = l.length === best.length ? `${best.length} Häuser` : `${l.length} von ${best.length} Häusern`;
+}
+function zeichneGemerkt() {
+  const l = daten.haeuser.filter(h => gemerkt.has(h.id));
+  $("#l-gemerkt").replaceChildren(...(l.length ? karten(l) : [leer("Noch nichts gemerkt. Tippe bei einem Haus auf den Stern, dann steht es hier.")]));
+}
+function merkzahl() {
+  const n = daten.haeuser.filter(h => gemerkt.has(h.id)).length;
+  $("#z-gemerkt").hidden = !n; $("#z-gemerkt").textContent = n;
+}
+function kasten(id, titel, l) {
+  const d = $(id); d.hidden = !l.length;
+  d.querySelector("summary").textContent = `${titel} (${l.length})`;
+  d.querySelector("ul").replaceChildren(...l.map(karte));
+}
+function zeichneAussortiert() {
+  const a = daten.haeuser.filter(h => !h.weg);
+  kasten("#d-unklar", "Nicht sicher zuzuordnen", a.filter(h => h.status === "unklar"));
+  kasten("#d-weg", "Nicht mehr im Angebot", daten.haeuser.filter(h => h.weg && h.status === "bestand"));
+  kasten("#d-neubau", "Neubau", a.filter(h => h.status === "neubau"));
+}
+function laufband(l) {
+  const eintrag = (h, zu) => el("a", { href: "#/haus/" + h.id, tabindex: zu ? "-1" : null, "aria-hidden": zu ? "true" : null }, `${wann(h)}: ${preis(h)} · ${eckdaten(h)}`);
+  const n = ordnen(l.filter(tag)).slice(0, 10);
+  $("#band").hidden = !n.length; $("#lauf").style.setProperty("--dauer", n.length * 6 + "s");
+  $("#lauf").replaceChildren(...n.map(h => eintrag(h, false)), ...n.map(h => eintrag(h, true)));
+}
+function zeichneStand() {
+  const min = Math.round((Date.now() - new Date(daten.stand)) / 6e4);
+  const vor = min < 2 ? "gerade eben" : min < 60 ? `vor ${min} Minuten` : min < 120 ? "vor einer Stunde" : min < 2880 ? `vor ${Math.round(min / 60)} Stunden` : `vor ${Math.round(min / 1440)} Tagen`;
+  $("#stand").textContent = (navigator.onLine ? "" : "Offline. ") + `${daten.haeuser.filter(h => !h.weg && h.status === "bestand").length} Bestandshäuser, Stand ${vor}`;
+}
+function zeichneAlles() {
+  const a = daten.haeuser.filter(h => !h.weg), best = a.filter(h => h.status === "bestand");
+  daten.quellen.forEach(q => namen[q.id] = q.name);
+  const wahl = $("[name=art]"), jetzt = wahl.value, arten = [...new Set(best.map(h => h.art))].sort();
+  wahl.replaceChildren(el("option", { value: "" }, "alle"), ...arten.map(x => el("option", { value: x }, x)));
+  wahl.value = arten.includes(jetzt) ? jetzt : "";
+  zeichneStand(); laufband(best.filter(h => h.art !== "Wochenendhaus")); zeichneHaeuser(); zeichneGemerkt(); merkzahl();
+  zeichneAussortiert();
+  $("#quellen").replaceChildren(...daten.quellen.map(q => el("li", {}, aussen(q.start, {}, q.name), el("span", {}, q.anzahl === 1 ? "1 Anzeige" : q.anzahl + " Anzeigen"),
+    q.ok ? el("small", {}, q.art + (q.hinweis ? ", teilweise gelesen: " + q.hinweis : "")) : el("small", { class: "aus" }, "Zuletzt gestört: " + q.hinweis + (q.letzter_erfolg ? ". Letzter Erfolg " + datum(q.letzter_erfolg) : "")))));
+  $("#selbst").replaceChildren(...daten.nur_link.map(n => el("li", {}, aussen(n.url, {}, n.name))));
+}
+
+// ---------- Zu einem Haus springen (Laufband, geteilter Link) ----------
+function springe(id) {
+  const h = daten.haeuser.find(x => x.id === id);
+  if (!h) { history.replaceState(null, "", "#/" + bereich); $("#stand").textContent = "Dieses Haus ist nicht mehr im Ticker."; return; }
+  const inListe = h.status === "bestand" && !h.weg;
+  gesucht = id; offen.add(id); // wird auch gezeigt, wenn der Filter es sonst ausblendet
+  zeige(inListe ? "haeuser" : "aussortiert");
+  if (inListe) zeichneHaeuser(); else { zeichneAussortiert(); $(h.weg ? "#d-weg" : "#d-" + h.status).open = true; }
+  gesucht = null;
+  history.replaceState(null, "", "#/" + bereich);
+  const ziel = $(`#s-${bereich} [data-haus="${id}"]`);
+  ziel.scrollIntoView({ block: "start" }); ziel.querySelector(".haus").focus({ preventScroll: true });
+}
+async function teilen(h, knopf) {
+  const url = location.origin + location.pathname + "#/haus/" + h.id, text = `${preis(h)} · ${eckdaten(h)}`;
+  try {
+    if (navigator.share) await navigator.share({ title: h.titel, text, url });
+    else { const t = knopf.querySelector("span"); await navigator.clipboard.writeText(`${h.titel}\n${text}\n${url}`); t.textContent = "Link kopiert"; setTimeout(() => t.textContent = "Teilen", 2500); }
+  } catch { /* abgebrochen */ }
+}
+
+// ---------- Wege: #/haeuser, #/gemerkt, #/aussortiert, #/mehr und #/haus/<id> ----------
+const BEREICHE = ["haeuser", "gemerkt", "aussortiert", "mehr"];
+function zeige(b) {
+  if (b !== bereich) $("#inhalt").scrollTop = 0;
+  bereich = b;
+  if (b === "gemerkt" && daten) zeichneGemerkt();
+  for (const x of BEREICHE) $("#s-" + x).hidden = x !== b;
+  document.querySelectorAll("#menue a").forEach(a => a.hash === "#/" + b ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+}
+function weg() {
+  const [, wo, id] = location.hash.split("/");
+  if (wo === "haus" && id) { if (daten) springe(id); else zeige("haeuser"); }
+  else zeige(BEREICHE.includes(wo) ? wo : "haeuser");
+}
+addEventListener("hashchange", weg);
+
+// ---------- Laden ----------
+async function lade() {
+  const k = $("#neu-laden"); k.classList.add("laedt");
+  try {
+    const r = await fetch("data/haeuser.json", { cache: "no-cache" });
+    if (!r.ok) throw Error(r.status);
+    const n = await r.json();
+    if (!daten || daten.stand !== n.stand) { daten = n; zeichneAlles(); weg(); lager.schreib("besuch", new Date().toISOString()); } else zeichneStand();
+  } catch {
+    if (daten) zeichneStand(); else $("#stand").textContent = "Angebote nicht geladen. Internet prüfen und oben rechts aktualisieren.";
+  } finally { k.classList.remove("laedt"); }
+}
+const alt = lager.lies("filter", {});
+for (const e of $("#filter").elements) if (e.name in alt && e.name !== "art") e.type === "checkbox" ? e.checked = alt[e.name] : e.value = alt[e.name];
+$("#filter").addEventListener("change", () => {
+  const o = {}; for (const e of $("#filter").elements) o[e.name] = e.type === "checkbox" ? e.checked : e.value;
+  lager.schreib("filter", o); if (daten) zeichneHaeuser();
+});
+$("#filter").addEventListener("submit", e => e.preventDefault());
+$("#halt").addEventListener("click", e => { const h = $("#lauf").classList.toggle("halt"); e.currentTarget.textContent = h ? "▶" : "❚❚"; e.currentTarget.setAttribute("aria-label", h ? "Laufband starten" : "Laufband anhalten"); });
+$("#neu-laden").addEventListener("click", lade);
+addEventListener("online", lade); addEventListener("offline", () => daten && zeichneStand());
+document.addEventListener("visibilitychange", () => { if (!document.hidden) lade(); });
+setInterval(lade, 6e5);
+
+// ---------- Installation ----------
+const alsApp = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+$("#anleitung").hidden = alsApp;
+let angebot = null;
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); angebot = e; $("#installieren").hidden = false; });
+addEventListener("appinstalled", () => { $("#installieren").hidden = true; $("#anleitung").hidden = true; });
+$("#installieren").addEventListener("click", async () => { if (!angebot) return; angebot.prompt(); await angebot.userChoice; angebot = null; $("#installieren").hidden = true; });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => { /* App läuft auch ohne, nur nicht offline */ });
+
+weg(); lade();

@@ -20,7 +20,9 @@ Von Hand starten: Reiter *Actions* → *Ticker aktualisieren* → *Run workflow*
 - `robots.txt` wird vor jedem Abruf geprüft (`robots.py`, mit Platzhaltern). Lehnt ein Anbieter ab, wird das nicht umgangen. Er steht dann nur als Link auf der Seite.
 - Kleinanzeigen und Trovit weisen GitHubs Server zeitweise ab. Ein Lauf vom eigenen PC (`python sammeln.py`, dann committen und pushen) frischt sie auf. Ihre Anzeigen gelten danach noch zehn Tage.
 - Höchstens ein Abruf alle 2,5 Sekunden je Anbieter.
-- Gespeichert werden Eckdaten und der Link zum Original. Keine Bilder, keine Beschreibungstexte, keine Namen von Privatleuten.
+- Gespeichert werden Eckdaten und der Link zum Original. Keine Beschreibungstexte, keine Namen von Privatleuten.
+- Fotos werden nicht kopiert: Gespeichert ist nur die Adresse, das Gerät lädt sie direkt vom Portal. Fehlt ein Foto oder sperrt das Portal, erscheint ein Platzhalter.
+- Die Heizungsart kommt aus dem Anzeigentext (`heizung.py`). Häuser mit Gasheizung und Häuser über 4.000 € je m² Wohnfläche (`TEUER_AB` in `docs/app.js`) stehen immer unten.
 
 ## Lokal
 

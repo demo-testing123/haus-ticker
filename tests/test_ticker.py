@@ -5,6 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
 import bestand
+import heizung
 import quellen
 import sammeln
 from robots import erlaubt
@@ -69,6 +70,16 @@ class Lesen(unittest.TestCase):
     def test_alter(self):
         self.assertEqual(quellen.vor_tagen("vor 5 Tagen", HEUTE), "2026-12-17")
         self.assertIsNone(quellen.vor_tagen("Vor 30+ Tagen", HEUTE))
+
+
+class Heizung(unittest.TestCase):
+    def test_arten(self):
+        for t, a in (("Vaillant Gas-Brennwertheizung (Baujahr 2009)", ["Gas"]), ("Gaszentralheizung aus 2000", ["Gas"]), ("Heizungsanlage (Gastherme aus dem Jahr 2018)", ["Gas"]),
+                     ("Beheizung erfolgt über eine Gas-Therme", ["Gas"]), ("Heizungsart: Zentralheizung - Wesentliche Energieträger: Gas Anbieter", ["Gas"]),
+                     ("Ölzentralheizung der Firma Klöckner (1997) * Gasanschluss", ["Öl"]), ("1997 Buderus Öl-Heizung", ["Öl"]), ("Energieträger: Öl - Endenergie", ["Öl"]),
+                     ("moderne Wärmepumpe, Wesentliche Energieträger: Strom", ["Wärmepumpe"]), ("Anschluss für Wärmepumpe", []), ("ältere Festbrennstoffheizung", ["Holz/Kohle"]),
+                     ("Heizung mit Kohle/Holz zusätzlich Elektroheizungen", ["Holz/Kohle", "Strom"]), ("Fußbodenheizung in Küche und Bad, Glasfaser, Kaminofen", []), ("", [])):
+            self.assertEqual(heizung.erkennen(t), a, t)
 
 
 class Robots(unittest.TestCase):

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T16:22:34+00:00",
+ "stand": "2026-12-22T16:34:41+00:00",
  "ort": "Bad Düben",
  "plz": "04849",
  "quellen": [
@@ -12,7 +12,7 @@
    "anzahl": 9,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
+   "letzter_erfolg": "2026-12-22T16:34:41+00:00"
   },
   {
    "id": "immowelt",
@@ -23,7 +23,7 @@
    "anzahl": 63,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
+   "letzter_erfolg": "2026-12-22T16:34:41+00:00"
   },
   {
    "id": "kleinanzeigen",
@@ -34,7 +34,7 @@
    "anzahl": 52,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
+   "letzter_erfolg": "2026-12-22T16:34:41+00:00"
   },
   {
    "id": "immosuchmaschine",
@@ -45,7 +45,7 @@
    "anzahl": 18,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
+   "letzter_erfolg": "2026-12-22T16:34:41+00:00"
   },
   {
    "id": "trovit",
@@ -56,7 +56,7 @@
    "anzahl": 15,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
+   "letzter_erfolg": "2026-12-22T16:34:41+00:00"
   },
   {
    "id": "markt",
@@ -67,7 +67,7 @@
    "anzahl": 20,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
+   "letzter_erfolg": "2026-12-22T16:34:41+00:00"
   },
   {
    "id": "1a",
@@ -78,7 +78,7 @@
    "anzahl": 10,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
+   "letzter_erfolg": "2026-12-22T16:34:41+00:00"
   },
   {
    "id": "zvg",
@@ -89,7 +89,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
+   "letzter_erfolg": "2026-12-22T16:34:41+00:00"
   },
   {
    "id": "kip",
@@ -100,7 +100,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
+   "letzter_erfolg": "2026-12-22T16:34:41+00:00"
   }
  ],
  "nur_link": [
@@ -150,6 +150,14 @@
    "zimmer": 4,
    "baujahr": 1949,
    "energieklasse": "H",
+   "heizung": [
+    "Holz/Kohle"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/9/f/8/5/9f8507d8-68a8-4e27-a313-6a3155720715.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/52730f8e-7e8f-417b-87ad-16c540d9897f?rule=$_2.AUTO",
+    "https://www.immosuchmaschine.de/fotos/thumbs/061/034/61034629-1797570971.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -187,7 +195,7 @@
    ],
    "eingestellt": "2026-12-17",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -208,6 +216,13 @@
    "zimmer": 4,
    "baujahr": 1990,
    "energieklasse": null,
+   "heizung": [
+    "Öl"
+   ],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41ac6bad-42a7-47ac-82f6-b9cd401898d5?rule=$_2.AUTO",
+    "https://www.immosuchmaschine.de/fotos/thumbs/061/033/61033124-1797570351.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -231,7 +246,7 @@
    ],
    "eingestellt": "2026-12-17",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -252,6 +267,14 @@
    "zimmer": 10,
    "baujahr": 1932,
    "energieklasse": "F",
+   "heizung": [
+    "Gas"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/b/8/3/4/b8348390-8c5e-476d-82d7-b48febf380e9.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/2100161a-e7d3-42a0-ad3a-1e90f68a7b4c?rule=$_2.AUTO",
+    "https://images.trovit.com/v1/eyJrZXkiOiJtZWhyZ2VuZXJhdGlvbmVuaGF1c19pbl93ZWxsYXVuZV9paHJfdHJhdW1fdm9tX2xlYmVuX21pdF92aWVsX3BsYXR6X3VuZF9nYXJ0ZW5fNDU2MDAwNDc5NzUwMTkxMjU3MC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJERSIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ=="
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -289,7 +312,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -310,6 +333,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://www.immosuchmaschine.de/fotos/thumbs/061/027/61027386-1797486803.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -327,7 +354,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -348,6 +375,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://www.immosuchmaschine.de/fotos/thumbs/061/027/61027385-1797486803.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -365,7 +396,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -386,6 +417,14 @@
    "zimmer": 7,
    "baujahr": 1936,
    "energieklasse": null,
+   "heizung": [
+    "Holz/Kohle"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/5/d/2/c/5d2cbb04-22d8-49d5-81af-97241a132a28.jpg?w=525&h=394",
+    "https://reichenbach-immobilien.de/files/immobilien/400149114/400149114_01.jpg",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/5593fe5c-eef9-4dd2-ae32-f4c0678f0438?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -429,7 +468,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -450,6 +489,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://www.immosuchmaschine.de/fotos/thumbs/061/010/61010722-1797400777.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -467,7 +510,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -488,6 +531,12 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": "A+",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/3/1/5/8/31584216-e2d2-4cd3-8d89-5a42913e7cd9.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ec96c332-77af-4e49-abcb-01e09c5c55c2?rule=$_2.AUTO",
+    "https://imagecache.markt.de/JIpwGsJIIUEslPXahGok1T2xR94=/260x340/images_classifieds/a1/ca/7edd-bc75-4ac7-affe-9cc8b962c1b7/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -519,7 +568,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -540,6 +589,12 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": "A+",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/4/1/e/3/41e3c055-46c1-4b12-a8c2-2f49dc106e40.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b3706c8f-83fb-41b2-af6f-46a35170c152?rule=$_2.AUTO",
+    "https://imagecache.markt.de/5b6d2Td8IT3ODnjrT5xm26O0R20=/260x340/images_classifieds/a5/1e/664f-2fa5-42e7-bbcc-7adae6f15288/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -571,7 +626,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -592,6 +647,12 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/d/c/3/f/dc3fb392-a2e5-4da6-a6c7-3bdd4797ced0.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d127d7d-2b43-44ed-b503-de05027d81e5?rule=$_2.AUTO",
+    "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzQ1MF8wMDBfMDBfZXVyXzE2Nl83Nl9tXzkyMjAwMDU3OTc0MTU1NDYxMjUuanBnIiwiYnJhbmQiOiJ0cm92aXQiLCJjb3VudHJ5IjoiREUiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0="
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -629,7 +690,7 @@
    ],
    "eingestellt": "2026-12-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -650,6 +711,12 @@
    "zimmer": 1,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/2/b/5/7/2b57001f-fe15-4f3f-b1a9-fa045150c290.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bf967d8a-141c-46fa-be85-533a3ad43b6f?rule=$_2.AUTO",
+    "https://imagecache.markt.de/myiSQh5bMXzrAVTbmmrGIar3sKU=/260x340/images_classifieds/72/a1/a837-08e6-41a1-86b9-ebd07e753732/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -681,7 +748,7 @@
    ],
    "eingestellt": "2026-12-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -702,6 +769,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://www.immosuchmaschine.de/fotos/thumbs/060/846/60846077-1796449215.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -719,7 +790,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -740,6 +811,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://www.immosuchmaschine.de/fotos/thumbs/060/846/60846076-1796449215.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -757,7 +832,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -778,6 +853,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://www.immosuchmaschine.de/fotos/thumbs/060/846/60846097-1796449241.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -795,7 +874,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -816,6 +895,10 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/5/1/4/1/514158ff-8e18-41f1-99bd-28d93c6feb1e.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04838",
@@ -835,7 +918,7 @@
    ],
    "eingestellt": "2026-12-01",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -856,6 +939,11 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/6/6/9/1/66911450-5054-4b12-9c8b-c6416eee22f3.jpg?w=525&h=394",
+    "https://imagecache.markt.de/3cofEVuzy5rqZt0tVsAf-CiGlus=/260x340/images_classifieds/27/9b/e3b2-d4fd-4f89-9a5c-ae0fc21e5869/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -881,7 +969,7 @@
    ],
    "eingestellt": "2026-11-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -902,6 +990,11 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/5/1/1/f/511f3ed1-37e0-4912-bf9f-d3722e74fb53.jpg?w=525&h=394",
+    "https://imagecache.markt.de/G1AhJ52CuSI6rDx01JFiHtvG1RQ=/260x340/images_classifieds/a3/9a/d664-0f20-4d44-bd33-cf549cf885ae/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -927,7 +1020,7 @@
    ],
    "eingestellt": "2026-11-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -948,6 +1041,14 @@
    "zimmer": 10,
    "baujahr": 1870,
    "energieklasse": null,
+   "heizung": [
+    "Gas"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/6/8/3/f/683fb468-9564-442c-a55a-d1e3f029ddb2.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93698b4b-2060-4d7e-a392-d21385024c65?rule=$_2.AUTO",
+    "https://images.trovit.com/v1/eyJrZXkiOiJncm9zc3p1Z2lnZXNfcmVpaGVuaGF1c19pbl9iYWRfZHViZW5fenVfdmVya2F1ZmVuX3NhbmllcnVuZ3NiZWRhcmZfdW5kX3ZpZWxfcGxhdHpfZnVyX25ldWVfaWRlZW5fNzgxMDAwMzc5NTg2MDIyMjY0NC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJERSIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ=="
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -985,7 +1086,7 @@
    ],
    "eingestellt": "2026-11-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1006,6 +1107,12 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/0/0/d/d/00dd0118-1760-4535-99af-64eec4f5a3ca.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a0/a0cd4481-2731-4113-b996-ceabb8a9906b?rule=$_1.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5e48ffdb-f1a2-4b95-abca-88e859a9c937?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1033,7 +1140,7 @@
    ],
    "eingestellt": "2026-11-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1054,6 +1161,11 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": "E",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/a/6/6/6/a666f985-8074-40fc-8beb-851641719eff.jpg?w=525&h=394",
+    "https://www.immosuchmaschine.de/fotos/thumbs/060/872/60872344-1796707239.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1079,7 +1191,7 @@
    ],
    "eingestellt": "2026-11-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": []
   },
@@ -1095,6 +1207,11 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/2/7/4/7/27473137-8114-4ea3-82be-718259432c5f.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e5/e551dcbe-8434-4437-a677-6635ee7af481?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1120,7 +1237,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1141,6 +1258,12 @@
    "zimmer": 3,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/2/e/a/b/2eab3ba1-9b72-425c-baf4-6685fbf74e7d.jpg?w=525&h=394",
+    "https://mms.immowelt.de/9/1/9/8/919808bc-1289-4ce2-a1b3-81562f78c4c7.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/aea70faf-1011-4903-9536-c0d4bdf1623b?rule=$_1.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1175,7 +1298,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1196,6 +1319,11 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": "A+",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/9/8/f/0/98f0579d-fe61-4059-8989-aa5219086909.png?w=525&h=394",
+    "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzMyMV8yMjBfMDBfZXVyXzk4X21fMjE1MDAwNTc5NDczNzA3NzgzMC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJERSIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ=="
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1227,7 +1355,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1248,6 +1376,10 @@
    "zimmer": 3,
    "baujahr": null,
    "energieklasse": "A",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/d/9/5/2/d952287b-aa1d-4aa7-8147-b0430bd34d03.png?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1273,7 +1405,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1294,6 +1426,11 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": "A+",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/9/9/5/9/99598d61-6626-43f1-9605-56a3d0e33505.png?w=525&h=394",
+    "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzQzMF8zODBfMDBfZXVyXzEzMV9tXzIzMjAwMDU3OTQ3MzcwNzc4NDMuanBnIiwiYnJhbmQiOiJ0cm92aXQiLCJjb3VudHJ5IjoiREUiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0="
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1319,7 +1456,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1340,6 +1477,11 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": "A+",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/f/3/d/2/f3d2977b-bc6e-46bc-adc6-6103ea97accb.png?w=525&h=394",
+    "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzM3NV81MDBfMDBfZXVyXzE0OF9tXzIxNjAwMDU3OTQ3MzcwNzc4MzEuanBnIiwiYnJhbmQiOiJ0cm92aXQiLCJjb3VudHJ5IjoiREUiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0="
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1371,7 +1513,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1392,6 +1534,10 @@
    "zimmer": 3,
    "baujahr": null,
    "energieklasse": "A",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/6/e/f/8/6ef8c406-8610-4632-b726-6609f06466c8.png?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1417,7 +1563,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1438,6 +1584,11 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": "A+",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/6/2/3/7/62371cdd-5746-44d1-8d62-dda8608d4809.jpg?w=525&h=394",
+    "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzM3NV80MTBfMDBfZXVyXzg4X21fMjE5MDAwNTc5NDczNzA3NzgzMy5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJERSIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ=="
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1463,7 +1614,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1484,6 +1635,12 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": "A+",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/1/6/5/a/165a5bd1-0ea6-4c4d-993d-293798d48122.jpg?w=525&h=394",
+    "https://mms.immowelt.de/a/0/3/0/a0300114-9545-486a-8861-9f8eb17229f6.png?w=525&h=394",
+    "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzMyOV8yMjBfMDBfZXVyXzEwN19tXzcxNjAwMDU3OTQ5MDk4MzgzMzAuanBnIiwiYnJhbmQiOiJ0cm92aXQiLCJjb3VudHJ5IjoiREUiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0="
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1518,7 +1675,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1539,6 +1696,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": "A+",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/1/d/9/e/1d9e1fb8-95df-4fff-9411-539f9de83e56.png?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1570,7 +1731,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1591,6 +1752,10 @@
    "zimmer": 3.5,
    "baujahr": null,
    "energieklasse": "A+",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/b/e/2/7/be27625b-a675-4b27-adef-27855a21d2f4.png?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1622,7 +1787,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1643,6 +1808,13 @@
    "zimmer": 2,
    "baujahr": 1963,
    "energieklasse": "H",
+   "heizung": [
+    "Öl"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/b/1/6/c/b16c87f7-43ba-4ffe-ada5-6e81345b0cf5.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d9abb06-234b-4dc3-91fa-b58533c8e122?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1668,7 +1840,7 @@
    ],
    "eingestellt": "2026-11-06",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1689,6 +1861,12 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/d/9/7/f/d97fc8f9-8091-4ff0-8e2d-15c583197c9a.jpg?w=525&h=394",
+    "https://mms.immowelt.de/7/e/e/0/7ee0cef5-6d82-48eb-89ce-4335b87b0ebe.jpg?w=525&h=394",
+    "https://mms.immowelt.de/8/2/e/3/82e38781-edb4-426a-8073-06f946cdd526.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1718,7 +1896,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1739,6 +1917,12 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/f/7/6/5/f76576db-4307-4e87-b0f2-7ed02158cdc3.jpg?w=525&h=394",
+    "https://mms.immowelt.de/5/0/9/0/5090e409-5133-4424-9c27-fee636f6e076.jpg?w=525&h=394",
+    "https://www.immosuchmaschine.de/fotos/thumbs/060/187/60187970-1795417677.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1773,7 +1957,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1794,6 +1978,12 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/7/3/e/a/73ea5d57-f938-4565-9a69-b22024156f49.jpg?w=525&h=394",
+    "https://mms.immowelt.de/f/f/5/2/ff52a8b2-9f0b-4600-9356-29da07212397.jpg?w=525&h=394",
+    "https://imagecache.markt.de/LqZ0ax8D_T5fUcJckUxgt4ddyM4=/260x340/images_classifieds/14/cc/cdf2-986d-4961-9e8b-a52fed60c910/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1821,7 +2011,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1842,6 +2032,11 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/a/7/b/4/a7b45a52-fa7f-4f4c-8970-297fe2a98a3d.jpg?w=525&h=394",
+    "https://mms.immowelt.de/d/f/3/a/df3aa680-9764-4be6-aa94-09f44b498b9c.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1863,7 +2058,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1884,6 +2079,12 @@
    "zimmer": 8,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/2/5/c/3/25c33e9b-e240-4f25-bd67-0f615051cff6.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd461be4-eaeb-448b-b1da-c4eaef712a0c?rule=$_2.AUTO",
+    "https://imagecache.markt.de/xfnQBT5lh9m-ztG0mJEXFCpKyDE=/260x340/images_classifieds/22/af/17a9-0865-41c8-8ad3-b5e59726e9e6/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1915,7 +2116,7 @@
    ],
    "eingestellt": "2026-10-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1936,6 +2137,14 @@
    "zimmer": 4,
    "baujahr": 1932,
    "energieklasse": null,
+   "heizung": [
+    "Öl"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/d/8/7/e/d87e7419-73dd-454f-bcd1-4da3559c13cb.jpg?w=525&h=394",
+    "https://reichenbach-immobilien.de/files/immobilien/171398590/171398590_01.jpg",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a1/a1a3d84e-586d-4c00-83e0-459b31f49917?rule=$_1.AUTO"
+   ],
    "zustand": "Saniert",
    "versteigerung": null,
    "plz": "04849",
@@ -1967,7 +2176,7 @@
    ],
    "eingestellt": "2026-10-01",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -1988,6 +2197,11 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/b/9/5/c/b95c172f-96db-4913-b241-283dd93e25f0.jpg?w=525&h=394",
+    "https://mms.immowelt.de/4/1/0/4/4104d632-2002-46a9-a164-c56b946c02a2.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2009,7 +2223,7 @@
    ],
    "eingestellt": "2026-09-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2030,6 +2244,10 @@
    "zimmer": 4,
    "baujahr": 2021,
    "energieklasse": "A",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/6/c/b/d/6cbd9735-b63f-43ab-9310-73e927d00274.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2049,7 +2267,7 @@
    ],
    "eingestellt": "2026-09-10",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2070,6 +2288,14 @@
    "zimmer": 4,
    "baujahr": 2006,
    "energieklasse": "C",
+   "heizung": [
+    "Gas"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/0/3/a/1/03a19d02-6cb7-4705-88a3-eddefb7658d3.jpg?w=525&h=394",
+    "https://reichenbach-immobilien.de/files/immobilien/170430516/170430516_01.jpg",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/9608a173-c89e-4b98-ad52-53300a436032?rule=$_1.AUTO"
+   ],
    "zustand": "Gepflegt",
    "versteigerung": null,
    "plz": "04849",
@@ -2107,7 +2333,7 @@
    ],
    "eingestellt": "2026-09-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2128,6 +2354,10 @@
    "zimmer": 6,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/c/c/4/6/cc46502f-b925-43ca-b7b2-ccf2bf048d20.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2147,7 +2377,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2168,6 +2398,10 @@
    "zimmer": 6,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/3/1/5/0/31503059-2e12-4f0d-bd2c-f9328a7e66f9.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2187,7 +2421,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2208,6 +2442,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/6/3/e/9/63e92423-6be1-4bf6-b661-79f8c50a8427.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2227,7 +2465,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2248,6 +2486,14 @@
    "zimmer": 4,
    "baujahr": 1936,
    "energieklasse": null,
+   "heizung": [
+    "Öl"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/e/3/e/7/e3e70e56-bdf4-40d0-ac89-594c3cd6474f.jpg?w=525&h=394",
+    "https://reichenbach-immobilien.de/files/immobilien/169440391/169440391_01.jpg",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd2b4927-34f2-45d5-9fd5-4522aaeba856?rule=$_2.AUTO"
+   ],
    "zustand": "Need of renovation",
    "versteigerung": null,
    "plz": "04849",
@@ -2279,7 +2525,7 @@
    ],
    "eingestellt": "2026-07-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2300,6 +2546,13 @@
    "zimmer": 4,
    "baujahr": 1998,
    "energieklasse": null,
+   "heizung": [
+    "Gas"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/6/e/3/f/6e3f131f-2259-42c1-9d58-ffa51f63aaf2.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/144764e0-5eb9-4629-a5f1-915bfc354ae6?rule=$_1.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2325,7 +2578,7 @@
    ],
    "eingestellt": "2026-07-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2346,6 +2599,10 @@
    "zimmer": 1,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/8/c/a/a/8caac39b-c9d5-4fe5-8e6a-e0e1c15ffd92.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2365,7 +2622,7 @@
    ],
    "eingestellt": "2026-07-13",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2386,6 +2643,14 @@
    "zimmer": 3,
    "baujahr": 1970,
    "energieklasse": null,
+   "heizung": [
+    "Gas"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/7/0/7/a/707ac672-5bec-49e6-8f5f-aa1c33638fc9.jpg?w=525&h=394",
+    "https://reichenbach-immobilien.de/files/immobilien/168027692/168027692_01.jpg",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b8bd56f-93db-4345-b04f-cabf5a77acd7?rule=$_2.AUTO"
+   ],
    "zustand": "Gepflegt",
    "versteigerung": null,
    "plz": "04849",
@@ -2423,7 +2688,7 @@
    ],
    "eingestellt": "2026-05-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2444,6 +2709,14 @@
    "zimmer": 3,
    "baujahr": 1940,
    "energieklasse": null,
+   "heizung": [
+    "Gas"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/1/2/e/b/12eb6819-befd-4636-bb6d-b2779fb0fbb8.jpg?w=525&h=394",
+    "https://reichenbach-immobilien.de/files/immobilien/167502949/167502949_01.jpg",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/dd31232b-0e71-4210-a26d-abe5296884b3?rule=$_1.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2475,7 +2748,7 @@
    ],
    "eingestellt": "2026-05-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2496,6 +2769,14 @@
    "zimmer": 6,
    "baujahr": 1906,
    "energieklasse": null,
+   "heizung": [
+    "Öl"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/6/c/9/6/6c968d1c-2d67-4318-9bf7-02c62c2b6117.jpg?w=525&h=394",
+    "https://reichenbach-immobilien.de/files/immobilien/172360839/172360839_01.jpg",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0c/0cdc1cc9-74ea-480f-b387-78f07b1f8ce0?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2527,7 +2808,7 @@
    ],
    "eingestellt": "2026-05-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2548,6 +2829,10 @@
    "zimmer": 7,
    "baujahr": 2012,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/8/2/b/f/82bf835f-0291-4b91-b8ad-1ae8fcb1b6ea.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2567,7 +2852,7 @@
    ],
    "eingestellt": "2026-02-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2588,6 +2873,11 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/3/2/6/e/326e8099-2f7c-4684-91b6-f114152bf9ac.jpg?w=525&h=394",
+    "https://imagecache.markt.de/dEJeiG3VG_vmyGiF9nDHAE-RuGw=/260x340/images_classifieds/4a/25/9144-f185-42c4-ba52-d3a5a4df1b68/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2613,7 +2903,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2634,6 +2924,11 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/3/b/f/d/3bfd34c7-ec65-4696-a475-60372cc2da84.jpg?w=525&h=394",
+    "https://imagecache.markt.de/Ujf3bHcy9CdlJgZGyoPs7PcKZiM=/260x340/images_classifieds/fc/20/a1cf-d106-4edf-9065-17bc55f7ab95/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2659,7 +2954,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2680,6 +2975,11 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/0/0/0/8/00087aae-b1f4-4549-ac5a-a7587e89d9d2.jpg?w=525&h=394",
+    "https://imagecache.markt.de/YC_xrBATaWq6F01jg3kCS66HKmk=/260x340/images_classifieds/65/5d/ec84-3d8e-4592-adec-957a048bd4c3/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2705,7 +3005,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2726,6 +3026,11 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/c/b/0/d/cb0da2f1-bc28-4190-a533-096cb19adb78.jpg?w=525&h=394",
+    "https://imagecache.markt.de/bR_c4yWZHGIiKH5U5MYEm-8dL3s=/260x340/images_classifieds/cb/fc/f76c-1e8a-439b-8cf2-4c70db58adee/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2751,7 +3056,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2772,6 +3077,11 @@
    "zimmer": 3,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/4/d/e/f/4defb07d-efdf-410c-a4cb-ef5b6370f52b.jpg?w=525&h=394",
+    "https://imagecache.markt.de/Nry4Ms4lIVy1dIZdhWMPXV_WYNc=/260x340/images_classifieds/03/ca/7926-dcb2-4566-87de-bdad6370ec7f/image"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2797,7 +3107,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2818,6 +3128,11 @@
    "zimmer": 2,
    "baujahr": 1945,
    "energieklasse": "H",
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/a/7/8/6/a78682ec-0ee7-4ebe-a09b-6f67ba928820.jpg?w=525&h=394",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2dc5791-ee58-492f-ad73-06950d5c00d3?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2843,7 +3158,7 @@
    ],
    "eingestellt": "2025-10-23",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2864,6 +3179,15 @@
    "zimmer": 2,
    "baujahr": 1986,
    "energieklasse": null,
+   "heizung": [
+    "Holz/Kohle",
+    "Strom"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/3/3/5/9/335937d1-6d7d-4806-8733-287ff87d6eac.jpg?w=525&h=394",
+    "https://reichenbach-immobilien.de/files/immobilien/160333600/160333600_01.jpg",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f585645-f7f2-479c-a90c-b294ee139069?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2895,7 +3219,7 @@
    ],
    "eingestellt": "2025-07-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2916,6 +3240,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/4/4/8/2/4482d909-7687-42b3-b940-9b6a65d4ff6b.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2935,7 +3263,7 @@
    ],
    "eingestellt": "2024-03-21",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -2956,6 +3284,11 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/d/f/9/7/df974d5a-7059-4461-bad1-b27f6f732f34.jpg?w=525&h=394",
+    "https://reichenbach-immobilien.de/files/immobilien/148572424/148572424_01.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2981,7 +3314,7 @@
    ],
    "eingestellt": "2024-01-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3002,6 +3335,10 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/d/5/9/9/d599c9a5-2628-4fa2-aede-af67805249d4.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3021,7 +3358,7 @@
    ],
    "eingestellt": "2022-01-19",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3042,6 +3379,10 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/2/2/a/a/22aa5394-ecb7-4a57-964e-41c50da5bc8b.jpg?w=525&h=394"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3061,7 +3402,7 @@
    ],
    "eingestellt": "2021-10-11",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3082,6 +3423,10 @@
    "zimmer": 5,
    "baujahr": 1950,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/abddee56-f414-44c3-a67f-2574dcb28b18?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3099,7 +3444,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": []
   },
@@ -3115,6 +3460,14 @@
    "zimmer": 4,
    "baujahr": 1980,
    "energieklasse": null,
+   "heizung": [
+    "Holz/Kohle",
+    "Strom"
+   ],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/02e877b2-1b93-4599-809e-58552331a937?rule=$_1.AUTO",
+    "https://www.immosuchmaschine.de/fotos/thumbs/032/690/32690288-1795518108.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3138,7 +3491,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3159,6 +3512,8 @@
    "zimmer": 3,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3178,7 +3533,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3199,6 +3554,10 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9aa87028-cd16-44ba-8109-18da46e457f6?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3218,7 +3577,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3239,6 +3598,10 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/61/61a7137c-d419-4d67-8efc-3d1311b9f372?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3256,7 +3619,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3277,6 +3640,10 @@
    "zimmer": 8,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzUxMF8wMDBfMDBfZXVyXzI4OV84M19tXzY3OTAwMDU3OTQ3MzcwNzgyMDEuanBnIiwiYnJhbmQiOiJ0cm92aXQiLCJjb3VudHJ5IjoiREUiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0="
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3294,7 +3661,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3315,6 +3682,11 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://www.immosuchmaschine.de/fotos/thumbs/060/543/60543203-1794978141.jpg",
+    "https://www.immosuchmaschine.de/fotos/thumbs/060/418/60418855-1794307902.jpg"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3333,7 +3705,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": []
   },
@@ -3349,6 +3721,10 @@
    "zimmer": 6,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8edca286-aa7e-4ea6-8624-d29887cb7fc0?rule=$_1.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3368,7 +3744,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3389,6 +3765,11 @@
    "zimmer": 3,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9aea5b5c-30b4-41c5-98fc-4a9a123f097b?rule=$_1.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5f185d0f-3d3c-456b-a5c8-c363d65b9971?rule=$_1.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3409,7 +3790,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3430,6 +3811,8 @@
    "zimmer": 7,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3447,7 +3830,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3468,6 +3851,10 @@
    "zimmer": null,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2efbcc3c-238e-401f-8e4f-e260d8897db1?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3485,7 +3872,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3506,6 +3893,10 @@
    "zimmer": null,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c97eda5-a818-4592-856b-71b666238f72?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3523,7 +3914,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": []
   },
@@ -3539,6 +3930,10 @@
    "zimmer": 6,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a9dfff73-0e7b-48fd-82d3-21d3268bbee2?rule=$_1.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3558,7 +3953,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3579,6 +3974,10 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/62/622f8b69-9a71-4433-9ca0-61b90d3df8fa?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3598,7 +3997,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3619,6 +4018,10 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/16f42064-6630-4b27-88a2-03c818892a8e?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3636,7 +4039,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3657,6 +4060,8 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3676,7 +4081,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3697,6 +4102,10 @@
    "zimmer": 6,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/aa/aa220e47-aa92-4f83-8ec2-8fe906fc6bba?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3716,7 +4125,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3737,6 +4146,12 @@
    "zimmer": 12,
    "baujahr": 1992,
    "energieklasse": null,
+   "heizung": [
+    "Öl"
+   ],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f4e55eda-fe4d-45b2-a410-3ce068604816?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3754,7 +4169,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3775,6 +4190,8 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3794,7 +4211,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3815,6 +4232,11 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d9d4d50-5ae1-4767-947a-9fed54414044?rule=$_2.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/13939c6d-e6dc-467f-b98f-7750d9a16de9?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3835,7 +4257,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3856,6 +4278,10 @@
    "zimmer": 3,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/be1de6e9-d9c7-4ce8-a9bc-2c5a92fcd05b?rule=$_1.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3875,7 +4301,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3896,6 +4322,10 @@
    "zimmer": 4,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/30/30c875b2-e06e-4ba9-b969-d7bb1b59d156?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3915,7 +4345,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3936,6 +4366,12 @@
    "zimmer": 12,
    "baujahr": 1906,
    "energieklasse": null,
+   "heizung": [
+    "Öl"
+   ],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/eb58ec8a-5fc7-4d32-8b66-596a0033a7af?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3953,7 +4389,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -3974,6 +4410,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d3/d381c566-be9d-49eb-9ebd-7e49016c3c67?rule=$_1.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3993,7 +4433,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -4014,6 +4454,10 @@
    "zimmer": 6,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41a3ddd6-8439-4066-9819-03d87a05068c?rule=$_1.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4033,7 +4477,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -4054,6 +4498,10 @@
    "zimmer": 3,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/88113581-387a-4027-a930-fd5820af5e88?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4073,7 +4521,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -4094,6 +4542,8 @@
    "zimmer": 6,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4113,7 +4563,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -4134,6 +4584,10 @@
    "zimmer": 3,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d3482bb-68c2-400e-9a19-d90483046023?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4153,7 +4607,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -4174,6 +4628,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f41b91fb-5d7b-4488-89e4-3b4710285f3c?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4191,7 +4649,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
@@ -4212,6 +4670,8 @@
    "zimmer": null,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4229,7 +4689,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": []
   },
@@ -4245,6 +4705,10 @@
    "zimmer": 5,
    "baujahr": null,
    "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bcf87a80-67c3-4e0d-afb5-674b048940a1?rule=$_2.AUTO"
+   ],
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4262,7 +4726,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:22:34+00:00",
+   "zuletzt": "2026-12-22T16:34:41+00:00",
    "weg": null,
    "preise": [
     {
