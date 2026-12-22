@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T16:20:59+00:00",
+ "stand": "2026-12-22T16:22:34+00:00",
  "ort": "Bad Düben",
  "plz": "04849",
  "quellen": [
@@ -12,7 +12,7 @@
    "anzahl": 9,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:20:59+00:00"
+   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
   },
   {
    "id": "immowelt",
@@ -23,7 +23,7 @@
    "anzahl": 63,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:20:59+00:00"
+   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
   },
   {
    "id": "kleinanzeigen",
@@ -34,7 +34,7 @@
    "anzahl": 52,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:20:59+00:00"
+   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
   },
   {
    "id": "immosuchmaschine",
@@ -45,7 +45,7 @@
    "anzahl": 18,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:20:59+00:00"
+   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
   },
   {
    "id": "trovit",
@@ -56,7 +56,7 @@
    "anzahl": 15,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:20:59+00:00"
+   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
   },
   {
    "id": "markt",
@@ -67,7 +67,7 @@
    "anzahl": 20,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:20:59+00:00"
+   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
   },
   {
    "id": "1a",
@@ -78,7 +78,7 @@
    "anzahl": 10,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:20:59+00:00"
+   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
   },
   {
    "id": "zvg",
@@ -89,7 +89,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:20:59+00:00"
+   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
   },
   {
    "id": "kip",
@@ -100,7 +100,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:20:59+00:00"
+   "letzter_erfolg": "2026-12-22T16:22:34+00:00"
   }
  ],
  "nur_link": [
@@ -187,7 +187,7 @@
    ],
    "eingestellt": "2026-12-17",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -231,7 +231,7 @@
    ],
    "eingestellt": "2026-12-17",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -289,7 +289,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -327,7 +327,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -365,7 +365,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -429,7 +429,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -467,7 +467,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -519,7 +519,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -571,7 +571,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -629,7 +629,7 @@
    ],
    "eingestellt": "2026-12-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -681,7 +681,7 @@
    ],
    "eingestellt": "2026-12-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -719,7 +719,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -757,7 +757,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -795,7 +795,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -835,7 +835,7 @@
    ],
    "eingestellt": "2026-12-01",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -881,7 +881,7 @@
    ],
    "eingestellt": "2026-11-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -927,7 +927,7 @@
    ],
    "eingestellt": "2026-11-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -985,7 +985,7 @@
    ],
    "eingestellt": "2026-11-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1033,7 +1033,7 @@
    ],
    "eingestellt": "2026-11-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1079,7 +1079,7 @@
    ],
    "eingestellt": "2026-11-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": []
   },
@@ -1120,7 +1120,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1175,7 +1175,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1227,7 +1227,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1273,7 +1273,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1319,7 +1319,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1371,7 +1371,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1417,7 +1417,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1463,7 +1463,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1518,7 +1518,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1570,7 +1570,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1622,7 +1622,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1668,7 +1668,7 @@
    ],
    "eingestellt": "2026-11-06",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1718,7 +1718,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1773,7 +1773,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1821,7 +1821,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1863,7 +1863,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1915,7 +1915,7 @@
    ],
    "eingestellt": "2026-10-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -1967,7 +1967,7 @@
    ],
    "eingestellt": "2026-10-01",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2009,7 +2009,7 @@
    ],
    "eingestellt": "2026-09-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2049,7 +2049,7 @@
    ],
    "eingestellt": "2026-09-10",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2107,7 +2107,7 @@
    ],
    "eingestellt": "2026-09-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2147,7 +2147,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2187,7 +2187,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2227,7 +2227,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2279,7 +2279,7 @@
    ],
    "eingestellt": "2026-07-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2325,7 +2325,7 @@
    ],
    "eingestellt": "2026-07-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2365,7 +2365,7 @@
    ],
    "eingestellt": "2026-07-13",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2423,7 +2423,7 @@
    ],
    "eingestellt": "2026-05-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2475,7 +2475,7 @@
    ],
    "eingestellt": "2026-05-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2527,7 +2527,7 @@
    ],
    "eingestellt": "2026-05-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2567,7 +2567,7 @@
    ],
    "eingestellt": "2026-02-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2613,7 +2613,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2659,7 +2659,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2705,7 +2705,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2751,7 +2751,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2797,7 +2797,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2843,7 +2843,7 @@
    ],
    "eingestellt": "2025-10-23",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2895,7 +2895,7 @@
    ],
    "eingestellt": "2025-07-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2935,7 +2935,7 @@
    ],
    "eingestellt": "2024-03-21",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -2981,7 +2981,7 @@
    ],
    "eingestellt": "2024-01-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3021,7 +3021,7 @@
    ],
    "eingestellt": "2022-01-19",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3061,7 +3061,7 @@
    ],
    "eingestellt": "2021-10-11",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3099,7 +3099,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": []
   },
@@ -3138,7 +3138,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3178,7 +3178,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3218,7 +3218,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3256,7 +3256,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3294,7 +3294,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3333,7 +3333,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": []
   },
@@ -3368,7 +3368,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3409,7 +3409,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3447,7 +3447,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3485,7 +3485,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3523,7 +3523,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": []
   },
@@ -3558,7 +3558,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3598,7 +3598,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3636,7 +3636,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3676,7 +3676,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3716,7 +3716,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3754,7 +3754,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3794,7 +3794,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3835,7 +3835,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3875,7 +3875,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3915,7 +3915,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3953,7 +3953,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -3993,7 +3993,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -4033,7 +4033,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -4073,7 +4073,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -4113,7 +4113,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -4153,7 +4153,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -4191,7 +4191,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
@@ -4229,7 +4229,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": []
   },
@@ -4262,7 +4262,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:20:59+00:00",
+   "zuletzt": "2026-12-22T16:22:34+00:00",
    "weg": null,
    "preise": [
     {
