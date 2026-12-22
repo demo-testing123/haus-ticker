@@ -22,6 +22,7 @@ ZIEL = Path(__file__).parent / "docs" / "data" / "haeuser.json"
 KENNUNG = "Mozilla/5.0 (compatible; HausTicker/1.0)"
 PAUSE = 2.5            # Sekunden zwischen zwei Abrufen beim selben Anbieter
 MAX_DETAILS = 25       # neue Exposés je Lauf
+LINK_TAGE = 10         # so lange gilt eine Anzeige weiter, wenn ihre Quelle gerade nicht lesbar ist
 VERSCHWUNDEN_TAGE = 45 # so lange bleibt ein verschwundenes Haus sichtbar
 
 
@@ -221,16 +222,29 @@ def fortschreiben(gruppen, alt, stand, jetzt):
     erstlauf = not alt.get("haeuser")
     bekannt = {u: h for h in alt.get("haeuser", []) for u in h["alle_urls"]}
     benutzt, liste = set(), []
+    voll = {s["id"] for s in stand if s["vollstaendig"]}
+    vor_tagen = lambda n: (date.fromisoformat(heute) - timedelta(days=n)).isoformat()
+
+    def noch_gueltig(link):
+        """Quelle diesmal nicht lesbar, die Anzeige dort aber vor Kurzem noch gesehen."""
+        return link["quelle"] not in voll and link.get("gesehen", "") >= vor_tagen(LINK_TAGE)
+
     for g in gruppen:
         vor = next((bekannt[u] for u in g["alle_urls"] if u in bekannt and bekannt[u]["id"] not in benutzt), None)
         if vor:
             benutzt.add(vor["id"])
+            for feld in ("baujahr", "grundstueck", "wohnflaeche", "zimmer"):  # Angaben aus gerade gesperrten Quellen behalten
+                g[feld] = g[feld] or vor[feld]
+        links = [dict(l, gesehen=heute) for l in g["links"]]
+        da = {l["quelle"] for l in links}
+        links += [l for l in (vor["links"] if vor else []) if l["quelle"] not in da and noch_gueltig(l)]
+        links.sort(key=lambda l: RANG[l["quelle"]])
         status, grund = bestand.einordnen(g)
         h = dict(
             id=vor["id"] if vor else hashlib.sha1(g["alle_urls"][0].encode()).hexdigest()[:10],
             titel=re.sub(r"[\s!–-]*\bab mtl\..*", "", g["titel"], flags=re.I).strip(), art=bestand.art(g), status=status, grund=grund, preis=g["preis"], wohnflaeche=g["wohnflaeche"],
             grundstueck=g["grundstueck"], zimmer=g["zimmer"], baujahr=g["baujahr"] if status == "bestand" else None, energieklasse=g["energieklasse"] or None,
-            zustand=g.get("zustand"), versteigerung=g.get("versteigerung"), plz=g["plz"], ort=g["ort"], anbieter=[re.split(r" - | in Vertretung| Inh\. ", f)[0].strip() for f in g["anbieter"]], links=g["links"],
+            zustand=g.get("zustand"), versteigerung=g.get("versteigerung"), plz=g["plz"], ort=g["ort"], anbieter=[re.split(r" - | in Vertretung| Inh\. ", f)[0].strip() for f in g["anbieter"]] or (vor["anbieter"] if vor else []), links=links,
             alle_urls=sorted(set(g["alle_urls"]) | set(vor["alle_urls"] if vor else [])),
             eingestellt=min((d for d in (g["eingestellt"], vor and vor["eingestellt"]) if d), default=None),
             entdeckt=vor["entdeckt"] if vor else (None if erstlauf else jetzt), zuletzt=jetzt, weg=None,
@@ -238,13 +252,11 @@ def fortschreiben(gruppen, alt, stand, jetzt):
         if h["preis"] and (not h["preise"] or h["preise"][-1]["preis"] != h["preis"]):
             h["preise"].append(dict(datum=heute, preis=h["preis"]))
         liste.append(h)
-    voll = {s["id"] for s in stand if s["vollstaendig"]}
-    grenze = (date.fromisoformat(heute) - timedelta(days=VERSCHWUNDEN_TAGE)).isoformat()
+    grenze = vor_tagen(VERSCHWUNDEN_TAGE)
     for h in alt.get("haeuser", []):
         if h["id"] in benutzt:
             continue
-        # nur dann "weg", wenn alle Quellen dieses Hauses diesmal sauber gelesen wurden
-        if not h["weg"] and all(l["quelle"] in voll for l in h["links"]):
+        if not h["weg"] and not any(noch_gueltig(l) for l in h["links"]):
             h["weg"] = heute
         if not h["weg"] or (h["status"] == "bestand" and h["weg"] >= grenze):
             liste.append(h)

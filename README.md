@@ -18,6 +18,7 @@ Von Hand starten: Reiter *Actions* → *Ticker aktualisieren* → *Run workflow*
 ## Regeln
 
 - `robots.txt` wird vor jedem Abruf geprüft (`robots.py`, mit Platzhaltern). Lehnt ein Anbieter ab, wird das nicht umgangen. Er steht dann nur als Link auf der Seite.
+- Kleinanzeigen und Trovit weisen GitHubs Server ab. Ein Lauf vom eigenen PC (`python sammeln.py`, dann committen und pushen) frischt sie auf. Ihre Anzeigen gelten danach noch zehn Tage.
 - Höchstens ein Abruf alle 2,5 Sekunden je Anbieter.
 - Gespeichert werden Eckdaten und der Link zum Original. Keine Bilder, keine Beschreibungstexte, keine Namen von Privatleuten.
 

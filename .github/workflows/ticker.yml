@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["docs/index.html", "*.py", ".github/workflows/ticker.yml"]
+    paths: ["docs/**", "*.py", ".github/workflows/ticker.yml"]
 permissions:
   contents: write
   pages: write
@@ -26,6 +26,7 @@ jobs:
           python-version: "3.12"
       - run: python -m unittest discover -s tests
       - name: Quellen abfragen
+        if: github.event_name != 'push'   # nach einem Push nur veröffentlichen
         run: python sammeln.py
         continue-on-error: true
       - name: Stand sichern

@@ -121,6 +121,26 @@ class Verlauf(unittest.TestCase):
         self.assertEqual(len(s5["haeuser"]), 2)
         self.assertIsNone(next(x for x in s5["haeuser"] if x["titel"] == a["titel"])["weg"])
 
+    def test_gesperrte_quelle(self):
+        """GitHub kommt nicht an Kleinanzeigen heran: Link und Baujahr bleiben, laufen aber irgendwann ab."""
+        iw = h("Doppelhaushälfte im Grünen", preis=130000, wohnflaeche=99)
+        ka = h("DHH", url="https://k.de/1", preis=130000, wohnflaeche=99, baujahr=1936)
+        nur_ka = h("Hof mit Scheune privat", url="https://k.de/2", preis=80000, wohnflaeche=140)
+
+        def lauf(treffer, alt, tag, ka_ok):
+            stand = [dict(id="immowelt", vollstaendig=True), dict(id="kleinanzeigen", vollstaendig=ka_ok)]
+            g = sammeln.zusammenfuehren([dict(x, quelle=q) for q, x in treffer])
+            return dict(haeuser=sammeln.fortschreiben(g, alt, stand, tag + "T06:00:00+00:00"))
+
+        s = lauf([("immowelt", iw), ("kleinanzeigen", ka), ("kleinanzeigen", nur_ka)], {}, "2026-12-20", True)
+        s = lauf([("immowelt", iw)], s, "2026-12-22", False)
+        dhh = next(x for x in s["haeuser"] if len(x["links"]) == 2)
+        hof = next(x for x in s["haeuser"] if x is not dhh)
+        self.assertEqual((dhh["baujahr"], dhh["status"], hof["weg"]), (1936, "bestand", None))
+        s = lauf([("immowelt", iw)], s, "2027-01-05", False)
+        dhh, hof = (next(x for x in s["haeuser"] if x["id"] == i["id"]) for i in (dhh, hof))
+        self.assertEqual((dhh["baujahr"], len(dhh["links"]), hof["weg"]), (1936, 1, "2027-01-05"))
+
 
 if __name__ == "__main__":
     unittest.main()
