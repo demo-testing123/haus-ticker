@@ -31,16 +31,20 @@
   <div class="band" id="band" hidden><button id="halt" type="button" aria-label="Laufband anhalten">❚❚</button><div class="lauf" id="lauf"></div></div>
   <main id="inhalt" tabindex="-1">
     <section id="s-haeuser" hidden aria-label="Häuser">
+      <details class="filterkasten" id="filterkasten"><summary><b>Filter und Sortierung</b><span id="filter-aktiv"></span></summary>
       <form class="filter" id="filter" aria-label="Filter">
         <label>Preis bis<select name="preis"><option value="">egal</option><option value="100000">100.000 €</option><option value="150000">150.000 €</option><option value="200000">200.000 €</option><option value="250000">250.000 €</option><option value="300000">300.000 €</option><option value="400000">400.000 €</option></select></label>
         <label>Wohnfläche ab<select name="flaeche"><option value="">egal</option><option value="80">80 m²</option><option value="100">100 m²</option><option value="120">120 m²</option><option value="150">150 m²</option><option value="200">200 m²</option></select></label>
         <label>Hausart<select name="art"><option value="">alle</option></select></label>
         <label>Sortierung<select name="sort"><option value="neu">Neueste zuerst</option><option value="preis">Preis aufsteigend</option><option value="qm">Preis je m²</option><option value="grund">Größtes Grundstück</option></select></label>
         <label class="haken"><input type="checkbox" name="ohnegasoel"> Gas und Öl ausblenden</label>
+        <label class="haken"><input type="checkbox" name="nurdueben"> Nur Bad Düben, ohne Laußig</label>
         <label class="haken"><input type="checkbox" name="freizeit"> Wochenendhäuser zeigen</label>
-      </form>
+        <button class="knopf zweit" id="zuruecksetzen" type="button">Filter zurücksetzen</button>
+      </form></details>
       <p class="zahl" id="zahl" aria-live="polite"></p>
       <ul class="liste" id="liste"></ul>
+      <p class="hinweis" id="unklar-hinweis" hidden></p>
     </section>
     <section id="s-gemerkt" hidden aria-label="Gemerkt"><h2>Gemerkte Häuser</h2><ul class="liste" id="l-gemerkt"></ul></section>
     <section id="s-aussortiert" hidden aria-label="Aussortiert">

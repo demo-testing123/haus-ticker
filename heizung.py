@@ -12,7 +12,7 @@ MUSTER = [
     ("Holz/Kohle", r"festbrennstoff|holz(?:vergaser|heizung|zentralheizung)|heizung mit (?:kohle|holz)|kohle(?:heizung|öfen|ofen)|ofenheizung"),
     ("Strom", r"nachtspeicher|elektro[- ]?heizung|elektrische heizung|infrarotheizung|stromheizung"),
 ]
-TRAEGER = re.compile(r"(?:energietr(?:ä|ae)ger|befeuerung)\W{1,5}(?:befeuerung mit )?((?:erd|flüssig)?gas|heizöl|öl|oel|fernwärme|strom|elektro|holz|pellet|kohle|wärmepumpe|erdwärme|umweltwärme|luft)", re.I)
+TRAEGER = re.compile(r"(?:energietr(?:ä|ae)ger|befeuerung)\W{1,5}(?:befeuerung mit |translation missing: \S*firing_types\.)?((?:erd|flüssig)?gas|heizöl|öl|oel|fernwärme|strom|elektro|holz|pellet|kohle|wärmepumpe|erdwärme|umweltwärme|luft)", re.I)
 _NAME = [("gas", "Gas"), ("öl", "Öl"), ("oel", "Öl"), ("fern", "Fernwärme"), ("strom", "Strom"), ("elektro", "Strom"), ("pellet", "Pellets"),
          ("holz", "Holz/Kohle"), ("kohle", "Holz/Kohle"), ("wärme", "Wärmepumpe"), ("luft", "Wärmepumpe")]
 

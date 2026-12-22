@@ -5,7 +5,8 @@
   "wohnflaeche": 125,
   "heizung": [
    "Holz/Kohle"
-  ]
+  ],
+  "ortsteil": "Hammermühle"
  },
  "https://www.kleinanzeigen.de/s-anzeige/ein-bzw-zweifamilienhaus-in-bevorzugter-wohnlage-mit-herrlichem-ausblick-und-grosszuegigem-grundstueck-zu-verkaufen-/3601612772-208-3923": {
   "baujahr": 1936,
@@ -14,7 +15,8 @@
   "haustyp": "Einfamilienhaus freistehend",
   "heizung": [
    "Holz/Kohle"
-  ]
+  ],
+  "ortsteil": "Hammermühle"
  },
  "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=zweifamilienhaus-mit-ausbaupotenzial-in-zentraler-lage-von-bad-dueben-zu-verkaufen-04849": {
   "baujahr": 1906,
@@ -22,7 +24,8 @@
   "wohnflaeche": 172,
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=bezugsfertige-doppelhaushaelfte-in-bad-dueben-ot-hammermuehle-zu-verkaufen-ab-mtl-1077-00-eur-rate-04849": {
   "baujahr": 1932,
@@ -31,7 +34,8 @@
   "zustand": "Saniert",
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": "Hammermühle"
  },
  "https://www.kleinanzeigen.de/s-anzeige/einziehen-und-loswohnen-bungalow-in-schoener-siedlung-zu-verkaufen-/3553748723-208-3923": {
   "baujahr": 2006,
@@ -40,7 +44,8 @@
   "haustyp": "Bungalow",
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=einziehen-und-loswohnen-bungalow-in-schoener-siedlung-zu-verkaufen-04849": {
   "baujahr": 2006,
@@ -49,7 +54,8 @@
   "zustand": "Gepflegt",
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/sanierte-doppelhaushaelfte-in-ruhiger-siedlungslage-in-bad-dueben-zu-verkaufen-ab-mtl-644-54-eur-/3401738591-208-3923": {
   "baujahr": 1940,
@@ -58,7 +64,8 @@
   "haustyp": "Doppelhaushälfte",
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=doppelhaushaelfte-in-beliebter-wohnlage-von-bad-dueben-zu-verkaufen-ab-mtl-623-75-eur-04849": {
   "baujahr": 1936,
@@ -67,7 +74,8 @@
   "zustand": "Need of renovation",
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/einziehen-und-wohlfuehlen-bezugsfertiges-einfamilienhaus-mit-terrasse-balkon-und-naturteich-ab-mtl-914-83-eur-/3466291917-208-3923": {
   "baujahr": 1998,
@@ -76,7 +84,8 @@
   "haustyp": "Einfamilienhaus freistehend",
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": "Schnaditz"
  },
  "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=charmantes-kleines-einfamilienhaus-in-zentrumsnaher-lage-von-bad-dueben-zu-verkaufen-04849": {
   "baujahr": 1970,
@@ -85,7 +94,8 @@
   "zustand": "Gepflegt",
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/einziehen-wohlfuehlen-ankommen-gepflegte-doppelhaushaelfte-in-bad-dueben-ot-hammermuehle-zu-verkaufen-ab-mtl-993-84-eur-rate-/3528002431-208-3923": {
   "baujahr": 1932,
@@ -94,7 +104,8 @@
   "haustyp": "Doppelhaushälfte",
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": "Hammermühle"
  },
  "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=sanierte-doppelhaushaelfte-in-ruhiger-siedlungslage-in-bad-dueben-zu-verkaufen-ab-mtl-869-09-eur-04849": {
   "baujahr": 1940,
@@ -102,7 +113,8 @@
   "wohnflaeche": 116,
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-in-sehr-ruhiger-lage-in-5-jahren-bezugsfrei/2413486566-208-3923": {
   "baujahr": 1980,
@@ -112,7 +124,8 @@
   "heizung": [
    "Holz/Kohle",
    "Strom"
-  ]
+  ],
+  "ortsteil": "Pressel"
  },
  "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=freizeitbungalow-auf-erholungs-und-waldgrundstueck-im-ortsteil-hammermuehle-zu-verkaufen-04849": {
   "grundstueck": 587,
@@ -120,7 +133,8 @@
   "heizung": [
    "Holz/Kohle",
    "Strom"
-  ]
+  ],
+  "ortsteil": "Hammermühle"
  },
  "https://www.kleinanzeigen.de/s-anzeige/doppelhaushaelfte-in-beliebter-wohnlage-von-bad-dueben-zu-verkaufen-ab-mtl-540-58-eur-/3464636752-208-3923": {
   "baujahr": 1936,
@@ -129,13 +143,8 @@
   "haustyp": "Doppelhaushälfte",
   "heizung": [
    "Öl"
-  ]
- },
- "https://www.kleinanzeigen.de/s-anzeige/himmlische-ruhe-in-der-duebener-heide-idyllisches-wochenendhaus-auf-grossem-grundstueck/3593087972-208-3923": {
-  "grundstueck": 2061,
-  "wohnflaeche": 40,
-  "haustyp": "Bungalow",
-  "heizung": []
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/bebautes-grundstueck-im-aussenbereich/3601517604-208-3923": {
   "baujahr": 1949,
@@ -144,7 +153,8 @@
   "haustyp": "Einfamilienhaus freistehend",
   "heizung": [
    "Holz/Kohle"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/freistehendes-efh-4-zimmer-ca-112-m-wohnflaeche-und-1-580-m-grundstueck/3601460238-208-3923": {
   "baujahr": 1990,
@@ -153,16 +163,17 @@
   "haustyp": "Einfamilienhaus freistehend",
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": "Pressel"
  },
  "https://www.kleinanzeigen.de/s-anzeige/zweifamilienhaus-mit-ausbaupotenzial-in-zentraler-lage-von-bad-dueben-zu-verkaufen-/3414362718-208-3923": {
   "baujahr": 1906,
   "grundstueck": 482,
-  "wohnflaeche": 172,
   "haustyp": "Mehrfamilienhaus",
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/einziehen-und-wohlfuehlen-modernes-zuhause-mit-a-energieeffizienz/3573399210-208-3923": {
   "baujahr": 1995,
@@ -171,7 +182,8 @@
   "haustyp": "Einfamilienhaus freistehend",
   "heizung": [
    "Wärmepumpe"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-reihenhaus-in-bad-dueben-zu-verkaufen-sanierungsbedarf-und-viel-platz-fuer-neue-ideen/3583773954-208-3923": {
   "baujahr": 1870,
@@ -180,7 +192,8 @@
   "haustyp": "Reihenhaus",
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/wohn-und-geschaeftshaus-in-zentraler-aber-ruhiger-lage/3596152937-208-3923": {
   "baujahr": 1992,
@@ -189,7 +202,8 @@
   "haustyp": "Mehrfamilienhaus",
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/freizeitbungalow-auf-erholungs-und-waldgrundstueck-im-ortsteil-hammermuehle-zu-verkaufen-/3514955547-208-3923": {
   "baujahr": 1986,
@@ -198,7 +212,8 @@
   "haustyp": "Bungalow",
   "heizung": [
    "Strom"
-  ]
+  ],
+  "ortsteil": "Hammermühle"
  },
  "https://www.kleinanzeigen.de/s-anzeige/charmantes-kleines-einfamilienhaus-in-zentrumsnaher-lage-von-bad-dueben-zu-verkaufen-/3419196596-208-3923": {
   "baujahr": 1970,
@@ -207,7 +222,8 @@
   "haustyp": "Einfamilienhaus freistehend",
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/mehrgenerationenhaus-in-wellaune-ihr-traum-vom-leben-mit-viel-platz-und-garten/3536011655-208-3923": {
   "baujahr": 1932,
@@ -216,7 +232,8 @@
   "haustyp": "Mehrfamilienhaus",
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": "Wellaune"
  },
  "https://www.kleinanzeigen.de/s-anzeige/traumhaftes-grundstueck-mit-kleinem-haus/3563078871-208-3923": {
   "baujahr": 1963,
@@ -225,20 +242,23 @@
   "haustyp": "Einfamilienhaus freistehend",
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/kleines-efh-mit-grossem-gruenen-grundstueck/3374870606-208-3923": {
   "baujahr": 1945,
   "grundstueck": 1859,
   "wohnflaeche": 79,
   "haustyp": "Einfamilienhaus freistehend",
-  "heizung": []
+  "heizung": [],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/historisches-denkmalobjekt-ausbaufaehiges-gutshofanwesen-unweit-des-schlosses/3553305654-208-3923": {
   "grundstueck": 1200,
   "wohnflaeche": 400,
   "haustyp": "Mehrfamilienhaus",
-  "heizung": []
+  "heizung": [],
+  "ortsteil": "Tiefensee"
  },
  "https://www.kleinanzeigen.de/s-anzeige/ihr-rueckzugsort-im-gruenen-liebevoll-gepflegtes-mehrgenerationenhaus-mit-charme/3470634441-208-3923": {
   "baujahr": 1906,
@@ -247,35 +267,43 @@
   "haustyp": "Einfamilienhaus freistehend",
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": "Kossa"
  },
  "https://www.kleinanzeigen.de/s-anzeige/hausverkauf-privatverkauf/3563535939-208-3923": {
   "baujahr": 1950,
   "grundstueck": 665,
   "wohnflaeche": 70,
   "haustyp": "Bauernhaus",
-  "heizung": []
+  "heizung": [],
+  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/leerstehendes-gastronomiegebaeude/3561316157-208-3923": {
   "baujahr": 1970,
   "wohnflaeche": 450,
-  "heizung": []
+  "heizung": [],
+  "ortsteil": "Wellaune"
  },
  "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus/3470090375-208-3923": {
   "wohnflaeche": 135,
-  "heizung": []
+  "heizung": [],
+  "ortsteil": "Hammermühle"
  },
  "https://vvv-leipzig-immobilien.de/property/himmlische-ruhe-in-der-duebener-heide-idyllisches-wochenendhaus-auf-grossem-grundstueck/": {
   "grundstueck": 2061,
   "wohnflaeche": 40,
-  "heizung": []
+  "heizung": [
+   "Holz/Kohle"
+  ],
+  "ortsteil": null
  },
  "https://www.prill-immobilienmakler-leipzig.de/immobilien/freistehendes-efh-4-zimmer-ca-112-m%c2%b2-wohnflaeche-und-1-580-m%c2%b2-grundstueck": {
   "baujahr": 1990,
   "grundstueck": 1580,
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.fn-real-estate.de/immobilien/haus-doppelhaushaelfte-in-laussig-kaufen-fn-lau-ds6-3/": {
   "baujahr": 1989,
@@ -284,7 +312,8 @@
   "zustand": "teilsaniert",
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.regionalimmobilien24.de/berlin/kaufen/haus/099532955/": {
   "baujahr": 1932,
@@ -293,7 +322,8 @@
   "zustand": "Teil-/ Vollrenovierungsbeduerftig",
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": "Wellaune"
  },
  "https://www.fn-real-estate.de/immobilien/haus-einfamilienhaus-in-bad-dueben-kaufen-aaa27c/": {
   "baujahr": 1935,
@@ -301,7 +331,8 @@
   "zustand": "sanierungsbedürftig",
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/116942545/": {
   "baujahr": 1990,
@@ -309,7 +340,8 @@
   "haustyp": "Einfamilienhaus",
   "heizung": [
    "Öl"
-  ]
+  ],
+  "ortsteil": null
  },
  "https://www.fn-real-estate.de/immobilien/haus-einfamilienhaus-in-bad-dueben-kaufen-7546ee/": {
   "baujahr": 1935,
@@ -317,6 +349,16 @@
   "zustand": "sanierungsbedürftig",
   "heizung": [
    "Gas"
-  ]
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/himmlische-ruhe-in-der-duebener-heide-idyllisches-wochenendhaus-auf-grossem-grundstueck/3593087972-208-3923": {
+  "grundstueck": 2061,
+  "wohnflaeche": 40,
+  "haustyp": "Bungalow",
+  "heizung": [
+   "Holz/Kohle"
+  ],
+  "ortsteil": null
  }
 }

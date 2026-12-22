@@ -61,9 +61,27 @@ def vor_tagen(t, heute=None):
     return ((heute or date.today()) - timedelta(days=n)).isoformat()
 
 
+# Beide Gemeinden teilen sich die 04849
+ORTSTEILE = {"Bad Düben": ("Wellaune", "Hammermühle", "Tiefensee", "Schnaditz", "Brösen"),
+             "Laußig": ("Authausen", "Durchwehna", "Görschlitz", "Gruna", "Kossa", "Pressel", "Pristäblich")}
+_GEMEINDE = {teil: gemeinde for gemeinde, teile in ORTSTEILE.items() for teil in teile}
+_ORTSTEIL = re.compile(r"(?:Ortsteils?|OT|Bad Düben,?(?: -|-)?|Laußig,?(?: -|-)?|[Hh]aus in|Wohnsiedlung von|Lagebeschreibung)\s*(" + "|".join(_GEMEINDE) + r")\b")
+
+
+def ortsteil(t):
+    """Nur eindeutige Angaben wie 'OT Hammermühle'. Ein 'Gasthof Hammermühle' in der Umgebung zählt nicht."""
+    m = _ORTSTEIL.search(t or "")
+    return m[1] if m else None
+
+
+def ortsname(ort, teil):
+    """'Laußig-Kossa', 'Bad Düben-Wellaune' oder nur die Gemeinde"""
+    return f"{_GEMEINDE[teil]}-{teil}" if teil in _GEMEINDE else ort
+
+
 def haus(url, titel, **k):
     h = dict(url=url, titel=titel, text="", preis=None, wohnflaeche=None, grundstueck=None, zimmer=None, baujahr=None,
-             typ="", ort="Bad Düben", plz=PLZ, anbieter=[], eingestellt=None, bauzustand="", energieklasse="", bild=None)
+             typ="", ort="Bad Düben", plz=PLZ, anbieter=[], eingestellt=None, bauzustand="", energieklasse="", bild=None, ortsteil=None)
     h.update(k)
     return h
 
@@ -90,7 +108,7 @@ def immowelt(t):
         liste.append(haus(
             c["url"].split("?")[0], text(titel), bild=foto["url"].split("?")[0] + "?w=525&h=394" if foto else None, text=text(b.get("description") or ""),
             preis=roh.get("price") or None, wohnflaeche=fl.get("main"), grundstueck=fl.get("plot"), zimmer=roh.get("nbroom"),
-            typ=(hf.get("title") or "").replace(" zum Kauf", ""), plz=a.get("zipCode") or PLZ,
+            typ=(hf.get("title") or "").replace(" zum Kauf", ""), plz=a.get("zipCode") or PLZ, ortsteil=a.get("district") if a.get("district") in _GEMEINDE else None,
             anbieter=[firma] if firma else [], eingestellt=(c.get("metadata", {}).get("creationDate") or "")[:10] or None,
             bauzustand=(c.get("tracking") or {}).get("building_state") or ("FIRST_TIME_USE" if "Erstbezug" in (hf.get("title") or "") else ""),
             energieklasse=(c.get("energyClass") or "").replace("_PLUS", "+")))
@@ -350,7 +368,7 @@ _ENDE = re.compile(r"Durch das Absenden|Ähnliche Immobilien|Kontaktieren Sie un
 
 def details(url, t):
     x = _ENDE.split(" | ".join(felder(t[t.find("<h1"):] if "<h1" in t else t)))[0]
-    jahr = such(r"(?<!Energiepass )Baujahr:?(?: \|)? (\d{4})", x)
+    jahr = such(r"(?<!Energiepass )Baujahr:? \| (\d{4})", x)
     d = dict(baujahr=int(jahr) if jahr else None, grundstueck=zahl(such(r"Grundstück(?:sfläche| ca\.)?:? \| ~?([\d.,]+) m²", x)),
              wohnflaeche=zahl(such(r"Wohnfläche(?: ca\.)?:? \| ~?([\d.,]+) m²(?! (?:\| )?Grundst)", x)), haustyp=such(r"Haustyp \| ([^|]+)", x),
              zustand=(such(r"(?:Objektz|\| Z)ustand:? \| ([^|]+)", x) or "").strip())
@@ -360,7 +378,7 @@ def details(url, t):
     else:
         volltext = x.replace(" | ", " ")
     d = {k: (v.strip() if isinstance(v, str) else v) for k, v in d.items() if v and v != "No information"}
-    return dict(d, heizung=heizung.erkennen(volltext))
+    return dict(d, heizung=heizung.erkennen(volltext), ortsteil=ortsteil(volltext))
 
 
 _IW = "https://www.immowelt.de/suche/kaufen/haus/{}sachsen/bad-duben-04849/ad08de10201"

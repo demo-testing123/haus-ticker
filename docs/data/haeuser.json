@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T16:46:30+00:00",
+ "stand": "2026-12-22T17:23:50+00:00",
  "ort": "Bad Düben",
  "plz": "04849",
  "quellen": [
@@ -12,7 +12,7 @@
    "anzahl": 9,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "fn",
@@ -23,7 +23,7 @@
    "anzahl": 3,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "prill",
@@ -34,7 +34,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "willuhn",
@@ -45,7 +45,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "immowelt",
@@ -56,7 +56,7 @@
    "anzahl": 63,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "kleinanzeigen",
@@ -67,7 +67,7 @@
    "anzahl": 52,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "ohnemakler",
@@ -78,7 +78,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "engel",
@@ -89,7 +89,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "regio24",
@@ -100,7 +100,7 @@
    "anzahl": 2,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "immosuchmaschine",
@@ -111,7 +111,7 @@
    "anzahl": 18,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "trovit",
@@ -122,7 +122,7 @@
    "anzahl": 15,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "markt",
@@ -133,7 +133,7 @@
    "anzahl": 20,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "1a",
@@ -144,7 +144,7 @@
    "anzahl": 10,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "zvg",
@@ -155,7 +155,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   },
   {
    "id": "kip",
@@ -166,7 +166,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-22T16:46:30+00:00"
+   "letzter_erfolg": "2026-12-22T17:23:50+00:00"
   }
  ],
  "nur_link": [
@@ -249,7 +249,7 @@
    ],
    "eingestellt": null,
    "entdeckt": "2026-12-22T16:42:28+00:00",
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": []
   },
@@ -276,7 +276,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Bad Düben-Schnaditz",
    "anbieter": [
     "LBS NordOst AG Immobilienpartner der Sparkasse Leipzig"
    ],
@@ -310,7 +310,7 @@
    ],
    "eingestellt": "2026-12-17",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -342,7 +342,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Laußig",
+   "ort": "Laußig-Pressel",
    "anbieter": [
     "Prill Immobilien"
    ],
@@ -376,7 +376,7 @@
    ],
    "eingestellt": "2026-12-17",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -408,7 +408,7 @@
    "zustand": "Teil-/ Vollrenovierungsbeduerftig",
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Bad Düben-Wellaune",
    "anbieter": [
     "McMakler GmbH"
    ],
@@ -448,7 +448,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -490,7 +490,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -532,7 +532,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -564,7 +564,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Bad Düben-Hammermühle",
    "anbieter": [
     "A. Reichenbach Immobilien"
    ],
@@ -604,7 +604,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -646,7 +646,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -704,7 +704,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -762,7 +762,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -826,7 +826,7 @@
    ],
    "eingestellt": "2026-12-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -840,14 +840,16 @@
    "titel": "Himmlische Ruhe in der Dübener Heide: Idyllisches Wochenendhaus auf großem Grundstück",
    "art": "Wochenendhaus",
    "status": "bestand",
-   "grund": "typische Bestandsbeschreibung",
+   "grund": "Sanierung/Modernisierung im Text",
    "preis": 99900,
    "wohnflaeche": 40,
    "grundstueck": 2061,
    "zimmer": 1,
    "baujahr": null,
    "energieklasse": null,
-   "heizung": [],
+   "heizung": [
+    "Holz/Kohle"
+   ],
    "bilder": [
     "https://mms.immowelt.de/2/b/5/7/2b57001f-fe15-4f3f-b1a9-fa045150c290.jpg?w=525&h=394",
     "https://vvv-leipzig-immobilien.de/wp-content/uploads/2026/12/6712778-5p7THwpBMdrepmNTAqDeXUAA-Bungalow-592x444.jpg",
@@ -856,7 +858,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Bad Düben-Schnaditz",
    "anbieter": [
     "Willuhn Immobilien e.K."
    ],
@@ -890,7 +892,7 @@
    ],
    "eingestellt": "2026-12-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -932,7 +934,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -974,7 +976,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1016,7 +1018,7 @@
    ],
    "eingestellt": "2026-12-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1060,7 +1062,7 @@
    ],
    "eingestellt": "2026-12-01",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1111,7 +1113,7 @@
    ],
    "eingestellt": "2026-11-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1162,7 +1164,7 @@
    ],
    "eingestellt": "2026-11-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1228,7 +1230,7 @@
    ],
    "eingestellt": "2026-11-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1282,7 +1284,7 @@
    ],
    "eingestellt": "2026-11-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1343,7 +1345,7 @@
    ],
    "eingestellt": "2026-11-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": []
   },
@@ -1389,7 +1391,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1450,7 +1452,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1507,7 +1509,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1557,7 +1559,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1608,7 +1610,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1665,7 +1667,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1715,7 +1717,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1766,7 +1768,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1827,7 +1829,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1883,7 +1885,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1939,7 +1941,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -1992,7 +1994,7 @@
    ],
    "eingestellt": "2026-11-06",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2048,7 +2050,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2109,7 +2111,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2163,7 +2165,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2210,7 +2212,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2240,7 +2242,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Bad Düben-Tiefensee",
    "anbieter": [
     "HausHirsch GmbH"
    ],
@@ -2268,7 +2270,7 @@
    ],
    "eingestellt": "2026-10-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2300,7 +2302,7 @@
    "zustand": "Saniert",
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Bad Düben-Hammermühle",
    "anbieter": [
     "A. Reichenbach Immobilien"
    ],
@@ -2328,7 +2330,7 @@
    ],
    "eingestellt": "2026-10-01",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2375,7 +2377,7 @@
    ],
    "eingestellt": "2026-09-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2419,7 +2421,7 @@
    ],
    "eingestellt": "2026-09-10",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2485,7 +2487,7 @@
    ],
    "eingestellt": "2026-09-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2529,7 +2531,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2573,7 +2575,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2617,7 +2619,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2677,7 +2679,7 @@
    ],
    "eingestellt": "2026-07-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2708,7 +2710,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Bad Düben-Schnaditz",
    "anbieter": [
     "A. REICHENBACH IMMOBILIEN & FINANZIERUNG"
    ],
@@ -2730,7 +2732,7 @@
    ],
    "eingestellt": "2026-07-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2748,7 +2750,7 @@
    "preis": 140000,
    "wohnflaeche": 350,
    "grundstueck": 960,
-   "zimmer": 1,
+   "zimmer": null,
    "baujahr": null,
    "energieklasse": null,
    "heizung": [],
@@ -2758,7 +2760,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Bad Düben-Tiefensee",
    "anbieter": [
     "BACH Projektentwicklung GmbH"
    ],
@@ -2774,7 +2776,7 @@
    ],
    "eingestellt": "2026-07-13",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2840,7 +2842,7 @@
    ],
    "eingestellt": "2026-05-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2900,7 +2902,7 @@
    ],
    "eingestellt": "2026-05-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -2960,7 +2962,7 @@
    ],
    "eingestellt": "2026-05-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3004,7 +3006,7 @@
    ],
    "eingestellt": "2026-02-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3055,7 +3057,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3106,7 +3108,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3157,7 +3159,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3208,7 +3210,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3259,7 +3261,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3310,7 +3312,7 @@
    ],
    "eingestellt": "2025-10-23",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3343,7 +3345,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Bad Düben-Hammermühle",
    "anbieter": [
     "A. Reichenbach Immobilien"
    ],
@@ -3371,7 +3373,7 @@
    ],
    "eingestellt": "2025-07-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3415,7 +3417,7 @@
    ],
    "eingestellt": "2024-03-21",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3466,7 +3468,7 @@
    ],
    "eingestellt": "2024-01-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3510,7 +3512,7 @@
    ],
    "eingestellt": "2022-01-19",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3554,7 +3556,7 @@
    ],
    "eingestellt": "2021-10-11",
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3596,7 +3598,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": []
   },
@@ -3623,7 +3625,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Laußig-Pressel",
    "anbieter": [],
    "links": [
     {
@@ -3643,7 +3645,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3685,7 +3687,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3729,7 +3731,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3771,7 +3773,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3813,7 +3815,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3857,7 +3859,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": []
   },
@@ -3896,7 +3898,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -3911,7 +3913,7 @@
    "art": "Einfamilienhaus",
    "status": "neubau",
    "grund": "Anbieter ist eine Hausbaufirma",
-   "preis": 344811,
+   "preis": 311714,
    "wohnflaeche": 122,
    "grundstueck": null,
    "zimmer": 3,
@@ -3919,8 +3921,8 @@
    "energieklasse": null,
    "heizung": [],
    "bilder": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9aea5b5c-30b4-41c5-98fc-4a9a123f097b?rule=$_1.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5f185d0f-3d3c-456b-a5c8-c363d65b9971?rule=$_1.AUTO"
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5f185d0f-3d3c-456b-a5c8-c363d65b9971?rule=$_1.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9aea5b5c-30b4-41c5-98fc-4a9a123f097b?rule=$_1.AUTO"
    ],
    "zustand": null,
    "versteigerung": null,
@@ -3932,7 +3934,7 @@
    "links": [
     {
      "quelle": "kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/heute-dein-zuhause-morgen-deine-zukunft-/3496470114-208-3923",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/heute-dein-zuhause-morgen-deine-zukunft-/3496470057-208-3923",
      "gesehen": "2026-12-22"
     }
    ],
@@ -3942,12 +3944,16 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
      "datum": "2026-12-22",
      "preis": 344811
+    },
+    {
+     "datum": "2026-12-22",
+     "preis": 311714
     }
    ]
   },
@@ -3982,7 +3988,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4010,7 +4016,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Bad Düben-Wellaune",
    "anbieter": [],
    "links": [
     {
@@ -4024,7 +4030,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4052,7 +4058,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Bad Düben-Hammermühle",
    "anbieter": [],
    "links": [
     {
@@ -4066,7 +4072,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": []
   },
@@ -4105,7 +4111,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4149,7 +4155,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4191,7 +4197,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4233,7 +4239,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4277,7 +4283,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4321,7 +4327,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4363,7 +4369,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4409,7 +4415,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4453,7 +4459,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4497,7 +4503,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4527,7 +4533,7 @@
    "zustand": null,
    "versteigerung": null,
    "plz": "04849",
-   "ort": "Bad Düben",
+   "ort": "Laußig-Kossa",
    "anbieter": [],
    "links": [
     {
@@ -4541,7 +4547,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4585,7 +4591,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4629,7 +4635,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4673,7 +4679,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4715,7 +4721,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4759,7 +4765,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4801,7 +4807,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {
@@ -4841,7 +4847,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": []
   },
@@ -4878,7 +4884,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-22T16:46:30+00:00",
+   "zuletzt": "2026-12-22T17:23:50+00:00",
    "weg": null,
    "preise": [
     {

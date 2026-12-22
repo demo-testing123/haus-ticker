@@ -37,11 +37,17 @@ main{overflow-y:auto;overscroll-behavior:contain;padding:0 16px calc(var(--menue
 .lauf a{color:inherit;text-decoration:none;padding:14px 22px;border-right:2px solid rgba(23,21,10,.22)}
 @keyframes lauf{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.lauf,.laedt svg{animation:none}.band{overflow-x:auto}.band button,.lauf [aria-hidden]{display:none}}
-.filter{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;padding:16px 0 10px}
+.filterkasten{margin:14px 0 10px;border:1px solid var(--linie);border-radius:10px;background:var(--flaeche)}
+.filterkasten summary{padding:12px 14px;min-height:48px;cursor:pointer;font-size:16px}
+.filterkasten summary span{display:block;font-size:14px;color:var(--leise)}
+.filter{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;padding:4px 14px 14px}
+.filter .knopf{grid-column:1/-1}
+.hinweis{margin:14px 0 0;font-size:15px;color:var(--leise)}
+.ort{color:var(--tinte)}
 .filter label{font-size:14px;color:var(--leise);display:grid;gap:3px}
 .filter select{width:100%;min-height:44px;color:var(--tinte);background:var(--flaeche);border:1px solid var(--linie);border-radius:8px;padding:8px 10px;font-size:16px}
-.filter .haken{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--tinte);font-size:16px}
-.haken input{width:22px;height:22px;accent-color:var(--link)}
+.filter .haken{grid-column:1/-1;display:flex;align-items:center;gap:10px;min-height:44px;color:var(--tinte);font-size:16px}
+.haken input{flex:none;width:22px;height:22px;accent-color:var(--link)}
 .zahl{margin:0 0 8px;font-size:15px;color:var(--leise)}
 h2{font:700 23px/1.2 var(--schmal);margin:22px 0 10px}
 .liste{list-style:none;margin:0;padding:0;background:var(--flaeche);border:1px solid var(--linie);border-radius:10px;overflow:hidden}
@@ -83,7 +89,7 @@ summary{cursor:pointer;padding:12px 2px;font-weight:600;min-height:44px}
 .tafel dt:first-of-type,.tafel dd:first-of-type{border-top:0}
 .ziele{display:grid;gap:9px;margin:0 0 12px}
 .ziele .knopf{min-height:48px}
-.ziele .zweit{background:none;color:var(--link);border:1.5px solid var(--link)}
+.zweit{background:none;color:var(--link);border:1.5px solid var(--link)}
 .leise{color:var(--leise)}
 /* Mehr */
 #anleitung dl{margin:0;background:var(--flaeche);border:1px solid var(--linie);border-radius:10px;padding:6px 16px 14px}
@@ -107,7 +113,8 @@ header{padding-top:14px;padding-bottom:0;display:grid;grid-template-columns:1fr 
 #menue a[aria-current]::before{top:auto;bottom:0;left:0;right:0}
 #menue b{position:static}
 main{padding-bottom:32px}
-.filter{grid-template-columns:repeat(4,1fr)}.filter .haken{grid-column:span 2}
+.filterkasten{border:0;background:none;margin:14px 0 6px}.filterkasten summary{display:none}
+.filter{grid-template-columns:repeat(4,1fr);padding:0}.filter .haken{grid-column:auto}.filter .knopf{grid-column:auto}
 .foto{width:150px}
 .mehr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding-bottom:22px}
 .blatt h3{margin-top:0}

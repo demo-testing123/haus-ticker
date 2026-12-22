@@ -16,7 +16,7 @@ from pathlib import Path
 
 import bestand
 import heizung
-from quellen import NUR_LINK, QUELLEN, RANG, details
+from quellen import NUR_LINK, QUELLEN, RANG, details, ortsname, ortsteil
 from robots import erlaubt
 
 ZIEL = Path(__file__).parent / "docs" / "data" / "haeuser.json"
@@ -137,7 +137,8 @@ def zusammenfuehren(treffer):
         e["heizung"] = list(dict.fromkeys([a for h in g for a in h.get("heizung") or []] + heizung.erkennen(e["text"])))
         e["bilder"] = list(dict.fromkeys(h["bild"] for h in sorted(g, key=lambda h: h["quelle"] != "immowelt")  # Immowelt liefert passende Größen
                                           if h.get("bild")))[:3]
-        e["ort"] = next((h["ort"] for h in g if h["ort"] != "Bad Düben"), "Bad Düben")  # 04849 gilt auch für Laußig
+        gemeinde = next((h["ort"] for h in g if h["ort"] != "Bad Düben"), "Bad Düben")  # 04849 gilt auch für Laußig
+        e["ort"] = ortsname(gemeinde, next((h["ortsteil"] for h in g if h.get("ortsteil")), None) or ortsteil(e["text"]))
         firmen = {}
         for h in g:
             for f in h["anbieter"]:
@@ -198,7 +199,7 @@ def abrufen(netz):
 def exposes_ergaenzen(netz, treffer, speicher):
     """Baujahr und Grundstück aus Exposés nachladen: nur wo erlaubt, nur einmal je Anzeige, nicht für erkannten Neubau."""
     def laden(quelle):
-        offen = [h for h in treffer if h["quelle"] == quelle and "heizung" not in speicher.get(h["url"], {}) and bestand.einordnen(h)[0] != "neubau"]
+        offen = [h for h in treffer if h["quelle"] == quelle and "ortsteil" not in speicher.get(h["url"], {}) and bestand.einordnen(h)[0] != "neubau"]
         for h in offen[:MAX_DETAILS]:
             try:
                 speicher[h["url"]] = details(h["url"], netz.holen(h["url"]))
@@ -223,6 +224,7 @@ def exposes_ergaenzen(netz, treffer, speicher):
         h["typ"] = h["typ"] or d.get("haustyp") or ""
         h["zustand"] = d.get("zustand")
         h["heizung"] = d.get("heizung")
+        h["ortsteil"] = h["ortsteil"] or d.get("ortsteil")
         h["beschreibung"] = d.get("beschreibung", "")
 
 
@@ -247,6 +249,10 @@ def fortschreiben(gruppen, alt, stand, jetzt):
                 g[feld] = g[feld] or vor[feld]
             for feld in ("heizung", "bilder"):
                 g[feld] = g[feld] or vor.get(feld) or []
+            if g["ort"] == "Bad Düben":
+                g["ort"] = vor["ort"]
+        if g["zimmer"] and g["wohnflaeche"] and g["wohnflaeche"] / g["zimmer"] > 100:
+            g["zimmer"] = None  # Platzhalter im Portal, etwa 1 Zimmer auf 350 m²
         links = [dict(l, gesehen=heute) for l in g["links"]]
         da = {l["quelle"] for l in links}
         links += [l for l in (vor["links"] if vor else []) if l["quelle"] not in da and noch_gueltig(l)]

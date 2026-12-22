@@ -77,9 +77,16 @@ class Heizung(unittest.TestCase):
         for t, a in (("Vaillant Gas-Brennwertheizung (Baujahr 2009)", ["Gas"]), ("Gaszentralheizung aus 2000", ["Gas"]), ("Heizungsanlage (Gastherme aus dem Jahr 2018)", ["Gas"]),
                      ("Beheizung erfolgt über eine Gas-Therme", ["Gas"]), ("Heizungsart: Zentralheizung - Wesentliche Energieträger: Gas Anbieter", ["Gas"]),
                      ("Ölzentralheizung der Firma Klöckner (1997) * Gasanschluss", ["Öl"]), ("1997 Buderus Öl-Heizung", ["Öl"]), ("Energieträger: Öl - Endenergie", ["Öl"]),
-                     ("moderne Wärmepumpe, Wesentliche Energieträger: Strom", ["Wärmepumpe"]), ("Anschluss für Wärmepumpe", []), ("ältere Festbrennstoffheizung", ["Holz/Kohle"]),
+                     ("moderne Wärmepumpe, Wesentliche Energieträger: Strom", ["Wärmepumpe"]), ("Anschluss für Wärmepumpe", []), ("Wesentliche Energieträger: translation missing: de.p_labels.firing_types.Holz", ["Holz/Kohle"]), ("ältere Festbrennstoffheizung", ["Holz/Kohle"]),
                      ("Heizung mit Kohle/Holz zusätzlich Elektroheizungen", ["Holz/Kohle", "Strom"]), ("Fußbodenheizung in Küche und Bad, Glasfaser, Kaminofen", []), ("", [])):
             self.assertEqual(heizung.erkennen(t), a, t)
+
+
+class Orte(unittest.TestCase):
+    def test_ortsteil(self):
+        for t, o in (("Doppelhaushälfte in Bad Düben OT Hammermühle", "Bad Düben-Hammermühle"), ("Einfamilienhaus in Pressel zu verkaufen", "Laußig-Pressel"), ("Gemeinde Laußig mit ihrem Ortsteil Kossa", "Laußig-Kossa"),
+                     ("in Bad Düben-Wellaune bietet", "Bad Düben-Wellaune"), ("Angebote bieten der Gasthof Hammermühle", "Bad Düben"), ("", "Bad Düben")):
+            self.assertEqual(quellen.ortsname("Bad Düben", quellen.ortsteil(t)), o, t)
 
 
 class Makler(unittest.TestCase):
@@ -117,6 +124,9 @@ class Makler(unittest.TestCase):
     def test_expose(self):
         d = quellen.details("https://www.fn-real-estate.de/x", "<h1>Haus</h1><b>Grundstück ca.</b><i>860 m²</i><b>Wesentlicher Energieträger</b><i>Gas</i><b>Baujahr</b><i>1935</i><b>Baujahr lt. Energieausweis</b><i>1994</i>")
         self.assertEqual((d["baujahr"], d["grundstueck"], d["heizung"]), (1935, 860, ["Gas"]))
+        # Baujahr aus der Überschrift einer empfohlenen fremden Anzeige darf nicht übernommen werden
+        d = quellen.details("https://www.kleinanzeigen.de/x", '<h1>Ruhe</h1><p id="viewad-description-text">Wochenendhaus</p><h3>Familientraum | Baujahr 2000 | Wärmepumpe aus 2020</h3>')
+        self.assertEqual((d.get("baujahr"), d["heizung"]), (None, []))
         d = quellen.details("https://www.regionalimmobilien24.de/x", "<h1>Haus</h1><b>Befeuerung</b><i>Befeuerung mit Oel</i><b>Energiepass Baujahr</b><i>1990</i>")
         self.assertEqual((d.get("baujahr"), d["heizung"]), (None, ["Öl"]))
 
