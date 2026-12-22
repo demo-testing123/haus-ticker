@@ -22,7 +22,7 @@ Von Hand starten: Reiter *Actions* → *Ticker aktualisieren* → *Run workflow*
 - Höchstens ein Abruf alle 2,5 Sekunden je Anbieter.
 - Gespeichert werden Eckdaten und der Link zum Original. Keine Beschreibungstexte, keine Namen von Privatleuten.
 - Fotos werden nicht kopiert: Gespeichert ist nur die Adresse, das Gerät lädt sie direkt vom Portal. Fehlt ein Foto oder sperrt das Portal, erscheint ein Platzhalter.
-- Die Heizungsart kommt aus dem Anzeigentext (`heizung.py`). Häuser mit Gasheizung und Häuser über 4.000 € je m² Wohnfläche (`TEUER_AB` in `docs/app.js`) stehen immer unten.
+- Die Heizungsart kommt aus dem Anzeigentext (`heizung.py`). Häuser mit Gas- oder Ölheizung und Häuser über 4.000 € je m² Wohnfläche (`TEUER_AB` in `docs/app.js`) stehen immer unten.
 
 ## Lokal
 

@@ -52,10 +52,10 @@ const preis = h => h.preis ? eur(h.preis) : "Preis auf Anfrage";
 const zimmer = h => h.zimmer && String(h.zimmer).replace(".", ",");
 const eckdaten = h => [h.art, h.wohnflaeche && nr(h.wohnflaeche) + " m²", h.zimmer && zimmer(h) + " Zi.", h.baujahr && "Bj. " + h.baujahr].filter(Boolean).map(t => t.replaceAll(" ", "\u00a0")).join(" · ");
 const qm = h => h.preis && h.wohnflaeche ? h.preis / h.wohnflaeche : null;
-const hatGas = h => (h.heizung || []).includes("Gas");
+const gasOderOel = h => (h.heizung || []).some(a => a === "Gas" || a === "Öl");
 const zuTeuer = h => qm(h) > TEUER_AB;
-const nachUnten = h => hatGas(h) || zuTeuer(h);
-/** Reihenfolge behalten, aber Gasheizung und Überteuertes ans Ende stellen */
+const nachUnten = h => gasOderOel(h) || zuTeuer(h);
+/** Reihenfolge behalten, aber Gas- und Ölheizung und Überteuertes ans Ende stellen */
 const ordnen = l => [...l.filter(h => !nachUnten(h)), ...l.filter(nachUnten)];
 const heizung = h => h.heizung?.length ? h.heizung.join(" und ") : null;
 /** Titelfoto direkt vom Portal; klappt eines nicht, das nächste, sonst ein Platzhalter */
@@ -108,7 +108,7 @@ function karte(h) {
     el("span", { class: "text" },
       el("span", { class: "zeile" }, el("span", { class: "preis" }, preis(h)), istNeu(h) && el("span", { class: "neu" }, "NEU"), preissprung(h), el("span", { class: "wann" }, wann(h))),
       el("span", { class: "eck" }, eckdaten(h)),
-      h.status === "neubau" ? el("span", { class: "merkmale" }, h.grund) : el("span", { class: "merkmale" }, el("span", { class: hatGas(h) ? "minus" : null }, heizung(h) ? "Heizung: " + heizung(h) : "Heizung unbekannt"),
+      h.status === "neubau" ? el("span", { class: "merkmale" }, h.grund) : el("span", { class: "merkmale" }, el("span", { class: gasOderOel(h) ? "minus" : null }, heizung(h) ? "Heizung: " + heizung(h) : "Heizung unbekannt"),
         qm(h) && el("span", { class: zuTeuer(h) ? "minus" : null }, eur(qm(h)) + " je m²"))),
     el("span", { class: "pfeil" }, bild(PFEIL)));
   function umklappen(auf) {
@@ -121,7 +121,7 @@ function karte(h) {
 }
 function karten(l) {
   const oben = l.filter(h => !nachUnten(h)), unten = l.filter(nachUnten);
-  return [...oben.map(karte), unten.length && oben.length ? el("li", { class: "trenner" }, `Mit Gasheizung oder über ${eur(TEUER_AB)} je m²`) : null, ...unten.map(karte)].filter(Boolean);
+  return [...oben.map(karte), unten.length && oben.length ? el("li", { class: "trenner" }, `Mit Gas- oder Ölheizung oder über ${eur(TEUER_AB)} je m²`) : null, ...unten.map(karte)].filter(Boolean);
 }
 const leer = t => el("li", { class: "leer" }, t);
 
@@ -129,7 +129,7 @@ const leer = t => el("li", { class: "leer" }, t);
 function zeichneHaeuser() {
   const f = new FormData($("#filter")), g = k => f.get(k), best = daten.haeuser.filter(h => !h.weg && h.status === "bestand");
   const l = best.filter(h => h.id === gesucht || (g("freizeit") || g("art") === "Wochenendhaus" || h.art !== "Wochenendhaus") && (!g("preis") || (h.preis && h.preis <= +g("preis")))
-    && (!g("flaeche") || h.wohnflaeche >= +g("flaeche")) && (!g("art") || h.art === g("art")) && !(g("ohnegas") && hatGas(h)));
+    && (!g("flaeche") || h.wohnflaeche >= +g("flaeche")) && (!g("art") || h.art === g("art")) && !(g("ohnegasoel") && gasOderOel(h)));
   const inf = x => x || Infinity;
   if (g("sort") === "preis") l.sort((a, b) => inf(a.preis) - inf(b.preis));
   if (g("sort") === "qm") l.sort((a, b) => inf(qm(a)) - inf(qm(b)));
