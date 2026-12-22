@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.seite.outputs.page_url }}
+      url: ${{ steps.seite.outputs.page_url || steps.nochmal.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,4 +41,10 @@ jobs:
         with:
           path: docs
       - id: seite
+        uses: actions/deploy-pages@v4
+        continue-on-error: true   # GitHub findet das Paket gelegentlich nicht sofort
+      - if: steps.seite.outcome == 'failure'
+        run: sleep 30
+      - id: nochmal
+        if: steps.seite.outcome == 'failure'
         uses: actions/deploy-pages@v4
