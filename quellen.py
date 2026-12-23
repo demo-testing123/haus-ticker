@@ -5,6 +5,7 @@ import re
 from datetime import date, timedelta
 from urllib.parse import unquote, urljoin
 
+import bestand
 import heizung
 from lzstring import entpacken
 from umkreis import ORTE, lage, luftlinie, ortsteil
@@ -427,7 +428,7 @@ def immobilo(t):
         if not wo or not feld("url") or "Kapitalanlage" in (such(r"Immobilientyp: ([^|]+)", x) or ""):
             continue
         liste.append(haus(urljoin("https://www.immobilo.de", feld("url")), feld("title"), **wo, preis=preis(feld("price")), wohnflaeche=zahl(feld("space")), zimmer=zahl(feld("rooms")), bild=feld("image") or None,
-                          typ=such(r"Immobilientyp: ([^|]+)", x) or "", text=(such(r"Immobilientyp: [^|]+\|(.*)", x) or "").replace(" | ", " ")[:3000], portal=such(r"Quelle: \| ([^|]+)", x)))
+                          typ=(such(r"Immobilientyp: ([^|]+)", x) or "").strip(), text=(such(r"Immobilientyp: [^|]+\|(.*)", x) or "").replace(" | ", " ")[:3000], portal=such(r"Quelle: \| ([^|]+)", x)))
     return liste
 
 
@@ -467,13 +468,29 @@ def details(url, t):
     d = dict(baujahr=int(jahr) if jahr else None, grundstueck=zahl(such(r"Grundstück(?:sfläche| ca\.)?:? \| ~?([\d.,]+) m²", x)),
              wohnflaeche=zahl(such(r"Wohnfläche(?: ca\.)?:? \| ~?([\d.,]+) m²(?! (?:\| )?Grundst)", x)), haustyp=such(r"Haustyp \| ([^|]+)", x),
              zustand=(such(r"(?:Objektz|\| Z)ustand:? \| ([^|]+)", x) or "").strip())
+    vermietet = " vermietet" if "| Aktuell vermietet |" in x + " |" else ""  # Häkchen bei Kleinanzeigen
     if "kleinanzeigen.de" in url:
         volltext = text(such(r'id="viewad-description-text"[^>]*>(.*?)</p>', t) or "")
         d["beschreibung"] = volltext[:3000]
+        x += " | " + volltext
     else:
         volltext = x.replace(" | ", " ")
     d = {k: (v.strip() if isinstance(v, str) else v) for k, v in d.items() if v and v != "No information"}
-    return dict(d, heizung=heizung.erkennen(volltext), ortsteil=ortsteil("", volltext))
+    return dict(d, heizung=heizung.erkennen(volltext), ortsteil=ortsteil("", volltext), hinweise=bestand.haken(volltext + vermietet), sanierung=bestand.sanierung(volltext), **provision(x))
+
+
+def provision(x):
+    """Käuferprovision in Prozent (0 = keine) oder als Betrag; leer, wenn die Höhe nirgends steht."""
+    for feld in re.findall(r"(?:Käuferprovision|Provision für Käufer|Anmerkung zur Provision|\| Provision):? \| ([^|]+)", x) + re.findall(r"Käuferprovision(?: beträgt|:) ([^|]{1,40})", x):
+        prozent, betrag = re.match(r"(?:Die Käuferprovision beträgt )?(\d+(?:[.,]\d+)?) ?%", feld), re.match(r"([\d.]+(?:,\d\d)?) (?:EUR|Euro|€)", feld)
+        if prozent:
+            wert = float(prozent[1].replace(",", "."))
+            return dict(provision=round(wert * 1.19, 2) if re.match(r"[\d.,]+ ?% (?:zzgl|zuzüglich|plus)", feld) else wert)
+        if betrag:
+            return dict(provision_euro=zahl(betrag[1]))
+        if re.match(r"provisionsfrei|keine", feld, re.I):
+            return dict(provision=0)
+    return {}
 
 
 _IW = "https://www.immowelt.de/suche/kaufen/haus/{}sachsen/bad-duben-04849/ad08de10201"

@@ -55,17 +55,31 @@ h2{font:700 23px/1.2 var(--schmal);margin:22px 0 10px}
 .liste li{position:relative;border-top:1px solid var(--linie);scroll-margin-top:8px}
 .liste li:first-child{border-top:0}
 .liste li:has([aria-expanded=true]){box-shadow:inset 5px 0 0 var(--schild)}
-.haus{width:100%;padding:12px 56px 12px 12px;color:inherit;background:none;border:0;text-align:left;cursor:pointer;display:flex;gap:14px}
+.haus{width:100%;padding:12px 56px 12px 12px;color:inherit;background:none;border:0;text-align:left;cursor:pointer;display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 14px}
+/* Handy: Eckdaten neben dem Foto, alles Weitere darunter in voller Breite */
+.haus .text{display:contents}
+.haus .foto{grid-row:1/4}.haus .zeile,.haus .eck{grid-column:2}
+.haus .haken-zeile,.haus .merkmale,.haus .notiz{grid-column:1/-1;margin-right:-44px}
+.haus .haken-zeile,.haus .merkmale{margin-top:6px}.haus .haken-zeile+.merkmale{margin-top:0}
 .pfeil{position:absolute;right:16px;top:82px;color:var(--leise);transition:transform .15s}
 .pfeil svg{display:block}
 [aria-expanded=true] .pfeil{transform:rotate(180deg)}
 .text{flex:1;min-width:0}
+.zeile{align-self:start}
 .foto{flex:none;width:104px;height:104px;border-radius:7px;overflow:hidden;background:var(--linie);color:var(--leise);display:grid;place-items:center}
 .foto img,.titelfoto img{width:100%;height:100%;object-fit:cover;display:block}
 .foto svg{width:38px;height:38px}.titelfoto svg{width:72px;height:72px}
 .titelfoto{aspect-ratio:3/2;width:100%;border-radius:8px;background:var(--linie);color:var(--leise);display:grid;place-items:center;overflow:hidden}
 .merkmale{margin:0 0 2px;font-size:14.5px;color:var(--leise);display:flex;flex-wrap:wrap;gap:0 12px}
 .minus{color:var(--rauf);font-weight:600}
+.haken-zeile{display:block;font-size:14.5px;font-weight:600;color:var(--rauf)}
+.notiz{display:block;margin-top:5px;padding:5px 9px;border-left:4px solid var(--schild);background:var(--grund);font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.notizfeld{margin:0 0 10px;display:grid;gap:4px}
+.notizfeld textarea{width:100%;font:inherit;color:inherit;background:var(--flaeche);border:1px solid var(--linie);border-radius:8px;padding:9px 11px;resize:vertical}
+.weglegen{width:100%;min-height:48px;margin:0 0 12px}
+.reihe{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 4px}
+#meldung{position:fixed;z-index:4;left:16px;right:16px;bottom:calc(var(--menue) + env(safe-area-inset-bottom) + 12px);margin:auto;max-width:520px;padding:8px 8px 8px 16px;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:10px;background:var(--tinte);color:var(--grund)}
+#meldung button{flex:none;min-height:44px;padding:0 14px;border:0;border-radius:7px;background:var(--schild);color:var(--schildtinte);font-weight:700;cursor:pointer}
 .liste .trenner{display:block;padding:18px 16px 8px;font-weight:600;background:var(--grund)}
 .haus:focus-visible{outline-offset:-4px}
 .zeile{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
@@ -86,7 +100,8 @@ summary{cursor:pointer;padding:12px 2px;font-weight:600;min-height:44px}
 .blatt h3{margin:14px 0 0;font:700 20px/1.3 var(--schmal);overflow-wrap:anywhere}
 .tafel{margin:10px 0 16px;display:grid;grid-template-columns:auto 1fr}
 .tafel dt,.tafel dd{margin:0;padding:8px 14px 8px 0;border-top:1px solid var(--linie)}
-.tafel dt{color:var(--leise)}.tafel dd{font-weight:600;overflow-wrap:anywhere}
+.tafel dt{color:var(--leise)}.tafel dd{padding-right:0;font-weight:600;overflow-wrap:break-word;hyphens:auto;min-width:0}
+.tafel small{display:block;font-size:14px;font-weight:400;color:var(--leise)}
 .tafel dt:first-of-type,.tafel dd:first-of-type{border-top:0}
 .ziele{display:grid;gap:9px;margin:0 0 12px}
 .ziele .knopf{min-height:48px}
@@ -116,6 +131,7 @@ header{padding-top:14px;padding-bottom:0;display:grid;grid-template-columns:1fr 
 main{padding-bottom:32px}
 .filterkasten{border:0;background:none;margin:14px 0 6px}.filterkasten summary{display:none}
 .filter{grid-template-columns:repeat(4,1fr);padding:0}.filter .haken,.filter .knopf,.filter label:first-child{grid-column:auto}
+.haus{display:flex}.haus .text{display:block}.haus .haken-zeile,.haus .merkmale,.haus .notiz{margin:0 0 2px}.haus .notiz{margin-top:5px}
 .foto{width:150px}
 .mehr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding-bottom:22px}
 .blatt h3{margin-top:0}

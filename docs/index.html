@@ -39,6 +39,7 @@
         <label>Hausart<select name="art"><option value="">alle</option></select></label>
         <label>Sortierung<select name="sort"><option value="neu">Neueste zuerst</option><option value="preis">Preis aufsteigend</option><option value="qm">Preis je m²</option><option value="grund">Größtes Grundstück</option><option value="nah">Nächste zuerst</option></select></label>
         <label class="haken"><input type="checkbox" name="ohnegasoel"> Gas und Öl ausblenden</label>
+        <label class="haken"><input type="checkbox" name="ohnesanierung"> Sanierungsfälle ausblenden</label>
         <label class="haken"><input type="checkbox" name="freizeit"> Wochenendhäuser zeigen</label>
         <button class="knopf zweit" id="zuruecksetzen" type="button">Filter zurücksetzen</button>
       </form></details>
@@ -46,9 +47,15 @@
       <ul class="liste" id="liste"></ul>
       <p class="hinweis" id="unklar-hinweis" hidden></p>
     </section>
-    <section id="s-gemerkt" hidden aria-label="Gemerkt"><h2>Gemerkte Häuser</h2><ul class="liste" id="l-gemerkt"></ul></section>
+    <section id="s-gemerkt" hidden aria-label="Gemerkt">
+      <div id="geschickt" hidden><h2>Geschickte Häuser</h2><p id="geschickt-text"></p><ul class="liste" id="l-geschickt"></ul>
+        <div class="reihe"><button class="knopf" id="uebernehmen" type="button">Alle merken</button><button class="knopf zweit" id="verwerfen" type="button">Schließen</button></div></div>
+      <h2>Gemerkte Häuser</h2><ul class="liste" id="l-gemerkt"></ul>
+      <div class="reihe"><button class="knopf zweit" id="liste-teilen" type="button" hidden><span>Merkliste schicken</span></button></div>
+    </section>
     <section id="s-aussortiert" hidden aria-label="Aussortiert">
       <h2>Aussortiert</h2>
+      <details id="d-verborgen"><summary></summary><p class="info">Diese Häuser hast du ausgeblendet. Aufklappen und „Wieder in der Liste zeigen“ holt sie zurück.</p><ul class="liste"></ul></details>
       <details id="d-unklar" open><summary></summary><p class="info">Hier fehlt ein Baujahr, der Ortsteil oder ein anderer Beleg. Es kann ein Bestandshaus oder versteckte Neubau-Werbung sein.</p><ul class="liste"></ul></details>
       <details id="d-weg"><summary></summary><p class="info">Diese Häuser stehen in keiner Quelle mehr. Sie sind verkauft, reserviert oder zurückgezogen.</p><ul class="liste"></ul></details>
       <details id="d-neubau"><summary></summary><p class="info">Katalogentwürfe von Hausbaufirmen, projektierte Häuser und Neubauten. Zur Kontrolle, falls ein echtes Haus dazwischengerät.</p><ul class="liste"></ul></details>
@@ -60,9 +67,10 @@
       <h2>Selbst nachsehen</h2>
       <p class="fliess">Diese Portale und Makler sperren automatische Abrufe oder haben keine auslesbare Trefferliste. Ein Teil ihrer Anzeigen kommt über die Sammelsuchen trotzdem hier an.</p>
       <ul class="selbst" id="selbst"></ul>
-      <p class="fliess leise">Private Übersicht ohne Gewähr. Gezeigt werden Eckdaten mit Link zur Originalanzeige. Die Fotos lädt dein Gerät direkt vom jeweiligen Portal. Die Heizungsart stammt aus dem Anzeigentext. Entfernungen sind Luftlinie von Ortsmitte zu Ortsmitte. Preis, Zustand und Verfügbarkeit bitte immer dort prüfen. Gemerkte Häuser bleiben nur auf diesem Gerät gespeichert.</p>
+      <p class="fliess leise">Private Übersicht ohne Gewähr. Gezeigt werden Eckdaten mit Link zur Originalanzeige. Die Fotos lädt dein Gerät direkt vom jeweiligen Portal. Die Heizungsart stammt aus dem Anzeigentext. Entfernungen sind Luftlinie von Ortsmitte zu Ortsmitte. Preis, Zustand und Verfügbarkeit bitte immer dort prüfen. Nebenkosten sind ein Überschlag, Provision und Zustand stammen aus den Anzeigen. Gemerkte und ausgeblendete Häuser und Notizen bleiben nur auf diesem Gerät gespeichert.</p>
     </section>
   </main>
+  <div id="meldung" role="status" hidden></div>
 </div>
 <script src="app.js"></script>
 </body>

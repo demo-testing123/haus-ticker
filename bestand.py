@@ -49,6 +49,44 @@ def baujahr_aus_text(text):
     return int(min(funde, key=lambda m: m.start())[1]) if funde else None  # "1920 errichtete und 1999 erweiterte": das erste zählt
 
 
+# ---------- Zustand und Haken ----------
+_NOETIG = re.compile(r"(?<!kein )(?<!keine )(?<!keinen )(?<!ohne )\b(sanierungs|modernisierungs|renovierungs)(?:-? (?:und|oder|bzw\.) \w+?)?(?:bed(?:ü|ue)rftig|bedarf|stau)|baufällig|ausbauhaus|unsaniert", re.I)
+_NEBENBEI = re.compile(r"(?:werkstatt|nebengebäude|nebengelass|scheune|stall\w*|garage|schuppen)\b[^.|]*$", re.I)  # nur ein Nebengebäude ist gemeint
+_ZUSTAND_WORT = [(r"teil\w*-? ?/? ?(?:voll)?(?:saniert|renoviert|modernisiert)|teilweise", "teilsaniert"), (r"modernisiert", "modernisiert"), (r"saniert|renoviert", "saniert"), (r"gepflegt", "gepflegt")]
+
+
+def sanierung(text):
+    """'sanierungs-', 'modernisierungs-' oder 'renovierungsbedürftig', wenn der Anzeigentext das sagt; das Schwerste zählt."""
+    text = text or ""
+    worte = [(m[1] or "sanierungs").lower() for m in _NOETIG.finditer(text) if not _NEBENBEI.search(text[max(0, m.start() - 60):m.start()])]
+    return next((art + "bedürftig" for art in ("sanierungs", "modernisierungs", "renovierungs") if art in worte), None)
+
+
+def zustand(angaben, text=""):
+    """Ein Wort zum Zustand. Arbeit am Haus zählt aus jeder Quelle, Lob nur aus ausgefüllten Feldern ("Dach saniert" heißt nicht: Haus saniert)."""
+    a = " ".join(ZUSTAND.get(x.upper(), x) for x in angaben if x).lower()
+    noetig = sanierung(f"{a} . {text}")
+    if noetig or re.search(r"renovierungsbed|need of renovation", a):
+        return noetig or "renovierungsbedürftig"
+    return next((wort for muster, wort in _ZUSTAND_WORT if re.search(muster, a)), None)
+
+
+_HAKEN = [
+    (r"(?<!un)(?<!nicht )(?<!kann )(?<!könnte )(?<!gut )\bvermietet(?:e[nrms]?)?\b(?!:? nein|:(?! ja)|\s+(?:werden|worden))", "ganz oder teilweise vermietet"),
+    (r"(?<!kein )(?<!keine )(?<!ohne )\b(?:wohnrecht|wohnungsrecht|nie(?:ß|ss)brauch)", "Wohnrecht oder Nießbrauch"),
+    (r"(?<!kein )\berb(?:baurecht|baugrundstück|pacht)(?! nein)\b", "Erbbaurecht"),
+    (r"(?<!kein )(?<!nicht unter )(?<!keinem )\bdenkmal(?:schutz|gesch\w+|objekt)?\b(?!:? nein)", "Denkmal"),
+    (r"baufällig|abrissreif|abrisshaus", "baufällig"),
+]
+
+
+def haken(text):
+    """Was man vor dem Anruf wissen sollte, kurz und in fester Reihenfolge."""
+    text = text or ""
+    spaeter = re.search(r"\bin (\d+|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn) jahren (?:bezugs)?frei", text, re.I)
+    return ([f"erst in {spaeter[1]} Jahren bezugsfrei"] if spaeter else []) + [wort for muster, wort in _HAKEN if re.search(muster, text, re.I)]
+
+
 def _funde(liste, text):
     return [grund for muster, grund in liste if re.search(muster, text, re.I)]
 

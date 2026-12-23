@@ -1,4 +1,5 @@
 import sys
+import json
 import unittest
 from datetime import date
 from pathlib import Path
@@ -131,8 +132,44 @@ class Makler(unittest.TestCase):
         l = quellen.ohnemakler(karte.format(1, "04849 Bad Düben") + karte.format(2, "06901 Kemberg"))
         self.assertEqual([(h["preis"], h["zimmer"], h["wohnflaeche"], h["grundstueck"]) for h in l], [(120000, 6, 120, 464)])
 
+    def test_sparkasse(self):
+        e = dict(id="F1", estateSubTypeId="9", title="Haus &amp; Hof", subtitle="06774 Muldestausee", objectType="house", marketingType="buy", price="249.000 €", images=["https://b.de/1.jpg"], lat=51.62, lng=12.5,
+                 mainFacts=[dict(name="livingSpace", value="238,8 m²", numeric=2388), dict(name="propertySpace", value="2.300 m²", numeric=2300), dict(name="roomNumber", value="6 Zi.", numeric=6)])
+        t = '"totalItems":3 ' + " , ".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in (e, dict(e, id="F2", subtitle="04109 Leipzig"), dict(e, id="F3", marketingType="rent")))
+        l = quellen.sparkasse(t)
+        self.assertEqual([(h["titel"], h["preis"], h["wohnflaeche"], h["grundstueck"], h["zimmer"], h["ort"], round(h["km"])) for h in l], [("Haus & Hof", 249000, 238.8, 2300, 6, "Muldestausee", 7)])
+
+    def test_maklerkontor(self):
+        karte = """<h2 class="smallsubtitle">{0}</h2><b>Anschrift:</b><i>Dorfstr. 1</i><i>{1}</i><b>Wohnfläche:</b><i>ca. 190 m²</i><b>Zimmer:</b><i>7</i><b>{2}:</b><i>115.000 €</i>"""
+        l = quellen.maklerkontor(karte.format("Zweifamilienhaus in Rösa", "06774 Muldestausee OT Rösa", "Kaufpreis") + karte.format("Eigentumswohnung", "06774 Muldestausee OT Rösa", "Kaufpreis") + karte.format("Haus", "06749 Bitterfeld", "Kaufpreis")
+                                 + "Aktuelle Mietobjekte" + karte.format("Haus", "04849 Bad Düben", "Kaufpreis"))
+        self.assertEqual([(h["titel"], h["preis"], h["wohnflaeche"], h["zimmer"], h["ortsteil"]) for h in l], [("Zweifamilienhaus in Rösa", 115000, 190, 7, "Rösa")])
+
+    def test_bhimmo(self):
+        karte = """<article><a href="/properties/{0}"><h3>{1}</h3></a><i>Zum Kauf</i><i>{2}</i><b>99.000 €</b><i>120</i> <i>m²</i><i>5</i> <i>Zimmer</i></article>"""
+        l = quellen.bhimmo(karte.format(1, "Haus am Teich", "04849 Laußig") + karte.format(2, "Baugrundstück", "04849 Laußig") + karte.format(3, "Haus", "06766 Wolfen"))
+        self.assertEqual([(h["url"], h["preis"], h["wohnflaeche"], h["zimmer"], h["ort"]) for h in l], [("https://bh-immo.de/properties/1", 99000, 120, 5, "Laußig")])
+
+    def test_meinestadt(self):
+        karte = """<div data-component="MsResultListItem"><a aria-label="Go to estate" href="https://www.immowelt.de/expose/{0}?x=1"></a><span data-component="MsHeadline" class="q">Haus</span><span class="mb-16 truncate y">{1}</span><i>180.000 €</i><i>92 m²</i><i>4 Zimmer</i></div>"""
+        l = quellen.meinestadt(karte.format("a1", "04849 Laußig") + karte.format("a2", "04509 Delitzsch"))
+        self.assertEqual([(h["url"], h["preis"], h["wohnflaeche"], h["zimmer"], h["ort"]) for h in l], [("https://www.immowelt.de/expose/a1", 180000, 92, 4, "Laußig")])
+
+    def test_immobilo(self):
+        karte = """<a
+              class="js-item-title-link" data-url="/immobilien/h{0}" data-title="Haus" data-address="{1}" data-price="449.000 €" data-space="233,34" data-rooms="8"></a><i>Immobilientyp: {2}</i><p>Erbaut 1920</p>"""
+        l = quellen.immobilo(karte.format(1, "04849 Bad Düben", "Einfamilienhaus") + karte.format(2, "04849 Bad Düben", "Kapitalanlage") + karte.format(3, "04109 Leipzig", "Villa"))
+        self.assertEqual([(h["url"], h["preis"], h["wohnflaeche"], h["zimmer"], h["typ"]) for h in l], [("https://www.immobilo.de/immobilien/h1", 449000, 233.34, 8, "Einfamilienhaus")])
+
+    def test_nestoria(self):
+        kopf = '<script type="application/ld+json">' + json.dumps([dict(about=[dict(name="Bungalow", address=dict(postalCode="06774", addressLocality="Muldestausee")), dict(name="5 Schlafzimmer Haus 104910912", address=dict(postalCode="06774", addressLocality="Muldestausee"))])]) + "</script>"
+        karte = """<article class="property-snippet" data-id="{0}" data-operation-type="{1}"><div class="property-title">{2}</div><div class="property-cover-price">520.000 €</div><i>120</i><i>m²</i><i>5</i><i>Zimmer</i>
+            <div class="property-description-full">{3}</div></article>"""
+        l = quellen.nestoria(kopf + karte.format("n1", "SALE", "Bungalow", "Haus im Ortsteil Krina (Gemeinde Muldestausee)") + karte.format("n2", "SALE", "5 Schlafzimmer Haus 104910912", "Schönes Haus") + karte.format("n3", "RENT", "Bungalow", "Krina"))
+        self.assertEqual([(h["url"], h["preis"], h["ort"], h["ortsteil"]) for h in l], [("https://www.nestoria.de/adclickdetail/n1", 520000, "Muldestausee", "Krina")])
+
     def test_leere_seite_faellt_auf(self):
-        for leser in (quellen.fn, quellen.willuhn, quellen.prill, quellen.regio24, quellen.ohnemakler, quellen.engel):
+        for leser in (quellen.fn, quellen.willuhn, quellen.prill, quellen.regio24, quellen.ohnemakler, quellen.engel, quellen.sparkasse, quellen.maklerkontor, quellen.bhimmo, quellen.meinestadt, quellen.immobilo, quellen.nestoria):
             self.assertRaises(ValueError, leser, "<html><p>Wartungsarbeiten</p></html>")
 
     def test_expose(self):
@@ -143,6 +180,30 @@ class Makler(unittest.TestCase):
         self.assertEqual((d.get("baujahr"), d["heizung"]), (None, []))
         d = quellen.details("https://www.regionalimmobilien24.de/x", "<h1>Haus</h1><b>Befeuerung</b><i>Befeuerung mit Oel</i><b>Energiepass Baujahr</b><i>1990</i>")
         self.assertEqual((d.get("baujahr"), d["heizung"]), (None, ["Öl"]))
+
+
+class Haken(unittest.TestCase):
+    def test_haken(self):
+        for text, soll in [("Haus in ruhiger Lage - in 5 Jahren bezugsfrei", ["erst in 5 Jahren bezugsfrei"]), ("eines leerstehend, das andere vermietet", ["ganz oder teilweise vermietet"]),
+                           ("Vermietet: nein Erbpachtobjekt nein Denkmalschutz: nein", []), ("nicht vermietet, kann vermietet werden, unvermietet", []), ("Vermietet: ja", ["ganz oder teilweise vermietet"]),
+                           ("lebenslanges Wohnrecht, steht unter Denkmalschutz", ["Wohnrecht oder Nießbrauch", "Denkmal"]), ("kein Wohnrecht, nicht unter Denkmalschutz", []), ("Haus Herrenhaus Rittergut Denkmal", ["Denkmal"])]:
+            self.assertEqual(bestand.haken(text), soll, text)
+
+    def test_zustand(self):
+        for angaben, text, soll in [(["NEED_OF_RENOVATION", "gepflegt"], "", "renovierungsbedürftig"), (["WELL_KEPT"], "Dach wurde saniert", "gepflegt"), ([None], "Dach wurde saniert", None),
+                                    (["teil-/Vollrenovierungsbedürftig"], "", "renovierungsbedürftig"), (["Teil-/ Vollrenovierungsbeduerftig"], "", "renovierungsbedürftig"), (["Need of renovation"], "", "renovierungsbedürftig"),
+                                    (["Sanierungsbeduerftig"], "", "sanierungsbedürftig"), (["teil-/vollsaniert"], "", "teilsaniert"), (["PARTLY_RENOVATED"], "", "teilsaniert"), (["FULLY_RENOVATED"], "", "saniert"),
+                                    ([None], "kein Sanierungsstau", None), ([None], "Insbesondere die Werkstatt befindet sich in sanierungsbedürftigem Zustand. Stall", None), (["Need of renovation"], "gepflegt, jedoch modernisierungsbedürftig", "modernisierungsbedürftig"), (["NEED_OF_RENOVATION", "sanierungsbedürftig"], "", "sanierungsbedürftig"), (["NO_INFORMATION"], "mit Sanierungsbedarf", "sanierungsbedürftig")]:
+            self.assertEqual(bestand.zustand(angaben, text), soll, (angaben, text))
+
+    def test_provision(self):
+        for x, soll in [("a | Käuferprovision | 3,57 % inkl. MwSt.", dict(provision=3.57)), ("a | Provision | 6.069,00 EUR | b", dict(provision_euro=6069)), ("a | Provision | Keine zusätzliche Käuferprovision", dict(provision=0)),
+                        ("a | Provision | Mit Provision", {}), ("a | Käuferprovision | provisionspflichtig | Anmerkung zur Provision | Die Käuferprovision beträgt 3,00 % inkl.", dict(provision=3)), ("Gesamtprovision in Höhe von 7,14 %", {}), ("a | Käuferprovision | 3 % zzgl. MwSt.", dict(provision=3.57)), ("a | Provision | Mit Provision | Käuferprovision: 5.95% inkl. gesetzl. MwSt.", dict(provision=5.95))]:
+            self.assertEqual(quellen.provision(x), soll, x)
+
+    def test_reserviert_nur_im_titel(self):
+        g = Dubletten().gruppen(("willuhn", h("RESERVIERT: Haus am See", preis=1, text="Stellplatz reserviert")), ("willuhn", h("Haus am Wald", preis=9, text="Stellplatz reserviert")))
+        self.assertEqual([x["hinweise"] for x in g], [["reserviert"], []])
 
 
 class Robots(unittest.TestCase):

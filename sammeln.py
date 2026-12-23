@@ -77,7 +77,13 @@ class Netz:
         if warten > 0:
             time.sleep(warten)
         try:
-            return self._roh(url, daten)
+            try:
+                return self._roh(url, daten)
+            except urllib.error.HTTPError as f:
+                if f.code < 500:
+                    raise
+                time.sleep(2 * PAUSE)  # Server kurz überlastet: ein zweiter Versuch
+                return self._roh(url, daten)
         except urllib.error.HTTPError as f:
             if f.code in (401, 403, 429):
                 raise Gesperrt(f"Anbieter lehnt den Abruf ab ({f.code})")
@@ -142,13 +148,17 @@ def zusammenfuehren(treffer):
     for g in gruppen:
         g.sort(key=lambda h: RANG[h["quelle"]])
         e = dict(g[0])
-        for feld in ("preis", "wohnflaeche", "grundstueck", "zimmer", "bauzustand", "energieklasse", "typ", "versteigerung", "zustand"):
+        for feld in ("preis", "wohnflaeche", "grundstueck", "zimmer", "bauzustand", "energieklasse", "typ", "versteigerung"):
             e[feld] = next((h.get(feld) for h in g if h.get(feld)), None)
         belegt = next((h["baujahr"] for h in g if h.get("baujahr_belegt")), None)
         e["baujahr"] = belegt or next((h["baujahr"] for h in g if h["baujahr"]), None)
         e["baujahr_belegt"] = bool(belegt)
         e["titel"] = next((h["titel"] for h in g if not KUNSTTITEL.search(h["titel"])), None)
         e["text"] = " . ".join(dict.fromkeys(f"{h['titel']} {h['text']} {h.get('beschreibung', '')}" for h in g))
+        e["zustand"] = bestand.zustand([x for h in g for x in (h["bauzustand"], h.get("zustand"), h.get("sanierung"))], e["text"])
+        reserviert = any(re.match(r"\W*reserviert\b", h["titel"], re.I) for h in g)
+        e["hinweise"] = list(dict.fromkeys(["reserviert"] * reserviert + bestand.haken(e["text"]) + [w for h in g for w in h.get("hinweise") or []]))
+        e["provision"] = next((h["provision"] for h in g if h.get("provision") is not None), None)
         e["heizung"] = list(dict.fromkeys([a for h in g for a in h.get("heizung") or []] + heizung.erkennen(e["text"])))
         e["bilder"] = list(dict.fromkeys(h["bild"] for h in sorted(g, key=lambda h: h["quelle"] != "immowelt")  # Immowelt liefert passende Größen
                                           if h.get("bild")))[:3]
@@ -229,7 +239,7 @@ def zu_weit(h):
 def exposes_ergaenzen(netz, treffer, speicher):
     """Baujahr und Grundstück aus Exposés nachladen: nur wo erlaubt, nur einmal je Anzeige, nicht für erkannten Neubau."""
     def laden(quelle):
-        offen = [h for h in treffer if h["quelle"] == quelle and "ortsteil" not in speicher.get(h["url"], {}) and not zu_weit(h) and bestand.einordnen(h)[0] != "neubau"]
+        offen = [h for h in treffer if h["quelle"] == quelle and "hinweise" not in speicher.get(h["url"], {}) and not zu_weit(h) and bestand.einordnen(h)[0] != "neubau"]
         for h in offen[:MAX_DETAILS]:
             try:
                 speicher[h["url"]] = details(h["url"], netz.holen(h["url"]))
@@ -256,6 +266,9 @@ def exposes_ergaenzen(netz, treffer, speicher):
         h["heizung"] = d.get("heizung")
         h["ortsteil"] = h["ortsteil"] or d.get("ortsteil")
         h["beschreibung"] = d.get("beschreibung", "")
+        h["hinweise"], h["sanierung"], h["provision"] = d.get("hinweise"), d.get("sanierung"), d.get("provision")
+        if h["provision"] is None and d.get("provision_euro") and h["preis"]:
+            h["provision"] = round(100 * d["provision_euro"] / h["preis"], 2)
 
 
 def fortschreiben(gruppen, alt, stand, jetzt):
@@ -279,6 +292,10 @@ def fortschreiben(gruppen, alt, stand, jetzt):
                 g[feld] = g[feld] or vor[feld]
             for feld in ("heizung", "bilder"):
                 g[feld] = g[feld] or vor.get(feld) or []
+            if any(noch_gueltig(l) for l in vor["links"]):
+                g["hinweise"] = list(dict.fromkeys(g["hinweise"] + vor.get("hinweise", [])))
+                g["zustand"] = g["zustand"] or vor.get("zustand")
+                g["provision"] = vor.get("provision") if g["provision"] is None else g["provision"]
             if g["ort"] == "Bad Düben" or g["km"] is None:
                 g["ort"], g["km"] = vor["ort"], vor.get("km", entfernung(vor["ort"]))
         if g["zimmer"] and g["wohnflaeche"] and g["wohnflaeche"] / g["zimmer"] > 100:
@@ -294,7 +311,7 @@ def fortschreiben(gruppen, alt, stand, jetzt):
             id=vor["id"] if vor else hashlib.sha1(g["alle_urls"][0].encode()).hexdigest()[:10],
             titel=re.sub(r"[\s!–-]*\bab mtl\..*", "", g["titel"], flags=re.I).strip(), art=bestand.art(g), status=status, grund=grund, preis=g["preis"], wohnflaeche=g["wohnflaeche"],
             grundstueck=g["grundstueck"], zimmer=g["zimmer"], baujahr=g["baujahr"] if status == "bestand" else None, energieklasse=g["energieklasse"] or None, heizung=g["heizung"] if status != "neubau" else [], bilder=g["bilder"],
-            zustand=g.get("zustand"), versteigerung=g.get("versteigerung"), plz=g["plz"], ort=g["ort"], km=None if g["km"] is None else round(g["km"]), anbieter=[re.split(r" - | in Vertretung| Inh\. ", f)[0].strip() for f in g["anbieter"]] or (vor["anbieter"] if vor else []), links=links,
+            zustand=g["zustand"], hinweise=g["hinweise"] if status != "neubau" else [], provision=g["provision"], versteigerung=g.get("versteigerung"), plz=g["plz"], ort=g["ort"], km=None if g["km"] is None else round(g["km"]), anbieter=[re.split(r" - | in Vertretung| Inh\. ", f)[0].strip() for f in g["anbieter"]] or (vor["anbieter"] if vor else []), links=links,
             alle_urls=sorted(set(g["alle_urls"]) | set(vor["alle_urls"] if vor else [])),
             eingestellt=min((d for d in (g["eingestellt"], vor and vor["eingestellt"]) if d), default=None),
             entdeckt=vor["entdeckt"] if vor else (None if erstlauf else jetzt), zuletzt=jetzt, weg=None,

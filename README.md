@@ -24,6 +24,9 @@ Von Hand starten: Reiter *Actions* → *Ticker aktualisieren* → *Run workflow*
 - Gespeichert werden Eckdaten und der Link zum Original. Keine Beschreibungstexte, keine Namen von Privatleuten.
 - Fotos werden nicht kopiert: Gespeichert ist nur die Adresse, das Gerät lädt sie direkt vom Portal. Fehlt ein Foto oder sperrt das Portal, erscheint ein Platzhalter.
 - Der Ortsteil kommt von Immowelt oder aus eindeutigen Angaben im Text, ersatzweise zählt die Koordinate der Sparkasse. Gezeigt wird, was auf ganze Kilometer gerundet höchstens 10 km entfernt ist (`UMKREIS` in `umkreis.py`). Nennt eine Anzeige in Muldestausee oder Schönwölkau keinen Ortsteil, steht das Haus unter „nicht sicher zuzuordnen“. Straßen werden nicht übernommen.
+- Haken wie „vermietet“, „erst in 5 Jahren bezugsfrei“, Wohnrecht oder Denkmal, dazu Zustand und Käuferprovision, werden aus dem Anzeigentext und den Feldern der Exposés gelesen (`bestand.py`, `provision` in `quellen.py`). Sanierungsbedarf zählt aus jeder Quelle, „saniert“ nur aus ausgefüllten Feldern.
+- „Nebenkosten“ sind ein Überschlag: Grunderwerbsteuer (Sachsen 5,5 %, Sachsen-Anhalt 5 %), rund 2 % für Notar und Grundbuch, Käuferprovision, soweit bekannt (`nebenkosten` in `docs/app.js`).
+- Gemerkte und ausgeblendete Häuser und Notizen liegen nur im Browser des Geräts. „Merkliste schicken“ erzeugt einen Link mit den Kennungen der Häuser, ohne Notizen.
 - Die Heizungsart kommt aus dem Anzeigentext (`heizung.py`). Häuser mit Gas- oder Ölheizung und Häuser über 4.000 € je m² Wohnfläche (`TEUER_AB` in `docs/app.js`) stehen immer unten.
 
 ## Lokal

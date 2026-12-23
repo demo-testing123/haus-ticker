@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T14:04:24+00:00",
+ "stand": "2026-12-23T15:17:10+00:00",
  "ort": "Bad Düben",
  "plz": "04849",
  "umkreis": 10,
@@ -13,7 +13,7 @@
    "anzahl": 13,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "fn",
@@ -24,7 +24,7 @@
    "anzahl": 4,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "prill",
@@ -35,7 +35,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "willuhn",
@@ -46,7 +46,7 @@
    "anzahl": 8,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "maklerkontor",
@@ -57,7 +57,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "bhimmo",
@@ -68,7 +68,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "immowelt",
@@ -79,7 +79,7 @@
    "anzahl": 226,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "sparkasse",
@@ -90,7 +90,7 @@
    "anzahl": 116,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "kleinanzeigen",
@@ -101,7 +101,7 @@
    "anzahl": 121,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "ohnemakler",
@@ -112,7 +112,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "engel",
@@ -123,7 +123,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "regio24",
@@ -134,7 +134,7 @@
    "anzahl": 9,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "immosuchmaschine",
@@ -145,7 +145,7 @@
    "anzahl": 46,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "trovit",
@@ -156,7 +156,7 @@
    "anzahl": 64,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "immobilo",
@@ -164,10 +164,10 @@
    "art": "Sammelsuche, auch ImmoScout24",
    "start": "https://www.immobilo.de/kaufen/haus/bad-dueben",
    "ok": true,
-   "anzahl": 40,
-   "hinweis": "HTTP Error 503: Service Unavailable",
-   "vollstaendig": false,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "anzahl": 55,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "nestoria",
@@ -175,10 +175,10 @@
    "art": "Sammelsuche",
    "start": "https://www.nestoria.de/immobilien/kaufen/bad-dueben",
    "ok": true,
-   "anzahl": 49,
+   "anzahl": 50,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "meinestadt",
@@ -189,7 +189,7 @@
    "anzahl": 55,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "markt",
@@ -200,7 +200,7 @@
    "anzahl": 60,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "1a",
@@ -211,18 +211,18 @@
    "anzahl": 10,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "zvg",
    "name": "ZVG-Portal der Justiz",
    "art": "Zwangsversteigerungen",
    "start": "https://www.zvg-portal.de/index.php?button=Termine%20suchen",
-   "ok": false,
+   "ok": true,
    "anzahl": 0,
-   "hinweis": "<urlopen error timed out>",
-   "vollstaendig": false,
-   "letzter_erfolg": "2026-12-23T13:55:46+00:00"
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   },
   {
    "id": "kip",
@@ -233,7 +233,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T14:04:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:17:10+00:00"
   }
  ],
  "nur_link": [
@@ -294,6 +294,8 @@
     "https://cdnihddipa.cloudimg.io/5/5/e/0/55e05d74-92e4-4179-90b5-5920e3c6911d.png?ci_eqs=&ci_seal=542423bd8d13545ba8ae4f4693f859e7d2ce9746"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig",
@@ -325,7 +327,7 @@
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -353,6 +355,8 @@
     "https://cdnihddipa.cloudimg.io/3/5/6/4/35642a6e-5737-4ce5-a190-0cbc48a911cf.png?ci_eqs=&ci_seal=5185dbcc4afbbc537c3203561d82704fe2a7cbcb"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig",
@@ -384,7 +388,7 @@
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -412,6 +416,8 @@
     "https://cdnihddipa.cloudimg.io/f/0/2/9/f029ed96-7993-4c7a-bf95-fc00b0631c6b.jpg?ci_eqs=&ci_seal=d18703493ba1464c589158085bdfc7af2c2bddb0"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig",
@@ -443,7 +449,7 @@
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -471,6 +477,8 @@
     "https://cdnihddipa.cloudimg.io/8/2/d/f/82df5b57-659c-4fb3-a826-88fd6bf065b9.jpg?ci_eqs=&ci_seal=5c89dcc4e977dc7394b8da48e5454fb99d25ab4a"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig",
@@ -502,7 +510,7 @@
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -532,6 +540,8 @@
     "https://cdnihddipa.cloudimg.io/2/2/1/a/221a2beb-7131-47f3-89ae-acab2eec5e34.jpg?ci_seal=b867fd07459011cbd7353106878dbe280812a91f"
    ],
    "zustand": "teilsaniert",
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Pressel",
@@ -569,7 +579,7 @@
    ],
    "eingestellt": "2026-12-21",
    "entdeckt": "2026-12-22T16:42:28+00:00",
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": []
   },
@@ -591,6 +601,8 @@
     "https://images.nestoria.com/v1/eyJrZXkiOiI4X3NjaGxhZnppbW1lcl9oYXVzX2JhZF9kdWJlbl9kZXV0c2NobGFuZF8xMDQ5MTA5MTJfNTI0MDAwNTc5NDA0NTg1NjgyMy5qcGciLCJicmFuZCI6Im5lc3RvcmlhIiwiY291bnRyeSI6IkRFIiwid2lkdGgiOjY0MCwiaGVpZ2h0Ijo0ODB9"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -614,7 +626,7 @@
    ],
    "eingestellt": "2026-12-17",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -643,7 +655,11 @@
     "https://portal.fio.de/cdn/media/apiv1?token=oJ7SUzC-2fMDVHXe6uMYnNBo09nbUYyJKi2O-2bHBHvPh8Qeqp0tptpiw-2fFNSES9lDKX",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/52730f8e-7e8f-417b-87ad-16c540d9897f?rule=$_2.AUTO"
    ],
-   "zustand": null,
+   "zustand": "sanierungsbedürftig",
+   "hinweise": [
+    "baufällig"
+   ],
+   "provision": 0,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben-Schnaditz",
@@ -687,7 +703,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -716,7 +732,11 @@
     "https://cdnihddipa.cloudimg.io/b/8/3/4/b8348390-8c5e-476d-82d7-b48febf380e9.jpg?ci_seal=de8306f5f752ccf143b82ab2da65bc4f761e3663",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/2100161a-e7d3-42a0-ad3a-1e90f68a7b4c?rule=$_2.AUTO"
    ],
-   "zustand": "teil-/Vollrenovierungsbedürftig",
+   "zustand": "renovierungsbedürftig",
+   "hinweise": [
+    "ganz oder teilweise vermietet"
+   ],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben-Wellaune",
@@ -772,7 +792,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -802,6 +822,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41ac6bad-42a7-47ac-82f6-b9cd401898d5?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "",
    "ort": "Laußig-Pressel",
@@ -869,7 +891,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -898,7 +920,9 @@
     "https://reichenbach-immobilien.de/files/immobilien/400149114/400149114_01.jpg",
     "https://cdnihddipa.cloudimg.io/5/d/2/c/5d2cbb04-22d8-49d5-81af-97241a132a28.jpg?ci_seal=3fd3a4dc39f2d64ad4ccb92f7f22c45de34a9d31"
    ],
-   "zustand": "teil-/Vollrenovierungsbedürftig",
+   "zustand": "sanierungsbedürftig",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben-Hammermühle",
@@ -954,7 +978,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -982,6 +1006,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1dfec0a6-6f7b-467e-89c1-02d3c8147002?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -1021,7 +1047,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1047,6 +1073,8 @@
     "https://www.immosuchmaschine.de/fotos/thumbs/061/027/61027386-1797486803.jpg"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -1064,7 +1092,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1090,6 +1118,8 @@
     "https://www.immosuchmaschine.de/fotos/thumbs/061/027/61027385-1797486803.jpg"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -1107,7 +1137,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1135,6 +1165,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9b/9bd0e0f1-9c23-43a6-9f0a-6120985353dd?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -1180,7 +1212,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1208,6 +1240,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d127d7d-2b43-44ed-b503-de05027d81e5?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -1257,7 +1291,7 @@
    ],
    "eingestellt": "2026-12-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1284,7 +1318,9 @@
     "https://cdnihddipa.cloudimg.io/c/a/1/5/ca15b86f-c97e-4db6-8231-a3a975891cbc.jpg?ci_seal=7a06cf71b916cec6b1fd07f8210b7f5333ff90f2",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/62/622f8b69-9a71-4433-9ca0-61b90d3df8fa?rule=$_2.AUTO"
    ],
-   "zustand": "Erstbezug",
+   "zustand": null,
+   "hinweise": [],
+   "provision": 0,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Kossa",
@@ -1340,7 +1376,7 @@
    ],
    "eingestellt": "2026-12-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1369,7 +1405,9 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/135b6de6-37f2-49cd-9c2d-f7f59e01fc84?rule=$_1.AUTO",
     "https://www.immosuchmaschine.de/fotos/thumbs/060/915/60915517-1796880015.jpg"
    ],
-   "zustand": null,
+   "zustand": "gepflegt",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -1413,7 +1451,7 @@
    ],
    "eingestellt": "2026-12-09",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1442,6 +1480,8 @@
     "https://vvv-leipzig-immobilien.de/wp-content/uploads/2026/12/6741076-ZEtaPn4Ef564KdQdMSJduND4-Seitenansicht-cover-592x444.jpg"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04509",
    "ort": "Schönwölkau-Lindenhayn",
@@ -1467,7 +1507,7 @@
    ],
    "eingestellt": "2026-12-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1497,6 +1537,8 @@
     "https://cdnihddipa.cloudimg.io/2/b/5/7/2b57001f-fe15-4f3f-b1a9-fa045150c290.jpg?ci_seal=28bb237c6d240f03d07391fed334d8e87907047c"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben-Schnaditz",
@@ -1552,7 +1594,7 @@
    ],
    "eingestellt": "2026-12-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1579,9 +1621,11 @@
    "bilder": [
     "https://mms.immowelt.de/6/8/3/f/683fb468-9564-442c-a55a-d1e3f029ddb2.jpg?w=525&h=394",
     "https://cdnihddipa.cloudimg.io/6/8/3/f/683fb468-9564-442c-a55a-d1e3f029ddb2.jpg?ci_seal=be70d1b49f9679b93bd7f695e04b8dcfb7f10c5a",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93698b4b-2060-4d7e-a392-d21385024c65?rule=$_2.AUTO"
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93698b4b-2060-4d7e-a392-d21385024c65?rule=$_59.AUTO"
    ],
-   "zustand": "teil-/Vollrenovierungsbedürftig",
+   "zustand": "sanierungsbedürftig",
+   "hinweise": [],
+   "provision": 4.44,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -1644,7 +1688,7 @@
    ],
    "eingestellt": "2026-11-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1671,6 +1715,8 @@
     "https://cdnihddipa.cloudimg.io/e/c/9/b/ec9bf47a-10df-4d39-b629-ad53874ac127.png?ci_seal=4c787b804ed19d844e1439e2076bc8aa78a65b4d"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "06905",
    "ort": "Bad Schmiedeberg-Söllichau",
@@ -1696,7 +1742,7 @@
    ],
    "eingestellt": "2026-11-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1723,6 +1769,8 @@
     "https://images.nestoria.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fbGF1c3NpZ18zNDNfNTYwXzAwX2V1cl8xMzZfbV8zMDEwMDA1Nzk1Njg3NDczODA4LmpwZyIsImJyYW5kIjoibmVzdG9yaWEiLCJjb3VudHJ5IjoiREUiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0="
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -1746,7 +1794,7 @@
    ],
    "eingestellt": "2026-11-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1773,6 +1821,8 @@
     "https://cdnihddipa.cloudimg.io/c/7/a/1/c7a1b7a1-0ce8-4656-ae8c-36618bdd27df.jpg?ci_seal=d0bb9b0ec3ce5bf39085d2b94b5fa308a77c86e5"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "06905",
    "ort": "Bad Schmiedeberg-Söllichau",
@@ -1798,7 +1848,7 @@
    ],
    "eingestellt": "2026-11-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1825,6 +1875,8 @@
     "https://images.nestoria.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fbGF1c3NpZ18zMDhfNzIwXzAwX2V1cl8xMTRfbV8zMDIwMDA1Nzk1Njg3NDczODA4LmpwZyIsImJyYW5kIjoibmVzdG9yaWEiLCJjb3VudHJ5IjoiREUiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0="
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -1848,7 +1900,7 @@
    ],
    "eingestellt": "2026-11-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -1878,6 +1930,8 @@
     "https://www.fn-real-estate.de/wp-content/uploads/immomakler/attachments/a14aa62efabe283b4d7098174071471e/6703437-ixgzyfunyxutatcohr1c6w7v-haus-im-warmen-fruhlingslicht-293x390.png"
    ],
    "zustand": "sanierungsbedürftig",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -1917,7 +1971,7 @@
    ],
    "eingestellt": "2026-11-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": []
   },
@@ -1939,7 +1993,9 @@
     "https://cdnihddipa.cloudimg.io/2/7/4/7/27473137-8114-4ea3-82be-718259432c5f.jpg?ci_seal=a3b0b4bc7b21b83f5cfb9903182432b39fd2ae84",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e5/e551dcbe-8434-4437-a677-6635ee7af481?rule=$_2.AUTO"
    ],
-   "zustand": "projektiert",
+   "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -1977,7 +2033,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2005,6 +2061,8 @@
     "https://cdnihddipa.cloudimg.io/6/5/a/5/65a5c47e-c79c-4f3d-b240-8751490c1cac.jpg?ci_seal=3591f5fd8b4e7d334e14c4b2584c0441b9bab4a2"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig",
@@ -2059,7 +2117,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": "2026-12-22T23:52:25+00:00",
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2086,7 +2144,9 @@
     "https://cdnihddipa.cloudimg.io/5/4/f/1/54f1a3b5-83c8-4c42-be45-0b46a6ea515d.jpg?ci_seal=6a47e43d896716a4d251d06c219cbf6685b39717",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d3/d381c566-be9d-49eb-9ebd-7e49016c3c67?rule=$_1.AUTO"
    ],
-   "zustand": null,
+   "zustand": "sanierungsbedürftig",
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Görschlitz",
@@ -2136,7 +2196,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2164,6 +2224,8 @@
     "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzMyMV8yMjBfMDBfZXVyXzk4X21fMjE1MDAwNTc5NDczNzA3NzgzMC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJERSIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ=="
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -2207,7 +2269,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2234,6 +2296,8 @@
     "https://cdnihddipa.cloudimg.io/d/9/5/2/d952287b-aa1d-4aa7-8147-b0430bd34d03.png?ci_seal=49d6653355df141b3fa8475425b56a9986523e25"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -2271,7 +2335,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2299,6 +2363,8 @@
     "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fbGF1c3NpZ18zMzFfNjQwXzAwX2V1cl8xMjhfbV8yMTEwMDA1Nzk0NzM3MDc3ODI3LmpwZyIsImJyYW5kIjoidHJvdml0IiwiY291bnRyeSI6IkRFIiwid2lkdGgiOjY0MCwiaGVpZ2h0Ijo0ODB9"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Kossa",
@@ -2348,7 +2414,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2376,6 +2442,8 @@
     "https://cmcdn.de/img-service/gDmrJwKoBP7FfLBYreuzuBqq1urgYZHyzAQa3t3VXHagZVn_aoDDCrFNowryi0cbREHTs1Kuq7rAkYy84HYbRaUrHFw9anHCDc6piCWJlU0uGq1MQzFF57noAmLnmAp7lhMpZmHNLtPVCtlxXcz-MEhQpkdLzzmxoa_QhyzlVZw0ImUG9P3MaU9DpY6GD5fHs;safescale=130x100,crop=130x100"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Kossa",
@@ -2425,7 +2493,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2453,6 +2521,8 @@
     "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzM3NV81MDBfMDBfZXVyXzE0OF9tXzIxNjAwMDU3OTQ3MzcwNzc4MzEuanBnIiwiYnJhbmQiOiJ0cm92aXQiLCJjb3VudHJ5IjoiREUiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0="
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -2496,7 +2566,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2523,6 +2593,8 @@
     "https://cdnihddipa.cloudimg.io/6/e/f/8/6ef8c406-8610-4632-b726-6609f06466c8.png?ci_seal=624ac6051a06d504b8babee139164079b3557707"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -2566,7 +2638,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2594,6 +2666,8 @@
     "https://cdnihddipa.cloudimg.io/6/2/3/7/62371cdd-5746-44d1-8d62-dda8608d4809.jpg?ci_seal=09791ac4a167a169bdf8fe18b083816c856ea316"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -2647,7 +2721,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2675,6 +2749,8 @@
     "https://mms.immowelt.de/7/e/5/f/7e5f4733-5a46-4b7e-8df8-b1735997e0d0.png?w=525&h=394"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -2734,7 +2810,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2762,6 +2838,8 @@
     "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fbGF1c3NpZ18zMzBfNDUwXzAwX2V1cl8xMjFfbV8yMjcwMDA1Nzk0NzM3MDc3ODM5LmpwZyIsImJyYW5kIjoidHJvdml0IiwiY291bnRyeSI6IkRFIiwid2lkdGgiOjY0MCwiaGVpZ2h0Ijo0ODB9"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -2813,7 +2891,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2841,6 +2919,8 @@
     "https://cdnihddipa.cloudimg.io/e/0/3/1/e0317068-d902-4496-90f2-9b0070d16c81.jpg?ci_seal=42d4eddb4341d080ca4bbe478e8001697c56189d"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Kossa",
@@ -2895,7 +2975,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -2923,6 +3003,8 @@
     "https://mms.immowelt.de/9/1/0/2/910273ee-1e2a-40b6-b5df-cd145cf515e3.jpg?w=525&h=394"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -2987,7 +3069,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3017,6 +3099,8 @@
     "https://cdnihddipa.cloudimg.io/4/b/5/8/4b586793-a98b-497b-9e82-dc8c4976fb04.jpg?ci_seal=e113ec4a3d82917c0faac33cc76449f0d1482e91"
    ],
    "zustand": "modernisiert",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "06774",
    "ort": "Muldestausee-Rösa",
@@ -3060,7 +3144,7 @@
    ],
    "eingestellt": "2026-11-11",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3090,6 +3174,8 @@
     "https://www.immosuchmaschine.de/fotos/thumbs/061/081/61081204-1797916684.jpg"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "06774",
    "ort": "Muldestausee-Rösa",
@@ -3121,7 +3207,7 @@
    ],
    "eingestellt": "2026-11-10",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3150,7 +3236,9 @@
     "https://portal.fio.de/cdn/media/apiv1?token=oJ7SUzC-2fMDVHXe6uMYnNBrsVSJO21e-2fXjWUuEheqm-2brqGpv5NZQPKk7qCtPGdCk7",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d9abb06-234b-4dc3-91fa-b58533c8e122?rule=$_2.AUTO"
    ],
-   "zustand": "teil-/Vollrenovierungsbedürftig",
+   "zustand": "renovierungsbedürftig",
+   "hinweise": [],
+   "provision": 0,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -3194,7 +3282,7 @@
    ],
    "eingestellt": "2026-11-06",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3222,6 +3310,8 @@
     "https://cdnihddipa.cloudimg.io/f/f/5/2/ff52a8b2-9f0b-4600-9356-29da07212397.jpg?ci_seal=02e5c834291319486900be4ae42e6ecc2ee599e7"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -3257,7 +3347,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3284,7 +3374,11 @@
     "https://cdnihddipa.cloudimg.io/2/5/c/3/25c33e9b-e240-4f25-bd67-0f615051cff6.jpg?ci_seal=d0e4ebe5472ca8e0de85eb7909576bf4aa4d53dc",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd461be4-eaeb-448b-b1da-c4eaef712a0c?rule=$_2.AUTO"
    ],
-   "zustand": "teil-/Vollrenovierungsbedürftig",
+   "zustand": "sanierungsbedürftig",
+   "hinweise": [
+    "Denkmal"
+   ],
+   "provision": 5.95,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben-Tiefensee",
@@ -3322,7 +3416,7 @@
    ],
    "eingestellt": "2026-10-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3352,6 +3446,10 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3b/3be2f39b-08ef-44e5-a37d-93234c420999?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [
+    "ganz oder teilweise vermietet"
+   ],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Zschepplin",
@@ -3389,7 +3487,7 @@
    ],
    "eingestellt": "2026-10-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3417,6 +3515,8 @@
     "https://imagecache.markt.de/zYqWxSdkKYB6mbtbincmauoIvi0=/260x340/images_classifieds/45/e4/1d1a-aff4-412f-b273-28bf2b0b9c50/image"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -3446,7 +3546,7 @@
    ],
    "eingestellt": "2026-10-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3474,6 +3574,8 @@
     "https://mms.immowelt.de/c/b/f/4/cbf4158e-9838-4b17-a51d-5e3af98347eb.png?w=525&h=394"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -3549,7 +3651,7 @@
    ],
    "eingestellt": "2026-10-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3578,7 +3680,9 @@
     "https://reichenbach-immobilien.de/files/immobilien/171398590/171398590_01.jpg",
     "https://cdnihddipa.cloudimg.io/d/8/7/e/d87e7419-73dd-454f-bcd1-4da3559c13cb.jpg?ci_seal=39848e860866287ef6e92b5a5b7b33a512d2d9e5"
    ],
-   "zustand": "Saniert",
+   "zustand": "saniert",
+   "hinweise": [],
+   "provision": 2.5,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben-Hammermühle",
@@ -3622,7 +3726,7 @@
    ],
    "eingestellt": "2026-10-01",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3650,6 +3754,8 @@
     "https://mms.immowelt.de/d/f/3/a/df3aa680-9764-4be6-aa94-09f44b498b9c.jpg?w=525&h=394"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -3693,7 +3799,7 @@
    ],
    "eingestellt": "2026-09-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3727,6 +3833,8 @@
     "https://cdnihddipa.cloudimg.io/5/f/3/2/5f324912-4266-4082-985a-ad637bee5057.jpg?ci_seal=e959808c38a3b5107176e135bba752f7ed808c1d"
    ],
    "zustand": "modernisiert",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04509",
    "ort": "Löbnitz",
@@ -3764,7 +3872,7 @@
    ],
    "eingestellt": "2026-09-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3794,6 +3902,8 @@
     "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHCjFM4vP5tBCAYpbIw0W_dgfOH4XMZshCJuPUyKJ4VBNwUEOolkO7jiIQ6lqNXJGr9kgp1VqbO4fiv7I8jN6x_L9gWiMetTCaV4Zlhn_WD-JCJQpBQYgo90hw1XxoHGlbGl0jk5UNYCa_WlgOoOHWPpqfKGm-QJ5oUOukiy_042R;safescale=130x100,crop=130x100"
    ],
    "zustand": "gepflegt",
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -3831,7 +3941,7 @@
    ],
    "eingestellt": "2026-09-10",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3860,7 +3970,9 @@
     "https://reichenbach-immobilien.de/files/immobilien/170430516/170430516_01.jpg",
     "https://cdnihddipa.cloudimg.io/0/3/a/1/03a19d02-6cb7-4705-88a3-eddefb7658d3.jpg?ci_seal=3ccf49b37a52f8a8bbad134c5057f866d606251c"
    ],
-   "zustand": "Gepflegt",
+   "zustand": "gepflegt",
+   "hinweise": [],
+   "provision": 3.0,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -3916,7 +4028,7 @@
    ],
    "eingestellt": "2026-09-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -3944,6 +4056,8 @@
     "https://cdnihddipa.cloudimg.io/a/f/a/7/afa7f58e-06ce-44f0-823b-b4885a571eda.jpg?ci_seal=11bdb55c6913aa4898669cc3f0a0376349f729b0"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "06774",
    "ort": "Muldestausee-Rösa",
@@ -3972,7 +4086,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4000,6 +4114,8 @@
     "https://cdnihddipa.cloudimg.io/6/6/6/f/666fdde9-7cb1-4e72-9d6d-71cd0fa8076c.jpg?ci_seal=4f8c24059298d7a176b540937240407bb0889b8a"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "06774",
    "ort": "Muldestausee-Rösa",
@@ -4028,7 +4144,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4056,6 +4172,8 @@
     "https://mms.immowelt.de/7/3/a/9/73a9959e-cdba-4f61-ad31-de21af7e423b.jpg?w=525&h=394"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "06774",
    "ort": "Muldestausee-Rösa",
@@ -4088,7 +4206,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4116,6 +4234,8 @@
     "https://cdnihddipa.cloudimg.io/9/4/5/7/9457f379-076c-461c-9911-39117e93a6db.jpg?ci_seal=dde513be627782d9ce2b433facb462e49613c18d"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "06774",
    "ort": "Muldestausee-Rösa",
@@ -4144,7 +4264,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4169,7 +4289,9 @@
    "bilder": [
     "https://mms.immowelt.de/f/b/2/0/fb205873-eccc-457c-b16a-6a7726c3744b.jpg?w=525&h=394"
    ],
-   "zustand": null,
+   "zustand": "renovierungsbedürftig",
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04509",
    "ort": "Löbnitz",
@@ -4189,7 +4311,7 @@
    ],
    "eingestellt": "2026-08-06",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4217,6 +4339,8 @@
     "https://cdnihddipa.cloudimg.io/c/c/4/6/cc46502f-b925-43ca-b7b2-ccf2bf048d20.jpg?ci_eqs=&ci_seal=64e9ccfdca81d3b04d5fa68f5fd0b8db5fb5158c"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -4248,7 +4372,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4276,6 +4400,8 @@
     "https://cdnihddipa.cloudimg.io/3/1/5/0/31503059-2e12-4f0d-bd2c-f9328a7e66f9.jpg?ci_eqs=&ci_seal=e119bf27bcd24d0d39e41ca2ecf26ab9458f3837"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -4307,7 +4433,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4337,6 +4463,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/eb58ec8a-5fc7-4d32-8b66-596a0033a7af?rule=$_2.AUTO"
    ],
    "zustand": "gepflegt",
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Kossa",
@@ -4374,7 +4502,7 @@
    ],
    "eingestellt": "2026-07-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4403,7 +4531,9 @@
     "https://reichenbach-immobilien.de/files/immobilien/169440391/169440391_01.jpg",
     "https://cdnihddipa.cloudimg.io/e/3/e/7/e3e70e56-bdf4-40d0-ac89-594c3cd6474f.jpg?ci_seal=e2c851a105804da99e8f869fdb6f4155d14d4bc1"
    ],
-   "zustand": "Need of renovation",
+   "zustand": "modernisierungsbedürftig",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -4447,7 +4577,7 @@
    ],
    "eingestellt": "2026-07-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4477,6 +4607,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/144764e0-5eb9-4629-a5f1-915bfc354ae6?rule=$_1.AUTO"
    ],
    "zustand": "gepflegt",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben-Schnaditz",
@@ -4514,7 +4646,7 @@
    ],
    "eingestellt": "2026-07-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4542,6 +4674,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/aa/aa220e47-aa92-4f83-8ec2-8fe906fc6bba?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Durchwehna",
@@ -4579,7 +4713,7 @@
    ],
    "eingestellt": "2026-07-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4607,6 +4741,8 @@
     "https://cdnihddipa.cloudimg.io/1/c/c/2/1cc283e8-4793-403f-a997-a3dafba55e57.jpg?ci_seal=e1fd3d982a05046c65d8f8b8a142a85c52197e30"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Durchwehna",
@@ -4648,7 +4784,7 @@
    ],
    "eingestellt": "2026-07-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4676,6 +4812,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d3482bb-68c2-400e-9a19-d90483046023?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Durchwehna",
@@ -4719,7 +4857,7 @@
    ],
    "eingestellt": "2026-07-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4746,7 +4884,9 @@
     "https://cdnihddipa.cloudimg.io/8/c/a/a/8caac39b-c9d5-4fe5-8e6a-e0e1c15ffd92.jpg?ci_seal=5e2758649962dbcd81d946aa4b5246ecbfc07905",
     "https://cmcdn.de/img-service/gX6NTKs_7vQoFMqrc_sNFhu_eNY705CHR5t8-qhupWyPFHwKEzoixprovixCAOZ5JoaJhCyP-z3aclBEkfyilVb8FXNoTtnluTrj2QYJ9jVc;safescale=130x100,crop=130x100"
    ],
-   "zustand": "teil-/Vollrenovierungsbedürftig",
+   "zustand": "sanierungsbedürftig",
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben-Tiefensee",
@@ -4784,7 +4924,7 @@
    ],
    "eingestellt": "2026-07-13",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4810,7 +4950,9 @@
     "https://mms.immowelt.de/e/7/2/f/e72f00dd-0c40-45ae-95f6-601be9dec157.jpg?w=525&h=394",
     "https://images.nestoria.com/v1/eyJrZXkiOiJoYXVzX2J1bmdhbG93XzMzOTAwMDU3OTUzNDE4ODI5NTcuanBnIiwiYnJhbmQiOiJuZXN0b3JpYSIsImNvdW50cnkiOiJERSIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ=="
    ],
-   "zustand": null,
+   "zustand": "saniert",
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "06774",
    "ort": "Muldestausee-Krina",
@@ -4836,7 +4978,7 @@
    ],
    "eingestellt": "2026-06-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4865,7 +5007,9 @@
     "https://reichenbach-immobilien.de/files/immobilien/168844251/168844251_01.jpg",
     "https://cdnihddipa.cloudimg.io/1/b/9/a/1b9a6356-a8d9-4e5d-9da4-1e26b02df240.jpg?ci_seal=a8eff522e09d6aac0df969380ec47348a6a015f1"
    ],
-   "zustand": "Gepflegt",
+   "zustand": "gepflegt",
+   "hinweise": [],
+   "provision": 2.5,
    "versteigerung": null,
    "plz": "",
    "ort": "Laußig",
@@ -4915,7 +5059,7 @@
    ],
    "eingestellt": "2026-06-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -4945,6 +5089,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d67809aa-b07b-4183-92cc-7adb32fc30db?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 4.76,
    "versteigerung": null,
    "plz": "06774",
    "ort": "Muldestausee-Schwemsal",
@@ -4976,7 +5122,7 @@
    ],
    "eingestellt": "2026-06-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5004,6 +5150,8 @@
     "https://cdnihddipa.cloudimg.io/6/3/e/9/63e92423-6be1-4bf6-b661-79f8c50a8427.jpg?ci_seal=8ecad5bf4e51b87c53e84dc2eb590485a51b96f5"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -5052,7 +5200,7 @@
    ],
    "eingestellt": "2026-06-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5081,7 +5229,9 @@
     "https://reichenbach-immobilien.de/files/immobilien/168027692/168027692_01.jpg",
     "https://cdnihddipa.cloudimg.io/7/0/7/a/707ac672-5bec-49e6-8f5f-aa1c33638fc9.jpg?ci_seal=4e94ab36dd1d073b4d4e998dcf44e61d75bb4ed9"
    ],
-   "zustand": "Gepflegt",
+   "zustand": "gepflegt",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -5131,7 +5281,7 @@
    ],
    "eingestellt": "2026-05-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5161,6 +5311,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/61/61680982-0f7c-46de-b376-e5f1b49cb009?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -5204,7 +5356,7 @@
    ],
    "eingestellt": "2026-05-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5233,7 +5385,9 @@
     "https://reichenbach-immobilien.de/files/immobilien/167502949/167502949_01.jpg",
     "https://cdnihddipa.cloudimg.io/1/2/e/b/12eb6819-befd-4636-bb6d-b2779fb0fbb8.jpg?ci_seal=2f706d8c3efda6096de120120920a0193fb0c17b"
    ],
-   "zustand": "vollsaniert",
+   "zustand": "saniert",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -5277,7 +5431,7 @@
    ],
    "eingestellt": "2026-05-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5307,6 +5461,8 @@
     "https://cdnihddipa.cloudimg.io/6/c/9/6/6c968d1c-2d67-4318-9bf7-02c62c2b6117.jpg?ci_seal=8cf7d43681933cc564e15597f76919f491f2dc0f"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -5350,7 +5506,7 @@
    ],
    "eingestellt": "2026-05-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5380,6 +5536,8 @@
     "https://cdnihddipa.cloudimg.io/8/6/d/3/86d3a2e3-1c35-4877-b069-a0f30956c87a.jpg?ci_seal=5ed1a688b375450233a05f82a33cf7b6e8b83f5b"
    ],
    "zustand": "sanierungsbedürftig",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "06774",
    "ort": "Muldestausee-Schwemsal",
@@ -5411,7 +5569,7 @@
    ],
    "eingestellt": "2026-04-24",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5441,6 +5599,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/835090ed-031c-4074-94a9-7a45b2e12f7f?rule=$_2.AUTO"
    ],
    "zustand": "gepflegt",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -5484,7 +5644,7 @@
    ],
    "eingestellt": "2026-04-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5513,7 +5673,9 @@
     "https://cdnihddipa.cloudimg.io/8/2/b/f/82bf835f-0291-4b91-b8ad-1ae8fcb1b6ea.jpg?ci_seal=8dfaaddfc4159d51d3f521e7a418e737c2d63283",
     "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHJtMOEWYgCkzxCtmylC6dLQS-30AIi9I8YB-NzhRIB19rsP1pnIxzPqQtnNbLGvhgqV2iAFuAfB0aCmfw09CDkIXxVB02ki31QIO-RPfGPq0GBuypcb2R4Uy7iUBfLpchmEh5Beu6xAmS7Km8pgwbXTyM1zmTRqX90pNrz4f-W2N;safescale=130x100,crop=130x100"
    ],
-   "zustand": null,
+   "zustand": "modernisiert",
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -5545,7 +5707,7 @@
    ],
    "eingestellt": "2026-02-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5573,6 +5735,8 @@
     "https://cdnihddipa.cloudimg.io/3/2/6/e/326e8099-2f7c-4684-91b6-f114152bf9ac.jpg?ci_eqs=&ci_seal=4150652cb43cceffe68270d60bf020c410fbfa5d"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -5610,7 +5774,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5638,6 +5802,8 @@
     "https://cdnihddipa.cloudimg.io/3/b/f/d/3bfd34c7-ec65-4696-a475-60372cc2da84.jpg?ci_eqs=&ci_seal=d7a062d039a66d65d919459cde8338f6a37fe920"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -5675,7 +5841,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5703,6 +5869,8 @@
     "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHMSgJ5bUFy0jFxiPXX1KhyuuAVvq9oMcVdEynUYyR7J2yIlAXlcCs_zcdjJHt8hFLNTYClUuikA4QZSFQBWhOjo4LLXDsrVlT5aKVlG7CeBQZEfGOMNMgcCXQe-p1n_navUYDGfEHlp3f66eiFWpcwgbsAnMKFnc1N7OL6Uxkeet;safescale=130x100,crop=130x100"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -5746,7 +5914,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5774,6 +5942,8 @@
     "https://cdnihddipa.cloudimg.io/c/b/0/d/cb0da2f1-bc28-4190-a533-096cb19adb78.jpg?ci_eqs=&ci_seal=342f914b48994f5e06c4fc68e2bb15a74a6648a4"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -5811,7 +5981,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5839,6 +6009,8 @@
     "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHA_i9iNP51S87dBCmWWDEIW5OO2ypC3E0oGw2aWeiQfEGsDqKmGb7LBD9uGetOvuuD7OobSzK7e2c4uSmI2bDXk7-NiV1Go0XxNo8r1uZtBUfWem5TScYosOVeRG0zLiDgzFL7cu_fasCAIee4BYbR4BmM9CfVfUdBzZ1nonrGtf;safescale=130x100,crop=130x100"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -5882,7 +6054,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5910,6 +6082,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/42/42912835-b4a8-456c-ad19-ac83ac10c4a0?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -5953,7 +6127,7 @@
    ],
    "eingestellt": "2026-02-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -5984,7 +6158,9 @@
     "https://reichenbach-immobilien.de/files/immobilien/165243202/165243202_01.jpg",
     "https://cdnihddipa.cloudimg.io/e/8/2/5/e8259aa7-da64-4992-ba0c-7fea4197baaa.jpg?ci_seal=14fda963b52ee5c13594c7f6056a5188e8323077"
    ],
-   "zustand": "Gepflegt",
+   "zustand": "modernisiert",
+   "hinweise": [],
+   "provision": 3.0,
    "versteigerung": null,
    "plz": "06774",
    "ort": "Muldestausee-Brösa",
@@ -6016,7 +6192,7 @@
    ],
    "eingestellt": "2026-01-22",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6044,6 +6220,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2dc5791-ee58-492f-ad73-06950d5c00d3?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6075,7 +6253,7 @@
    ],
    "eingestellt": "2025-10-23",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6106,6 +6284,8 @@
     "https://cdnihddipa.cloudimg.io/3/3/5/9/335937d1-6d7d-4806-8733-287ff87d6eac.jpg?ci_seal=402de4ec70d572a3787d27a0f93865c75932b13f"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 5.83,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben-Hammermühle",
@@ -6143,7 +6323,7 @@
    ],
    "eingestellt": "2025-07-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6170,6 +6350,8 @@
     "https://cdnihddipa.cloudimg.io/4/4/8/2/4482d909-7687-42b3-b940-9b6a65d4ff6b.jpg?ci_seal=5442bc8f037e77a62005aa383957ceef67d803ee"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6195,7 +6377,7 @@
    ],
    "eingestellt": "2024-03-21",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6223,6 +6405,8 @@
     "https://cdnihddipa.cloudimg.io/d/f/9/7/df974d5a-7059-4461-bad1-b27f6f732f34.jpg?ci_seal=c2f4fb011f1ff8f2460517fd2c9510d88d3b037d"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6266,7 +6450,7 @@
    ],
    "eingestellt": "2024-01-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6293,6 +6477,8 @@
     "https://cdnihddipa.cloudimg.io/9/0/8/0/9080b49f-646c-469e-ad6d-456b9dd7daeb.jpg?ci_seal=64edee7e13fb3036853c0707b7bd5227bdb4d6ad"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04509",
    "ort": "Schönwölkau-Badrina",
@@ -6318,7 +6504,7 @@
    ],
    "eingestellt": "2023-03-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6345,6 +6531,8 @@
     "https://cdnihddipa.cloudimg.io/d/5/9/9/d599c9a5-2628-4fa2-aede-af67805249d4.jpg?ci_seal=7314eb0f075e29214f19d16cf61c23e7256c78b5"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6370,7 +6558,7 @@
    ],
    "eingestellt": "2022-01-19",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6397,7 +6585,9 @@
     "https://mms.immowelt.de/8/3/6/f/836fb5ce-0e85-4b5e-bfa9-3e408e362862.jpg?w=525&h=394",
     "https://mms.immowelt.de/7/c/c/b/7ccb9d50-efb1-4ae6-af42-70c47be1c579.jpg?w=525&h=394"
    ],
-   "zustand": "projektiert",
+   "zustand": "modernisiert",
+   "hinweise": [],
+   "provision": 0,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Kossa",
@@ -6489,7 +6679,7 @@
    ],
    "eingestellt": "2021-10-11",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6518,7 +6708,11 @@
    "bilder": [
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b5803b58-4502-44a8-948a-8a9db829aa36?rule=$_2.AUTO"
    ],
-   "zustand": null,
+   "zustand": "sanierungsbedürftig",
+   "hinweise": [
+    "Denkmal"
+   ],
+   "provision": 0,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig-Gruna",
@@ -6536,7 +6730,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6561,7 +6755,9 @@
    "bilder": [
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/abddee56-f414-44c3-a67f-2574dcb28b18?rule=$_2.AUTO"
    ],
-   "zustand": null,
+   "zustand": "sanierungsbedürftig",
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6579,7 +6775,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": []
   },
@@ -6603,7 +6799,12 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/02e877b2-1b93-4599-809e-58552331a937?rule=$_1.AUTO",
     "https://www.immosuchmaschine.de/fotos/thumbs/032/690/32690288-1795518108.jpg"
    ],
-   "zustand": null,
+   "zustand": "renovierungsbedürftig",
+   "hinweise": [
+    "erst in 5 Jahren bezugsfrei",
+    "Wohnrecht oder Nießbrauch"
+   ],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Laußig-Pressel",
@@ -6627,7 +6828,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6653,6 +6854,8 @@
     "https://cdnihddipa.cloudimg.io/4/3/f/8/43f8994d-447f-4889-96eb-84483dcc4216.png?ci_seal=755f565888e5cfd24ebcb9a75ed265d0f4b090d7"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6670,7 +6873,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6696,6 +6899,8 @@
     "https://cmcdn.de/img-service/g5vaKQsTLZBCDWYFqZ2sxs_eFYQfW4Lh37B_MQS5-KxTZMiPXW3gt5J5_8DSQGH5GvYJ149tiIo3XUeU4CeLHrlgwbb81UyVws_jc3uMuBV8-hhe6N8Lt0TzKlRCX2SN6OqlCRUAJNmML1C0CnSxjBsxOeLz3o0hB0GSSipuaaqE;safescale=130x100,crop=130x100"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6721,7 +6926,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6747,6 +6952,8 @@
     "https://cdnihddipa.cloudimg.io/5/1/4/1/514158ff-8e18-41f1-99bd-28d93c6feb1e.jpg?ci_seal=32c017d67e4cc57c7cdf21305951d0ce751d0f6a"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6764,7 +6971,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6790,6 +6997,8 @@
     "https://www.immosuchmaschine.de/fotos/thumbs/053/866/53866183-1796200846.jpg"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -6807,7 +7016,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": []
   },
@@ -6828,6 +7037,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/61/61a7137c-d419-4d67-8efc-3d1311b9f372?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6845,7 +7056,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6872,6 +7083,8 @@
     "https://images.nestoria.com/v1/eyJrZXkiOiJoYXVzX3p1bV9rYXVmZW5faW5fYmFkX2R1YmVuXzUxMF8wMDBfMDBfZXVyXzI4OV84M19tXzY3OTAwMDU3OTQ3MzcwNzgyMDEuanBnIiwiYnJhbmQiOiJuZXN0b3JpYSIsImNvdW50cnkiOiJERSIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ=="
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6895,7 +7108,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -6921,6 +7134,8 @@
     "https://www.immosuchmaschine.de/fotos/thumbs/060/418/60418855-1794307902.jpg"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6941,7 +7156,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": []
   },
@@ -6962,6 +7177,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8edca286-aa7e-4ea6-8624-d29887cb7fc0?rule=$_1.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -6981,7 +7198,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7007,6 +7224,8 @@
     "https://www.immosuchmaschine.de/fotos/thumbs/060/581/60581692-1795258250.jpg"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04509",
    "ort": "Löbnitz",
@@ -7024,7 +7243,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7053,6 +7272,8 @@
     "https://www.immosuchmaschine.de/fotos/thumbs/060/579/60579794-1795151806.jpg"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 4.76,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -7076,7 +7297,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7102,6 +7323,8 @@
     "https://assets.coco-online.de/50231781857914-fiPyEMiT/titelbild-aktuell.jpeg"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "06774",
    "ort": "Muldestausee-Rösa",
@@ -7121,7 +7344,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7148,6 +7371,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9aea5b5c-30b4-41c5-98fc-4a9a123f097b?rule=$_1.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7168,7 +7393,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7212,6 +7437,8 @@
    "heizung": [],
    "bilder": [],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7229,7 +7456,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7254,7 +7481,9 @@
    "bilder": [
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2efbcc3c-238e-401f-8e4f-e260d8897db1?rule=$_2.AUTO"
    ],
-   "zustand": null,
+   "zustand": "sanierungsbedürftig",
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben-Wellaune",
@@ -7272,7 +7501,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7298,6 +7527,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c97eda5-a818-4592-856b-71b666238f72?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben-Hammermühle",
@@ -7315,7 +7546,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": []
   },
@@ -7336,6 +7567,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a9dfff73-0e7b-48fd-82d3-21d3268bbee2?rule=$_1.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7355,7 +7588,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7381,6 +7614,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/16f42064-6630-4b27-88a2-03c818892a8e?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7398,7 +7633,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7424,6 +7659,8 @@
     "https://cmcdn.de/img-service/g5vaKQsTLZBCDWYFqZ2sxs_eFYQfW4Lh37B_MQS5-KxTrj4cCTffHYlpjLDuqYwzWcgfmhEfsFxL1GuU7qdZhbXtzn-JHlgedwQkwdyLxX1fIUCqirRR4qcXcLx2UU4w_ua1yZNFVWx25tY4ZjYLhkDL8lA1YUNxxxz2Z9kUGhcQ;safescale=130x100,crop=130x100"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7449,7 +7686,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7477,7 +7714,9 @@
     "https://bilder.regionalimmobilien24.de/get-file/img/images/immo/28109557301537c0aba970858c379b31/588851541/v/480x339/crop/jpg/9884f346bd36eabe8f433dd23ca6cd2a_1795599472.jpg",
     "https://www.immosuchmaschine.de/fotos/thumbs/060/586/60586465-1795675116.jpg"
    ],
-   "zustand": "Gepflegt",
+   "zustand": "gepflegt",
+   "hinweise": [],
+   "provision": 3.57,
    "versteigerung": null,
    "plz": "04509",
    "ort": "Löbnitz-Roitzschjora",
@@ -7501,7 +7740,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7527,6 +7766,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8dd4fef8-528e-417c-af2b-184258ea8ebd?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 0,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -7544,7 +7785,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": []
   },
@@ -7567,6 +7808,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f4e55eda-fe4d-45b2-a410-3ce068604816?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 0,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7584,7 +7827,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7610,6 +7853,8 @@
     "https://www.immosuchmaschine.de/fotos/thumbs/053/866/53866189-1796200846.jpg"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -7627,7 +7872,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": []
   },
@@ -7648,6 +7893,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/be1de6e9-d9c7-4ce8-a9bc-2c5a92fcd05b?rule=$_1.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7667,7 +7914,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7695,6 +7942,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ef/efe4587d-1c91-46ba-baed-70f907c75007?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": 0,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -7712,7 +7961,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7738,6 +7987,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41a3ddd6-8439-4066-9819-03d87a05068c?rule=$_1.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7757,7 +8008,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7785,6 +8036,8 @@
     "https://cdnihddipa.cloudimg.io/6/b/2/6/6b267066-259a-4afe-bb00-b16bb73367db.jpg?ci_eqs=&ci_seal=c3a4b74f23f7eff9ee580cfb5f098096fc9d8df1"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7816,7 +8069,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7842,6 +8095,8 @@
     "https://cmcdn.de/img-service/g5vaKQsTLZBCDWYFqZ2sxs_eFYQfW4Lh37B_MQS5-KxTrj4cCTffHYlpjLDuqYwzWhVyJxivdlx6ieZfP1b7uZVgzEQ8CMn6GKp9FiTPlsr2J7q7aksiVHyRmyzdZ2Tjnn7ev5ADLQ0wOFLVArniPCN_2T8BNMrkxmAj3Fd-bPtw;safescale=130x100,crop=130x100"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7867,7 +8122,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7893,6 +8148,8 @@
     "https://www.immosuchmaschine.de/fotos/thumbs/053/866/53866192-1796200846.jpg"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04838",
    "ort": "Laußig",
@@ -7910,7 +8167,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7936,6 +8193,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f41b91fb-5d7b-4488-89e4-3b4710285f3c?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7953,7 +8212,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -7979,6 +8238,8 @@
     "https://cmcdn.de/img-service/gDmrJwKoBP7FfLBYreuzuBqq1urgYZHyzAQa3t3VXHajnBydw6DWQrRhMhIgXLLXMdR_99DLLYiAnEdTCbMhxK3cybPbTdx4iWGggJo_8uxCc1by_HU3R3F7Yk03hkVo_CRxryQxq_fgYOQJzsdI1oZ9kWwwA-hbZlWVUo7kWVMRQtmXWD66DA8Sz71EDwGe2;safescale=130x100,crop=130x100"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -7996,7 +8257,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
@@ -8020,6 +8281,8 @@
    "heizung": [],
    "bilder": [],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04509",
    "ort": "Löbnitz",
@@ -8042,7 +8305,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": []
   },
@@ -8063,6 +8326,8 @@
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bcf87a80-67c3-4e0d-afb5-674b048940a1?rule=$_2.AUTO"
    ],
    "zustand": null,
+   "hinweise": [],
+   "provision": null,
    "versteigerung": null,
    "plz": "04849",
    "ort": "Bad Düben",
@@ -8080,7 +8345,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T14:04:24+00:00",
+   "zuletzt": "2026-12-23T15:17:10+00:00",
    "weg": null,
    "preise": [
     {
