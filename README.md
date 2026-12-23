@@ -20,12 +20,14 @@ Von Hand starten: Reiter *Actions* → *Ticker aktualisieren* → *Run workflow*
 
 - `robots.txt` wird vor jedem Abruf geprüft (`robots.py`, mit Platzhaltern). Lehnt ein Anbieter ab, wird das nicht umgangen. Er steht dann nur als Link auf der Seite.
 - Kleinanzeigen und Trovit weisen GitHubs Server zeitweise ab. Ein Lauf vom eigenen PC (`python sammeln.py`, dann committen und pushen) frischt sie auf. Ihre Anzeigen gelten danach noch zehn Tage.
+- Sammelsuchen zeigen wechselnde Ausschnitte. Fehlt eine Anzeige nur dort, gilt sie noch zwei Tage weiter (`SAMMEL_TAGE`).
 - Höchstens ein Abruf alle 2,5 Sekunden je Anbieter.
 - Gespeichert werden Eckdaten und der Link zum Original. Keine Beschreibungstexte, keine Namen von Privatleuten.
-- Fotos werden nicht kopiert: Gespeichert ist nur die Adresse, das Gerät lädt sie direkt vom Portal. Fehlt ein Foto oder sperrt das Portal, erscheint ein Platzhalter.
+- Bis zu 15 Fotos je Haus kommen aus der Immowelt-Trefferliste oder dem Kleinanzeigen-Exposé, Siegel und Logos werden ausgelassen. Fotos werden nicht kopiert: Gespeichert ist nur die Adresse, das Gerät lädt sie direkt vom Portal. Fehlt ein Foto oder sperrt das Portal, erscheint ein Platzhalter.
 - Der Ortsteil kommt von Immowelt oder aus eindeutigen Angaben im Text, ersatzweise zählt die Koordinate der Sparkasse. Gezeigt wird, was auf ganze Kilometer gerundet höchstens 10 km entfernt ist (`UMKREIS` in `umkreis.py`). Nennt eine Anzeige in Muldestausee oder Schönwölkau keinen Ortsteil, steht das Haus unter „nicht sicher zuzuordnen“. Straßen werden nicht übernommen.
 - Haken wie „vermietet“, „erst in 5 Jahren bezugsfrei“, Wohnrecht oder Denkmal, dazu Zustand und Käuferprovision, werden aus dem Anzeigentext und den Feldern der Exposés gelesen (`bestand.py`, `provision` in `quellen.py`). Sanierungsbedarf zählt aus jeder Quelle, „saniert“ nur aus ausgefüllten Feldern.
 - „Nebenkosten“ sind ein Überschlag: Grunderwerbsteuer (Sachsen 5,5 %, Sachsen-Anhalt 5 %), rund 2 % für Notar und Grundbuch, Käuferprovision, soweit bekannt (`nebenkosten` in `docs/app.js`).
+- „Seit deinem letzten Besuch“ vergleicht mit den Häusern und Preisen, die das Gerät beim vorigen Besuch gesehen hat (30 Minuten Pause zählen als neuer Besuch).
 - Gemerkte und ausgeblendete Häuser und Notizen liegen nur im Browser des Geräts. „Merkliste schicken“ erzeugt einen Link mit den Kennungen der Häuser, ohne Notizen.
 - Die Heizungsart kommt aus dem Anzeigentext (`heizung.py`). Häuser mit Gas- oder Ölheizung und Häuser über 4.000 € je m² Wohnfläche (`TEUER_AB` in `docs/app.js`) stehen immer unten.
 

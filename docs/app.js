@@ -7,7 +7,9 @@ const lager = {
   lies(k, d) { try { return JSON.parse(localStorage.getItem("hausticker." + k)) ?? d; } catch { return d; } },
   schreib(k, v) { try { localStorage.setItem("hausticker." + k, JSON.stringify(v)); } catch { /* privates Fenster */ } },
 };
-const letzterBesuch = lager.lies("besuch", null);
+// Besuch: {zeit, preise:{id: Preis}} hält fest, was zuletzt zu sehen war. Nach 30 Minuten Pause zählt es als neuer Besuch.
+const PAUSE = 18e5;
+let besuch = lager.lies("besuch2", null), davor = lager.lies("besuch_davor", null);
 const gemerkt = new Set(lager.lies("gemerkt", []));
 const verborgen = new Set(lager.lies("verborgen", [])); // „Nicht interessant“
 const notizen = lager.lies("notizen", {});
@@ -47,7 +49,7 @@ const aussen = (url, attr, ...k) => el("a", { href: sicher(url), target: "_blank
 // ---------- Angaben zu einem Haus ----------
 const tag = h => h.eingestellt || (h.entdeckt || "").slice(0, 10) || null;
 const alter = h => tag(h) ? Math.floor((Date.now() - new Date(tag(h) + "T00:00")) / 864e5) : null;
-const istNeu = h => !h.weg && ((h.entdeckt && letzterBesuch && h.entdeckt > letzterBesuch) || (alter(h) !== null && alter(h) <= 7));
+const istNeu = h => !h.weg && ((davor && h.status === "bestand" && !(h.id in davor.preise)) || (alter(h) !== null && alter(h) <= 7));
 function wann(h) {
   if (h.weg) return "weg seit " + datum(h.weg);
   const a = alter(h);
@@ -69,9 +71,21 @@ const grund = h => h.grundstueck ? nr(h.grundstueck) + "\u00a0m² Grundstück" :
 /** Grunderwerbsteuer Sachsen 5,5 %, Sachsen-Anhalt 5 %; Notar und Grundbuch rund 2 %; Käuferprovision, soweit bekannt */
 function nebenkosten(h) {
   if (!h.preis || h.versteigerung) return null;
-  const steuer = String(h.plz).startsWith("06") ? 5 : 5.5, p = h.provision, z = n => String(n).replace(".", ",") + "\u00a0%", dazu = Math.round(h.preis * (steuer + 2 + (p || 0)) / 1e5) * 1000;
+  const steuer = land(h) === "Sachsen" ? 5.5 : 5, p = h.provision, z = n => String(n).replace(".", ",") + "\u00a0%", dazu = Math.round(h.preis * (steuer + 2 + (p || 0)) / 1e5) * 1000;
   return [`rund ${eur(dazu)}, zusammen ${eur(h.preis + dazu)}`, el("small", {}, `${z(steuer)} Grunderwerbsteuer, etwa 2\u00a0% Notar und Grundbuch, `
     + (p ? `${z(p)} Käuferprovision` : p === 0 ? "keine Käuferprovision" : "dazu vielleicht eine Maklerprovision, sie steht in keiner lesbaren Anzeige"))];
+}
+/** Amtliche Karten je Bundesland, dort mit der Adresse aus der Anzeige suchen */
+const KARTEN = {
+  Sachsen: [["Hochwasserkarten", "https://www.umwelt.sachsen.de/umwelt/infosysteme/lhwz/karten-und-geodaten.html"], ["Bodenrichtwerte", "https://www.boris.sachsen.de/bodenrichtwertrecherche-4034.html"]],
+  "Sachsen-Anhalt": [["Hochwasserkarten", "https://lhw.sachsen-anhalt.de/service/hochwasserkarten"], ["Bodenrichtwerte", "https://www.lvermgeo.sachsen-anhalt.de/de/gdp-bodenrichtwerte.html"]],
+};
+const land = h => String(h.plz).startsWith("06") ? "Sachsen-Anhalt" : "Sachsen";
+const kartenlinks = l => KARTEN[l].flatMap(([n, u], i) => [i ? " · " : "", aussen(u, {}, n)]);
+/** Mittlerer Quadratmeterpreis aller Bestandshäuser im Ticker, ohne Wochenendhäuser */
+function mitte() {
+  const w = daten.haeuser.filter(h => !h.weg && h.status === "bestand" && h.art !== "Wochenendhaus" && qm(h)).map(qm).sort((a, b) => a - b);
+  return w.length > 9 ? (w[w.length >> 1] + w[(w.length - 1) >> 1]) / 2 : null;
 }
 /** Steht das Haus nur noch in Sammelsuchen, ist es beim Makler oft schon weg */
 const nurSammelsuche = h => h.links.length > 0 && h.links.every(l => (daten.quellen.find(q => q.id === l.quelle)?.art || "").startsWith("Sammelsuche"));
@@ -87,6 +101,37 @@ function foto(h, klasse, alt) {
   };
   naechstes();
   return rahmen;
+}
+/** Mehrere Fotos zum Wischen. Geladen wird nur, was gleich zu sehen ist. */
+const fotoAdresse = (u, breite) => u.includes("mms.immowelt.de") ? `${u}?w=${breite}` : u;
+function galerie(h, start = 0, gross = false) {
+  const alle = (h.fotos || []).filter(u => /^https:\/\//.test(u));
+  if (alle.length < 2) return foto(h, "titelfoto", "Titelfoto der Anzeige");
+  const zahl = el("span", { class: "fotozahl", "aria-live": "polite" }), streifen = el("div", { class: "streifen", tabindex: "0", role: "group", "aria-label": "Fotos zum Wischen" });
+  const bilder = alle.map((u, i) => {
+    const b = el("img", { alt: `Foto ${i + 1} von ${alle.length}`, decoding: "async", onclick: gross ? null : () => zeigeGross(h, stelle()), onerror: () => { b.remove(); lade(); } });
+    b.dataset.src = fotoAdresse(u, gross ? 1440 : 800);
+    return b;
+  });
+  const da = () => bilder.filter(b => b.isConnected), stelle = () => Math.min(da().length - 1, Math.max(0, Math.round(streifen.scrollLeft / (streifen.clientWidth || 1))));
+  const zu = i => streifen.scrollTo({ left: i * streifen.clientWidth, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
+  function lade(i = stelle()) {
+    const l = da();
+    if (!l.length) { rahmen.replaceWith(foto(h, "titelfoto", "Titelfoto der Anzeige")); return; }
+    for (const b of l.slice(Math.max(0, i - 1), i + 3)) if (!b.src) b.src = b.dataset.src;
+    zahl.textContent = `${i + 1} / ${l.length}`; zurueck.disabled = i === 0; vor.disabled = i === l.length - 1;
+  }
+  const pfeil = (klasse, text, n) => el("button", { class: "blaettern " + klasse, type: "button", "aria-label": text, onclick: () => zu(stelle() + n) }, bild(PFEIL));
+  const zurueck = pfeil("links", "Voriges Foto", -1), vor = pfeil("rechts", "Nächstes Foto", 1);
+  streifen.append(...bilder); streifen.addEventListener("scroll", () => lade(), { passive: true });
+  const rahmen = el("div", { class: gross ? "galerie gross" : "galerie" }, streifen, zurueck, vor, zahl);
+  requestAnimationFrame(() => { streifen.scrollLeft = start * streifen.clientWidth; lade(start); });
+  return rahmen;
+}
+function zeigeGross(h, i) {
+  const d = $("#fotos");
+  d.replaceChildren(galerie(h, i, true), el("button", { class: "schliessen", type: "button", "aria-label": "Fotos schließen", onclick: () => d.close() }, bild("M6 6l12 12M18 6 6 18")));
+  d.showModal(); d.querySelector(".streifen").focus();
 }
 function preissprung(h) {
   if (h.preise.length < 2) return null;
@@ -109,7 +154,7 @@ function anfrage(h) {
   const haken = (h.hinweise || []).join(" ");
   const fragen = [nurSammelsuche(h) && "Ist das Haus noch zu haben?", !h.preis && "Wie hoch ist der Kaufpreis?", /vermietet/.test(haken) && "Was ist vermietet, zu welcher Miete, und wann könnte ich selbst einziehen?", /bezugsfrei/.test(haken) && "Ab wann könnte ich einziehen?", /Wohnrecht/.test(haken) && "Welches Wohnrecht oder welcher Nießbrauch besteht?",
     sanieren(h) && "Was muss gemacht werden, etwa an Dach, Elektrik und Leitungen?", heizung(h) ? "Wie alt ist die Heizung, und wann wurde sie zuletzt gewartet?" : "Welche Heizung ist eingebaut, und wie alt ist sie?", !h.baujahr && "Wann wurde das Haus gebaut?",
-    !h.grundstueck && "Wie groß ist das Grundstück?", !h.energieklasse && "Welche Energieklasse steht im Energieausweis?", h.provision == null && "Fällt eine Käuferprovision an, und wie hoch ist sie?", "Wann wäre eine Besichtigung möglich?"].filter(Boolean);
+    !h.grundstueck && "Wie groß ist das Grundstück?", !h.energieklasse && "Welche Energieklasse steht im Energieausweis?", h.provision == null && "Fällt eine Käuferprovision an, und wie hoch ist sie?", "War das Grundstück schon von Hochwasser betroffen, etwa 2002 oder 2013?", "Wann wäre eine Besichtigung möglich?"].filter(Boolean);
   return `Guten Tag,\n\nich interessiere mich für Ihr Angebot „${h.titel}“ in ${h.ort}${h.preis ? ` für ${eur(h.preis)}` : ""}. Können Sie mir bitte noch sagen:\n\n${fragen.map(f => "- " + f).join("\n")}\n\nVielen Dank und freundliche Grüße\n`;
 }
 async function kopiere(t, knopf) {
@@ -121,10 +166,10 @@ async function kopiere(t, knopf) {
 function angaben(h) {
   const status = { bestand: "Bestandshaus", neubau: "Neubau, aussortiert", unklar: "nicht sicher zuzuordnen" }[h.status];
   const zeilen = [["Achtung", [...(h.hinweise || []), nurSammelsuche(h) && "steht nur in Sammelsuchen, vielleicht schon verkauft"].filter(Boolean).join(", ")], ["Hausart", h.art], ["Wohnfläche", h.wohnflaeche && nr(h.wohnflaeche) + " m²"], ["Grundstück", h.grundstueck && nr(h.grundstueck) + " m²"], ["Zimmer", zimmer(h)], ["Baujahr", h.baujahr],
-    ["Heizung", h.status !== "neubau" && (heizung(h) || "nicht angegeben, bitte nachfragen")], ["Energieklasse", h.energieklasse], ["Zustand", h.zustand], ["Preis je m²", qm(h) && eur(qm(h))], ["Nebenkosten", h.status !== "neubau" && nebenkosten(h)],
-    ["Einordnung", h.baujahr ? status : `${status} (${h.grund})`], ["Versteigerung", h.versteigerung], ["Ort", `${h.plz || ""} ${h.ort}`.trim()], ["Entfernung", h.km > 0 && `etwa ${h.km} km bis Bad Düben (Luftlinie)`], ["Anbieter", h.anbieter.join(", ")],
+    ["Heizung", h.status !== "neubau" && (heizung(h) || "nicht angegeben, bitte nachfragen")], ["Energieklasse", h.energieklasse], ["Zustand", h.zustand], ["Preis je m²", qm(h) && [eur(qm(h)), h.status !== "neubau" && mitte() && el("small", {}, `mittlerer Wert im Ticker: ${eur(mitte())}`)].filter(Boolean)], ["Nebenkosten", h.status !== "neubau" && nebenkosten(h)],
+    ["Einordnung", h.baujahr ? status : `${status} (${h.grund})`], ["Versteigerung", h.versteigerung], ["Ort", `${h.plz || ""} ${h.ort}`.trim()], ["Entfernung", h.km > 0 && `etwa ${h.km} km bis Bad Düben (Luftlinie)`], ["Lage prüfen", h.status !== "neubau" && kartenlinks(land(h))], ["Anbieter", h.anbieter.join(", ")],
     ["Online", wann(h)], ["Preisverlauf", h.preise.length > 1 && h.preise.map(p => `${datum(p.datum)}: ${eur(p.preis)}`).join(", ")]].filter(z => z[1]);
-  return [foto(h, "titelfoto", "Titelfoto der Anzeige"),
+  return [galerie(h),
     el("div", { class: "blatt" },
       el("h3", {}, h.titel),
       el("dl", { class: "tafel" }, ...zeilen.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, ...(Array.isArray(v) ? v : [String(v)]))])),
@@ -185,6 +230,25 @@ function karten(l) {
 }
 const mal = (n, eins, viele) => `${n} ${n === 1 ? eins : viele}`;
 const leer = t => el("li", { class: "leer" }, t);
+
+// ---------- Neuigkeiten seit dem letzten Besuch ----------
+function merkeBesuch() {
+  const jetzt = Date.now(), best = daten.haeuser.filter(h => !h.weg && h.status === "bestand");
+  if (besuch && jetzt - besuch.zeit > PAUSE) lager.schreib("besuch_davor", davor = besuch);
+  lager.schreib("besuch2", besuch = { zeit: jetzt, preise: Object.fromEntries(best.map(h => [h.id, h.preis])) });
+}
+function zeichneNeues() {
+  const k = $("#neues"), sprung = h => el("a", { href: "#/haus/" + h.id }, `${preis(h)}, ${h.ort}`);
+  const zeile = (titel, l, zusatz) => l.length ? el("p", {}, el("b", {}, titel + ": "), ...l.flatMap((h, i) => [i ? " · " : "", sprung(h), zusatz ? zusatz(h) : ""])) : null;
+  const sicht = daten.haeuser.filter(h => h.status === "bestand" && !verborgen.has(h.id)), alt = davor?.preise || {};
+  const zeilen = !davor ? [] : [
+    zeile("Neu", sicht.filter(h => !h.weg && !(h.id in alt))),
+    zeile("Günstiger", sicht.filter(h => !h.weg && h.preis && alt[h.id] > h.preis), h => ` (vorher ${eur(alt[h.id])})`),
+    zeile("Teurer", sicht.filter(h => !h.weg && alt[h.id] && h.preis > alt[h.id]), h => ` (vorher ${eur(alt[h.id])})`),
+    zeile("Nicht mehr im Angebot", sicht.filter(h => h.weg && h.id in alt))].filter(Boolean);
+  k.hidden = !zeilen.length;
+  if (zeilen.length) k.replaceChildren(el("h2", {}, "Seit deinem letzten Besuch"), el("p", { class: "leise" }, datum(new Date(davor.zeit).toISOString(), { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })), ...zeilen);
+}
 
 // ---------- Bereiche ----------
 function zeichneHaeuser() {
@@ -247,7 +311,7 @@ function zeichneStand() {
 }
 function zeichneListen() {
   laufband(daten.haeuser.filter(h => !h.weg && h.status === "bestand" && h.art !== "Wochenendhaus" && !verborgen.has(h.id)));
-  zeichneHaeuser(); zeichneGemerkt(); zeichneAussortiert();
+  zeichneNeues(); zeichneHaeuser(); zeichneGemerkt(); zeichneAussortiert();
 }
 function zeichneAlles() {
   const a = daten.haeuser.filter(h => !h.weg), best = a.filter(h => h.status === "bestand");
@@ -258,6 +322,7 @@ function zeichneAlles() {
   zeichneStand(); zeichneListen(); merkzahl();
   $("#quellen").replaceChildren(...daten.quellen.map(q => el("li", {}, aussen(q.start, {}, q.name), el("span", {}, q.anzahl === 1 ? "1 Anzeige" : q.anzahl + " Anzeigen"),
     q.ok ? el("small", {}, q.art + (q.hinweis ? ", teilweise gelesen: " + q.hinweis : "")) : el("small", { class: "aus" }, "Zuletzt gestört: " + q.hinweis + (q.letzter_erfolg ? ". Letzter Erfolg " + datum(q.letzter_erfolg) : "")))));
+  $("#pruefen").replaceChildren(...Object.keys(KARTEN).map(l => el("li", {}, el("b", {}, l + ": "), ...kartenlinks(l))));
   $("#selbst").replaceChildren(...daten.nur_link.map(n => el("li", {}, aussen(n.url, {}, n.name))));
 }
 
@@ -319,7 +384,8 @@ async function lade() {
     const r = await fetch("data/haeuser.json", { cache: "no-cache" });
     if (!r.ok) throw Error(r.status);
     const n = await r.json();
-    if (!daten || daten.stand !== n.stand) { daten = n; zeichneAlles(); weg(); lager.schreib("besuch", new Date().toISOString()); } else zeichneStand();
+    if (!daten || daten.stand !== n.stand) { daten = n; merkeBesuch(); zeichneAlles(); weg(); }
+    else { const pause = Date.now() - besuch.zeit > PAUSE; merkeBesuch(); if (pause) zeichneListen(); else zeichneStand(); }
   } catch {
     if (daten) zeichneStand(); else $("#stand").textContent = "Angebote nicht geladen. Internet prüfen und oben rechts aktualisieren.";
   } finally { k.classList.remove("laedt"); }

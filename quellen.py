@@ -70,12 +70,16 @@ def adresse(x):
 
 def haus(url, titel, **k):
     h = dict(url=url, titel=titel, text="", preis=None, wohnflaeche=None, grundstueck=None, zimmer=None, baujahr=None,
-             typ="", ort="Bad Düben", plz=PLZ, anbieter=[], eingestellt=None, bauzustand="", energieklasse="", bild=None, ortsteil=None, km=None)
+             typ="", ort="Bad Düben", plz=PLZ, anbieter=[], eingestellt=None, bauzustand="", energieklasse="", bild=None, fotos=[], ortsteil=None, km=None)
     h.update(k)
     return h
 
 
 # ---------- Portale ----------
+KEIN_FOTO = re.compile(r"siegel|logo|testsieger|auszeichnung|energieausweis|visitenkarte|flyer|qr-?code|banner|award", re.I)
+MAX_FOTOS = 15
+
+
 def immowelt(t):
     m = re.search(r'window\["__UFRN_FETCHER__"\]\s*=\s*JSON\.parse\(("(?:[^"\\]|\\.)*")\)', t, re.S)
     if not m:
@@ -95,9 +99,10 @@ def immowelt(t):
         firma = "Privatanbieter" if p.get("isPrivateOwner") else (p.get("intermediaryCard") or {}).get("title")
         titel = b.get("headline") or hf.get("title") or "Haus zum Kauf"
         fotos = (c.get("gallery") or {}).get("images") or []
+        fotos = [f for f in fotos if not KEIN_FOTO.search(f"{f.get('description') or ''} {f.get('title') or ''}")] or fotos
         foto = next((f for f in fotos if "FACADE" in ((f.get("classification") or {}).get("name") or "")), fotos[0] if fotos else None)
         liste.append(haus(
-            c["url"].split("?")[0], text(titel), bild=foto["url"].split("?")[0] + "?w=525&h=394" if foto else None, text=text(b.get("description") or ""),
+            c["url"].split("?")[0], text(titel), fotos=[f["url"].split("?")[0] for f in ([foto] + [f for f in fotos if f is not foto])[:MAX_FOTOS]] if foto else [], bild=foto["url"].split("?")[0] + "?w=525&h=394" if foto else None, text=text(b.get("description") or ""),
             preis=roh.get("price") or None, wohnflaeche=fl.get("main"), grundstueck=fl.get("plot"), zimmer=roh.get("nbroom"),
             typ=(hf.get("title") or "").replace(" zum Kauf", ""), **wo,
             anbieter=[firma] if firma else [], eingestellt=(c.get("metadata", {}).get("creationDate") or "")[:10] or None,
@@ -472,10 +477,12 @@ def details(url, t):
     if "kleinanzeigen.de" in url:
         volltext = text(such(r'id="viewad-description-text"[^>]*>(.*?)</p>', t) or "")
         d["beschreibung"] = volltext[:3000]
+        galerie = [such(r'"(https://img\.kleinanzeigen\.de/api/v1/prod-ads/images/[^"?]+)', g) for g in re.split(r'class="galleryimage-element(?: [^"]*)?"\s+data-ix', t)[1:]]
+        d["fotos"] = [f"{f}?rule=$_59.AUTO" for f in dict.fromkeys(filter(None, galerie))][:MAX_FOTOS]
         x += " | " + volltext
     else:
         volltext = x.replace(" | ", " ")
-    d = {k: (v.strip() if isinstance(v, str) else v) for k, v in d.items() if v and v != "No information"}
+    d = {k: (v.strip() if isinstance(v, str) else v) for k, v in d.items() if (v or k == "fotos") and v != "No information"}
     return dict(d, heizung=heizung.erkennen(volltext), ortsteil=ortsteil("", volltext), hinweise=bestand.haken(volltext + vermietet), sanierung=bestand.sanierung(volltext), **provision(x))
 
 

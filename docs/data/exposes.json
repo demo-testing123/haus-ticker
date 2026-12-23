@@ -16,6 +16,11 @@
   "grundstueck": 1400,
   "wohnflaeche": 125,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/5593fe5c-eef9-4dd2-ae32-f4c0678f0438?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9c9307c-1028-490b-b559-0331e739254d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/57463b17-652b-4f46-9156-42b2af99cf26?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Holz/Kohle"
   ],
@@ -54,6 +59,23 @@
   "grundstueck": 404,
   "wohnflaeche": 95,
   "haustyp": "Bungalow",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/9608a173-c89e-4b98-ad52-53300a436032?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2e976bc-9458-4844-8d81-a066a7f6df40?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6f/6fe1f377-f310-41ae-b87a-16df5f7f039a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/88bcddc4-1f83-4b3a-86e9-138016aa70e1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5b1d875b-524a-425f-9454-04d2c7fda082?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8d7a6a3c-6d57-4419-becc-aae0c0936a77?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d58cd8bd-cfdf-4780-80a1-e23a730c8b3e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0c/0c3a6dd9-a5da-45fd-b7a9-8566abfd9525?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0ffa2e95-302d-45cd-b7f6-dea6be9b7048?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/ba714b4e-7ed3-4961-95c5-e58a55f6678b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/58/580ec42d-75b5-42b8-908c-a65b391e72d7?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a6/a6ab8ff9-a398-4ab9-a55f-ad36f713fac7?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/84/84c4c20d-9fd9-4c9d-b4f3-69e5d74d2a9a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6c/6c4b6d19-cca5-4a65-bde2-0541b38d4c08?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d02667d-11af-4b81-857a-c730f4ebd25b?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Gas"
   ],
@@ -80,6 +102,21 @@
   "grundstueck": 609,
   "wohnflaeche": 116,
   "haustyp": "Doppelhaushälfte",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/dd31232b-0e71-4210-a26d-abe5296884b3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8a4e6a21-fc1b-4b6f-8b8b-25ff933aeb74?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e5/e5332a3e-7603-4272-ab35-7664bce4fbf1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48512ce7-9d88-4d60-90cd-fe866d788f90?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/43cdd88b-52a0-4e39-9898-62a38d30dda9?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ef/ef24f302-e11b-4ca7-9b68-46e4d99eaacd?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/90/9039d17c-9928-4652-985b-16d4f4fc6d7c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8d56ba3d-6898-4c21-976b-17bb444a8bc1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/881f1939-f335-4d69-bf4c-44b86191932a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/27/276494ec-6583-496b-b034-4bfd986621f2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b4/b42028dd-542e-4db2-a628-c3d1d544f5c5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bc076fa7-0b5b-45b8-900a-514e724f2045?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8f/8f55f135-acd3-4af0-ba3e-ba4bc7ee2b49?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Gas"
   ],
@@ -105,6 +142,23 @@
   "grundstueck": 373,
   "wohnflaeche": 150,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/144764e0-5eb9-4629-a5f1-915bfc354ae6?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc35698c-e873-4e9a-893a-103b70dfdb63?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b4/b48e7c0f-81b3-474b-81e6-70c3ee919ee7?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e1/e168b3e8-a552-4ea5-ab59-4d8d5ebc40f1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b4/b4a5a1a7-465a-4f65-9488-e8d446204b09?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ee/eec0b6de-d5bd-4fa6-9856-55c7cd67cb38?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a29edf4-c6ef-4d36-a4d0-0f7c34b4b96e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ff53d9a9-7b1c-4a6e-b10c-34ec669fc44f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/711b1001-900c-4ebf-87ab-ec738e099269?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f1/f146636c-e8da-4bf0-98f4-7c4b46c565d9?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e6/e6250272-2f21-4b58-b43a-2df44f17742b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/fec99c07-e698-418f-ae24-7fda43810954?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1e0e28bd-c87f-4810-a4a9-0458c8d87940?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2fbfc780-8a46-43eb-9fae-2b52b6b5178c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/66a7620b-36a6-4320-b582-c6ca0c84a323?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Gas"
   ],
@@ -131,6 +185,23 @@
   "grundstueck": 1000,
   "wohnflaeche": 119,
   "haustyp": "Doppelhaushälfte",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a1/a1a3d84e-586d-4c00-83e0-459b31f49917?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c8/c8da2baa-5bf0-4ed5-a097-176f652da631?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/67b6a2ea-10d3-4d4d-9a88-73186edf2242?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1dbde604-18d2-45fe-a8fc-b8e4826906bc?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/98fda156-c4bf-49c3-96c5-c75fb819c3a2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b3016740-f274-4069-b482-ef5499551b1d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/cc540288-d468-4f4c-bb98-b19cd43384f9?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c66aafc4-3689-4134-91b7-0f7c65d3ef42?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b5fb07b9-2c53-4268-94d8-792bfc807c4d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/ba776730-0aca-4315-929b-3bd7d80b738c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/934e2c80-49c4-47bc-b3dd-23924d648c7a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/5990ebc3-9f6a-46d6-940b-aa31315f3600?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0a/0ae0486b-f976-4960-bb50-118ab62447cf?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a1/a1f75423-d2e3-48fc-9a52-1572287d6070?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/46/4668aad8-be7a-4f96-bcb7-3ee86a50f705?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -155,6 +226,23 @@
   "grundstueck": 466,
   "wohnflaeche": 122,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/02e877b2-1b93-4599-809e-58552331a937?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d2/d2b83430-e44a-4488-9a5c-4b62ebf007fe?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/31/3116944e-5faa-44c1-aa24-4711618d0430?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/96abda95-b801-4f5c-b2c2-fccb2bd68c45?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d2/d225f7ec-3390-4694-b294-c9859c20ab19?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/beb8515d-f6c4-4452-ae05-85565bb7552f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/13c2634c-35f3-425a-a987-6248ec651327?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/45bd4010-4c54-4cb8-91a3-9e180cf0b550?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d4b92c0a-15cc-4a26-a891-674ad91a54f2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4d/4d49f8e0-63f0-4528-978a-abaf0cc69924?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0db1f4d1-b585-4b33-928c-ff8e1f7df65f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4d/4d7e4d7e-a937-4409-92d5-5252ebd9dbcc?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc45c2ee-881f-43b2-8f16-f5e1199ca47f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/bad058e8-634b-4c62-95b0-c8a7e274ad10?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/90/900f0945-e8f0-47c5-9e27-f93b70955c77?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Holz/Kohle",
    "Strom"
@@ -183,6 +271,23 @@
   "grundstueck": 729,
   "wohnflaeche": 99.54,
   "haustyp": "Doppelhaushälfte",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd2b4927-34f2-45d5-9fd5-4522aaeba856?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7c/7ce0a208-ff12-415c-832b-bcd1f667f2ee?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd509fa2-86e5-4ff7-9f50-d89bc2c9afb0?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/64915754-8bf5-46a3-9b7c-fec02bf7cb9c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/27/27f505aa-b45c-4358-864c-f06fcc70ba55?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/43e2b4d4-8ec8-468b-b2cd-25b0b4da0ec2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/66a97604-d72c-472e-8b0d-e0acd884bb32?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/20/20149099-6b7a-4537-94bc-599653b445a0?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0fba2fbc-1a3f-4c21-b302-9fb7aef64a14?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1ef1ebb4-360d-41cd-8d08-c6457b88c0f9?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/475df6b7-17d1-40fe-8007-2eedd35b73da?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3f/3fca7911-799b-44ab-acce-a09a7fbe3add?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/97/972a25f4-67b8-48ab-b2ba-9a22c849e304?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/59df9d32-8257-4b74-9005-c70a3e05d16c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cf91adc2-761f-4612-88ed-ab96946d6256?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -196,6 +301,16 @@
   "grundstueck": 13239,
   "wohnflaeche": 100,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/52730f8e-7e8f-417b-87ad-16c540d9897f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8e53cb0c-4efd-466d-bfc0-4039008b75f0?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d8/d821c237-767b-4fa2-9414-5e6d1ac6f828?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/15/15e3df1d-1de6-47b5-98a2-32547cbae7a1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/91/91d70b13-151d-48cf-8da4-9c0645e14689?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3c/3cf17c4f-88ea-4f6e-9cea-73c4e7c295c7?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8dde5875-bfe4-4b90-9ac4-49e530a1e07f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8f/8f8b8f01-843c-49c9-adb3-9408f81349ad?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Holz/Kohle"
   ],
@@ -211,6 +326,16 @@
   "grundstueck": 1580,
   "wohnflaeche": 112.86,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41ac6bad-42a7-47ac-82f6-b9cd401898d5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d1d85d6b-189d-4c2d-9fdb-0595335691c5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fcdf3a19-6c06-4565-a1fa-de11ce302d39?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/550f96dd-9fac-4c14-a031-3edaf9ac7331?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9801d35-19b7-49cc-8730-f9efa437b416?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c3/c3176aec-84f7-40b6-8928-37aa10133906?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/10/109b9b24-2aab-45f4-a45c-54f8378b1456?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/af/afd5af66-c2cd-4bd0-b328-979915a17417?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -223,6 +348,23 @@
   "baujahr": 1906,
   "grundstueck": 482,
   "haustyp": "Mehrfamilienhaus",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0c/0cdc1cc9-74ea-480f-b387-78f07b1f8ce0?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cb/cb9f13f7-193a-424f-ba68-7d7de01555d0?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a29672d4-d6eb-4ba4-933a-d6cae9c633c9?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/34/34820dac-6c0a-473a-8ced-a503b195d252?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6d/6d7229b8-cffc-4900-aa2c-a87b1aef4c1a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d4cd6d37-0911-42b7-9286-ee9546bfd77f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1c/1cfebf72-a76d-4dba-978d-41c0db691636?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e4/e4656609-bb50-4c49-beb7-52cb45ab8d4e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/62/62836164-95be-423f-98f4-e53fdd409ca2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7c2d152-aa67-4228-b235-7244d6c8c080?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/ca2466b1-3eab-46cb-bb60-b96cc0d4182d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9b/9baeb623-e503-4ce2-9ff2-4b416c5d8222?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e6/e6b583b0-fc83-427b-b8ad-6ed863fab850?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/39/396cd59e-aa01-44fa-b0ac-14565730c05f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bd/bd756b5c-587f-469c-aab8-e105a27581b2?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -236,6 +378,23 @@
   "grundstueck": 715,
   "wohnflaeche": 135,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5e48ffdb-f1a2-4b95-abca-88e859a9c937?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/4324cad1-5db3-4b91-9b88-9bc5de9f2dcd?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f5db9a02-0dea-4838-a07a-6ab32423a63f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/5430c3b5-0a5b-4e6f-9d80-efc2309e0227?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0fc9b27f-5f66-4ec5-b85c-4314957001e1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/03/030783aa-5551-4e33-90b9-ce18766bde6f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/32/32b4c427-a3bc-4264-8e6a-055ea1b99a40?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/03/03a32684-dea5-4ed5-80de-cc32d7e63472?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6f/6f8eae72-066c-475e-86da-9bd257089035?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b6/b61a891e-2fc4-4911-9f6d-dd12ca0ec6f2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/62/62b0d982-7373-47c3-a859-e2cd6bd03cca?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e6/e636b337-fa78-49c0-b32e-1e74c294ea42?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d8/d898f2c2-b25b-4b2a-ab78-94ac07a5760b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1eca0ca2-b2da-4dc6-8b0b-1476d4b6249f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/0288ad5d-f31c-4c89-b747-f007056f4823?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Wärmepumpe"
   ],
@@ -248,6 +407,23 @@
   "grundstueck": 393,
   "wohnflaeche": 210,
   "haustyp": "Reihenhaus",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93698b4b-2060-4d7e-a392-d21385024c65?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d9/d97f1fe9-720c-44ea-b637-7789b9ae3856?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4e/4ef73ce5-ffd3-4235-9c16-2af81f66ce38?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f3eef706-0bbc-42e6-8ab3-72dec49b1b71?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/55da52a6-0a14-4465-88ea-9fa649409823?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c56e1d4f-b752-468d-81ae-f9889dcf68d3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/299d594e-d09f-486a-86bc-aee6c6b5c16a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8a78ac7d-531e-4e26-a8be-626edea8ddf3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd655614-4f05-442c-9fed-bdeb952c8282?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c94d37ef-c860-4a7e-b2e8-7e86dbff193a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/95/956e569d-e33e-4423-84f7-66e387e32b00?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/674eafa2-f5d1-415b-9628-9f8703a2fdcb?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7e/7e13b53e-32eb-4e85-ab74-00c11af08b7c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/27/27f87e67-a794-443f-83bb-e06207aa0c11?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4d/4d8782e0-e1af-4b6f-8bb1-e0b2f05e694b?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Gas"
   ],
@@ -261,6 +437,23 @@
   "grundstueck": 1536,
   "wohnflaeche": 340,
   "haustyp": "Mehrfamilienhaus",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f4e55eda-fe4d-45b2-a410-3ce068604816?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5ebec16a-64f5-4e2c-bc54-67f12c9dc3d8?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7c/7cdd64d1-2fe7-43ee-8c1d-4f465a5b25b0?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48f4c9db-fa8e-466a-a85a-60e47b8e5cca?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2381dcf-2c56-40c1-a491-1d9561179ffd?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bd/bd6dcfca-c227-488a-b55d-4e039d457230?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a96002fc-933c-422b-8267-97b68b830be9?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6d/6d8f6f72-00fd-4344-bd06-03b548a53637?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/70/7002b0a8-7a7b-4913-a535-ad481df98e06?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a6/a6801ebc-7663-4c27-9765-908c1c7853f6?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c43cc9a3-5009-4bce-8554-648286cdb701?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/18/18daf5db-de9c-4020-8d78-c35daa799607?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1ee2fa76-d293-47b1-a46d-588f575644df?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e8/e8e87faa-6568-4d60-bb34-9ab36d1cce51?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c0/c0602a2d-1e53-4d06-8228-75e5712e66f4?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -274,6 +467,23 @@
   "grundstueck": 587,
   "wohnflaeche": 49.18,
   "haustyp": "Bungalow",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f585645-f7f2-479c-a90c-b294ee139069?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0a/0accfd1d-708e-4b1c-9edc-13d920afa8a1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4f592131-14dc-40a7-b1fd-ad9004e307ae?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ce/ce1d030e-eddc-48c0-ad55-e507a4933626?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/30/30e20146-072d-4702-84b5-7b30c260dbf3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/ab105e8d-07a3-4b22-bb18-8b067231267a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a0/a06acd3d-2561-40ce-a19e-79bd12a50b12?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/38/38dbed41-76a6-469b-8112-68158acfaa8c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c70713cc-ff4c-4c24-bce4-afdb4446e9ad?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b7e3403-8840-46d6-8053-3fadfb4b49c8?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f1/f13d5667-8282-4b91-a761-9b1146cf00d8?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/72/7253ad58-22eb-42a0-b3be-cc61d008cd67?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/fe240fa5-c53e-437e-ad6d-6e94a2a03544?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d44e9162-65ff-49a0-9019-fe62d7597594?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e6/e6660945-9f0a-4a57-a1eb-4ab2c3496df9?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Strom"
   ],
@@ -287,6 +497,23 @@
   "grundstueck": 174,
   "wohnflaeche": 102,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b8bd56f-93db-4345-b04f-cabf5a77acd7?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/4524537a-5d3a-4a69-87a5-ccfc327cda47?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/22/22bdfdfe-738a-448b-934a-0646655721e5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/aef850e1-0146-4334-b769-5038b2fd8824?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc3127b9-7b67-492b-b5ee-0e88f1f6cc72?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f0/f0acd89a-0198-4ead-a04d-898a18dfdc2c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/62/62787ce9-1c7b-4b34-94f5-fef49557cb92?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/cc08abb3-0e05-42dc-b959-74cb5b9b5cb5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/85e2ca7e-b306-4b11-9325-84027725698b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/af/afdf6a28-072c-4850-9365-09f474bba003?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/36/36b56bbb-6c9d-4386-a973-3c48ab5fa770?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2ce1b0f-8c3b-4e8b-9fa7-6e4666666a87?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/99/99a206df-ff87-47ab-8c2d-87ae40448047?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d3/d344003e-35bc-40f6-a945-5c7a87ad7bc3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/26/26bd3fc2-aadd-4505-9f81-79b6b90be35a?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Gas"
   ],
@@ -300,6 +527,23 @@
   "grundstueck": 1187,
   "wohnflaeche": 210,
   "haustyp": "Mehrfamilienhaus",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/2100161a-e7d3-42a0-ad3a-1e90f68a7b4c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0ed42244-5be3-4c4f-bc0a-265662c2869b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/da811a2b-ca8e-4feb-bc83-a51d068f4385?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/12/124eb018-72af-4e9a-ab70-d02abbb919d3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a9fe192b-352c-4b9f-b92f-f20b7097eb34?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a6/a623a989-6b94-47f6-beac-2985b1bd748d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d0828c94-902e-4957-a82c-949f191465da?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b1/b15a062d-cfe9-488c-b5d2-2bf9972b4d67?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c0/c026bd76-50c3-4561-8de5-f8f16ab205fd?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b2f5706-62fd-4fe2-9228-6d02965870f4?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7a5f3d3-7420-429d-8414-c53777c4e33c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/32/3209a89a-46a2-4242-9455-9f458412ff89?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3c/3cfe30ca-7868-452d-9c5e-612bb5b84d35?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/56235ecb-366e-4517-9601-3bac7ac10d69?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/46/46abc191-ede8-46ff-85bd-841d309a0d3a?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Gas"
   ],
@@ -314,6 +558,23 @@
   "grundstueck": 2223,
   "wohnflaeche": 73,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d9abb06-234b-4dc3-91fa-b58533c8e122?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e5/e5f5215d-8625-4909-9862-188c33fe243b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6d/6deb92d6-bdb7-4c4f-9bc7-23eed36e6d56?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/bea28cf6-fcc4-485a-b3be-51d10d074268?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/99/9959327f-ff51-417e-9d0c-7231bdd32638?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fa/fa2f9cf8-1531-4856-8042-152827771f56?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6f/6f87ce27-9bfc-43e6-ac81-4c3200f9091a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fa/fa1c4803-3965-4533-9b1b-35fe156ee3b4?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ee/eea7d46b-8d25-4900-abb6-8e4676693b54?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/92de9f37-1197-4678-8523-707456125816?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/76/7651af0e-c539-423b-b2ea-6b8796cb669e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/fff06d57-2a12-4484-b258-2d53728e1ff8?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/63/63778920-3913-4182-a4d4-a6bb3ee68113?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ed/ed817142-32d9-42a6-84ff-3cf92eae3ebb?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6c/6ca2c0af-3fdf-4b88-9c8a-2b9287bd33df?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -327,6 +588,12 @@
   "grundstueck": 1859,
   "wohnflaeche": 79,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2dc5791-ee58-492f-ad73-06950d5c00d3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/82fc6411-7521-469b-81d2-bfaef3c31676?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a6/a689d1e1-6d57-4ffd-8903-fb3d5f9d46d5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1a/1ac137bc-8649-4ebc-9bf4-be69ced84067?rule=$_59.AUTO"
+  ],
   "heizung": [],
   "ortsteil": null,
   "hinweise": [],
@@ -336,6 +603,15 @@
   "grundstueck": 1200,
   "wohnflaeche": 400,
   "haustyp": "Mehrfamilienhaus",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd461be4-eaeb-448b-b1da-c4eaef712a0c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b3c0860-419c-4cca-94f0-cfe81ebe1cba?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2e6e189-c2d8-4781-8b20-c8e936dededb?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/0260011e-c91b-4e50-9d1e-5c03850d1230?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d47d35d-0fde-4901-a86b-dab33c1550a7?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/15/150a725b-1fa3-4e6d-98bd-0ac836c46515?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/9822e9da-51fa-465a-8e5f-ea91707ef232?rule=$_59.AUTO"
+  ],
   "heizung": [],
   "ortsteil": "Tiefensee",
   "hinweise": [],
@@ -347,6 +623,23 @@
   "grundstueck": 1020,
   "wohnflaeche": 266,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/eb58ec8a-5fc7-4d32-8b66-596a0033a7af?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c6f6f8de-f8eb-44b8-8f30-dd1f970d7a30?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/31/312490ec-6b63-407f-bd59-b9a0bedbb5e8?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7d/7d0d0bbc-2897-49ff-aa62-bf90e6ff8862?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/873292fb-8f4a-4857-8706-d5f1a2909a79?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2f943030-2a75-4582-90b6-1ab6a44ddb05?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e9/e9a61bdb-8f06-4543-b060-b7594889038b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5d8953db-a710-4d7f-a559-9a886d3f7671?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/964d59b0-c0c3-428b-a344-d04a9e48f390?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8561d0d-9df9-49d4-aca3-007c42112ebe?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d2/d2f1abbf-5dce-4ed2-a7aa-5fa340bbc488?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7d/7dce7528-3306-4147-ad3d-5811c4e1b9f6?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f1037e0-e8be-4ecb-a4d9-79f4e37b06aa?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/57c26e8b-871d-4487-a2b9-1c125174c067?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/51/51567e0c-4286-4dcb-9d7a-d0dd86f007ed?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -359,6 +652,12 @@
   "grundstueck": 665,
   "wohnflaeche": 70,
   "haustyp": "Bauernhaus",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/abddee56-f414-44c3-a67f-2574dcb28b18?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/11/11cada90-965a-46a8-824f-05a7182efa46?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/07711f0b-1435-4047-92d0-133c50fe957a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7a/7a177f7b-7319-4000-834f-631f4ed7b2fd?rule=$_59.AUTO"
+  ],
   "heizung": [],
   "ortsteil": null,
   "hinweise": [],
@@ -367,6 +666,11 @@
  "https://www.kleinanzeigen.de/s-anzeige/leerstehendes-gastronomiegebaeude/3561316157-208-3923": {
   "baujahr": 1970,
   "wohnflaeche": 450,
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2efbcc3c-238e-401f-8e4f-e260d8897db1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/25/2514c423-b3b1-4b5b-83ad-d06065a68cea?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1d76febf-32ad-44f8-beae-15b5427590b2?rule=$_59.AUTO"
+  ],
   "heizung": [],
   "ortsteil": "Wellaune",
   "hinweise": [],
@@ -374,6 +678,10 @@
  },
  "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus/3470090375-208-3923": {
   "wohnflaeche": 135,
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c97eda5-a818-4592-856b-71b666238f72?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a34ffb5c-4e4d-48cc-9a5e-ac665d5e2ada?rule=$_59.AUTO"
+  ],
   "heizung": [],
   "ortsteil": "Hammermühle",
   "hinweise": [],
@@ -467,6 +775,23 @@
   "grundstueck": 2061,
   "wohnflaeche": 40,
   "haustyp": "Bungalow",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bf967d8a-141c-46fa-be85-533a3ad43b6f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1a/1aaa4238-428b-48b4-bf2d-14bfb9924510?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/22/225c95a8-6639-434e-88ea-3ace53e45eed?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/ab35af35-8c18-4e9a-bfbf-8dfc74c9bcf2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cb/cbdd4b9d-7d71-4ba0-8739-01fcdcc7ddc0?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc250b9e-4a27-4ea0-8ed3-e88cd76ae7ba?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ce/ce1f05db-2436-42c9-96d6-20eff63b07bd?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2e0875c5-f317-4147-a213-5f73601c86e6?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e6/e6386f5c-395c-4546-8d9d-13367879d80b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1c/1ced8a63-cf05-47b7-a627-a8ed3b347798?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/40/406ecc7d-58b8-4025-9d22-ed3a42765017?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4a4f7ddc-d5cb-4fff-a52b-c39df86eac51?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/14191f1f-6f53-488d-b10c-caf27c2fa264?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6a/6a0c9e17-e75d-46b4-9aab-a2da2f323612?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6ca8dd3-8433-4346-a8cf-957588c2f96a?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Holz/Kohle"
   ],
@@ -480,6 +805,23 @@
   "grundstueck": 1224,
   "wohnflaeche": 180,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c7850e1-324e-4066-b9db-565060d983d9?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e6/e6ad83b7-5444-4b00-aa7f-e141b3a2d2d4?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/713335d7-be3e-4d4a-ba8d-e960f00e6667?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/839197ee-8a27-436d-a4e9-0d3305b79742?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3b/3b2374d6-5ab7-42df-b8f5-2dfed03522ce?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/62/628706fc-4735-4b93-973a-2d342989c794?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/5660463e-7ddd-4942-b9bd-2993e159ad81?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f3eac05e-253e-417c-baa0-caf7256fd5a7?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/71a78437-eea5-4e99-b22f-a785e5c94bf4?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7f486315-cfe5-4342-9452-d61894d7abf9?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/77729ee9-70ca-4ff3-abdf-c54f5ffb9f38?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fb/fb21d66f-bedd-4312-93b5-022ce727dabf?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/ddb16ed0-14f5-4f94-81c8-bf5ed19a92a9?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d4a5c464-9012-4b5c-a5d1-99dd37921621?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e7/e75a49b6-efd2-4d72-addf-9615811445e3?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -540,6 +882,23 @@
   "grundstueck": 450,
   "wohnflaeche": 115,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d5313944-55c2-425d-97d4-85a00f01ddf4?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ac/acdafc82-8cd6-4bbe-8abc-63abd6617ab2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/aa/aadf7e37-fc12-4dc1-b465-091948e4b9cc?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/90/90eceac2-89aa-4a75-b1ba-b53b155bea8b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/04f6113a-1bf4-4c0c-878a-4ed0ddecbaba?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b7276480-f158-4b43-a386-f38440ae6f0b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/7729db98-8020-44a6-a320-b925ac7b1672?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8ba42855-8be8-4b58-aa57-c192529b9583?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6f/6f047e78-2125-4f22-b8ba-ed8dfe7a29f5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/69/69b83ce4-38d5-418a-8120-e4487d898cf0?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3e661429-8c7e-47e3-a3cb-9c8cf58e4e49?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/de/de9b4985-9ba7-4b1c-a46f-7db06713a62a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6b759ce-c54f-488d-a525-9c6759d49372?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6f/6fce5826-2d2d-41b9-bfac-127cbcc80433?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/579e7fc4-637c-4423-a0d0-9cba4bd09892?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -590,6 +949,19 @@
   "grundstueck": 562,
   "wohnflaeche": 115,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/135b6de6-37f2-49cd-9c2d-f7f59e01fc84?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ac/ac020708-0fcd-4034-9210-68e5d699908c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1d46b668-1176-4f31-ae6e-46417eb4d2b5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0db99ede-c9ac-4c53-971b-10b64202c01e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0da6cb73-9097-440d-903b-5c8f14e87f1d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/90/906abe64-2f96-49e4-9174-375134d2fcf0?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/40/4062c29f-ad9c-4c13-a6e3-0673748f505c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d09736e3-dfa4-46cd-8150-0d1747e1d79b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c72f1c5-f115-48cb-b764-0bb6a5b2f571?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5d5195a8-318e-49ab-8a44-cdeaa520726a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49c8f881-06ac-415f-b3af-7eec5b308b54?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -623,6 +995,20 @@
   "grundstueck": 1322,
   "wohnflaeche": 138,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/835090ed-031c-4074-94a9-7a45b2e12f7f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a6/a67e7dcb-5952-4e17-9830-ae4e7a37af07?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/eb18e0a0-07bf-41e5-a070-a23cc9708291?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a0/a078a564-7689-49a2-87d4-4bb4d4c28cee?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/549a8536-7a9c-4a14-9f03-bfcb4e9177f4?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8e0c4b6b-0594-4620-a9a9-cf3b0ec97005?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/ca9858f2-f49a-471f-acde-012d94e29802?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/83df1af8-ef9b-4eea-b7f8-f4fdd26f0a34?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d6b5e794-4e51-4853-a8ca-bcdf8f0c20e4?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/03/03cc7f8d-699d-4deb-9513-307242f3817a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7314362-b35d-424e-b740-aab2e7c70efc?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1b/1b97e5d3-6511-49e1-9e1e-cffe0dea0cd1?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -671,6 +1057,13 @@
  "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-mit-gewerbeeinheit/3601243433-208-29870": {
   "grundstueck": 400,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8dd4fef8-528e-417c-af2b-184258ea8ebd?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e8/e8c5195f-e645-49ac-9c54-c2cf87ad8925?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a59453cf-eaa0-4fa7-9f2a-9021d958929c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8bfea46-8810-4fb6-b3c6-a8d49458e55a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/8008c43a-7e3b-4f57-8cfd-efee6b4d8289?rule=$_59.AUTO"
+  ],
   "heizung": [],
   "ortsteil": null,
   "hinweise": [],
@@ -714,6 +1107,23 @@
   "grundstueck": 650,
   "wohnflaeche": 210,
   "haustyp": "Andere Haustypen",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ef/efe4587d-1c91-46ba-baed-70f907c75007?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b6d6ddf-2edc-4465-90f5-2f075705147c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ee/eef7b40b-4ccc-414d-bd18-9c2324314dbf?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4f9d001c-a1aa-42b6-b92e-801c57a0860a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2cff9dfd-fa15-465a-891f-95e9a577f260?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/852e3e79-be10-407d-891f-71b488466377?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4fd82e8f-c6ed-4438-8551-71536b459c8c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d63ac0af-76a2-4e59-b804-96676cbd815d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7451c369-a11b-4819-9052-771c23a5b07e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3eaf2404-a16b-48d0-9a95-f8721a90dadb?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e4/e4702750-ed1b-426e-b8df-36df4fed6a45?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/11/116a9a76-7602-4a79-b003-5c19f7f86765?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fb/fbe94711-a562-43b2-8b03-1fc53f7da84f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/08/0808be4c-344c-4438-859f-88d488a23619?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/01/01081343-7c29-4638-9b83-bb7ba4aca7b0?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Gas"
   ],
@@ -750,6 +1160,23 @@
   "grundstueck": 963,
   "wohnflaeche": 92,
   "haustyp": "Bungalow",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/61/61680982-0f7c-46de-b376-e5f1b49cb009?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/412bb3ea-b242-4323-95ed-042116562971?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f70aee64-8bb2-4b1c-92d6-88c239528449?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9ae2e34-7183-4c25-ad54-890d275ecdcc?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f0/f06e382c-0d2c-443b-9f3c-d2c19ccb7bbc?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b8/b8e6e2b0-9e82-4d9d-816a-42044631c4c3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6f/6f7de0ed-3047-488e-a880-1047c27edc86?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/94/94110c29-ae60-47b7-bd08-42d1ba41b2dd?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f31c4061-0fb1-41ac-bb36-bca52ff911b1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ac/ac176d53-4a2c-4111-8e9a-041e9d4bfd50?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ef/ef45e507-4643-4247-8363-68d40ad0509f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b7279dd-9d78-4257-91c1-b796e0ce9759?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b6/b6c12dbf-e5c2-4504-a86f-760d0ffce531?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/16ff1ad4-a787-4183-b7c2-f2be05099f27?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a4/a495a6e7-0824-4d71-a420-18e833ba9e55?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Gas"
   ],
@@ -773,6 +1200,23 @@
  "https://www.kleinanzeigen.de/s-anzeige/haus-herrenhaus-anwesen-rittergut-denkmal/3484006710-208-29870": {
   "grundstueck": 10000,
   "haustyp": "Mehrfamilienhaus",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b5803b58-4502-44a8-948a-8a9db829aa36?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/95/955a3034-1e9c-4c1b-ab16-2253418f48cb?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5f2026a7-215f-487d-b62b-7bf889b7143d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/820e22ab-b3b7-4af1-a55c-d3407aae1d00?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/27/277def7c-7ce6-468d-ba09-860a001d3f2c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/45d3caa9-e6c1-4226-b5eb-9abf5b041ede?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d4315d6b-fbae-4d07-97a2-35ab0df06599?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e7/e7af1b0a-1579-46fe-a64d-38e6c1ac4243?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e8/e8fd3786-673f-4b96-8109-dd50f658d14c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2ccff20-7206-4cce-8d03-22cf0f008e4e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48efe6ae-9d10-42e6-9854-5f8a1ee811bd?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8e4b91e3-fb9b-413d-8471-c745f066cce5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc063a1f-8ae9-4241-a5fc-b1af374c940f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/82eccf9e-245c-45e6-bbe6-ac686bae98aa?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9a483f70-abc3-49c2-9794-a02e0b1455f9?rule=$_59.AUTO"
+  ],
   "heizung": [],
   "ortsteil": "Gruna",
   "hinweise": [
@@ -786,6 +1230,23 @@
   "grundstueck": 1393,
   "wohnflaeche": 303,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3b/3be2f39b-08ef-44e5-a37d-93234c420999?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc74b309-2c0e-4018-9a9f-169d315c603b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4f15d450-d9be-4f6c-a282-d4e0bea7e731?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6f/6fbd2adb-f520-42d9-9dc9-936899eb79e0?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/72/726a931d-df6f-4a30-a973-fb44997dc25a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2a/2a456604-6437-4e63-999c-a061900ab556?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/37/37a8949b-383d-4690-a58e-39a676e65779?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/557fda88-205b-46e9-a5a4-fa5afc404e8b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/165c737d-71c7-494e-86e0-0acaee2a0856?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7a/7a23a3d7-217e-4b90-8255-8ee32fe139f3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41059ee7-253d-4ec7-acd1-13502a724b34?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3b/3b9d4ff7-ae76-478d-9769-e8f0bbc3b951?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/80d2cd3d-d1d2-4b5b-9b40-bad65b83cf42?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/26/26235a9c-abb1-430e-8427-b505ee490000?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/38/380ab857-0715-4187-9980-2019533d09c8?rule=$_59.AUTO"
+  ],
   "heizung": [],
   "ortsteil": null,
   "hinweise": [
@@ -851,6 +1312,23 @@
   "baujahr": 1938,
   "grundstueck": 1984,
   "wohnflaeche": 167,
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/60/6081e5c0-6164-41ba-b82f-96da3f1b8064?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/21211349-e2c4-411d-ba15-dae7b4ff2a5d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2edb2ca4-4cc6-407a-94fa-ddffa4f1f83d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c7f9ee07-6320-4f08-9342-743ad59a152e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/520ca63b-f0a0-4e71-bf79-efabb390b7a2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b9/b9110dd2-8d1c-4a06-8a38-15248aa8a255?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f5c088fc-d40d-4777-8969-2b7d9f819db2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e9/e9ad6065-50ac-46da-833a-64481a304c18?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7e/7ef07727-1069-4943-8638-9a87c22459f2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d6234e7-9521-4ee9-9671-2217949d8a79?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c90784e9-a413-40f6-bdfc-82e24df69fd2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dcbc9b41-7036-47ca-94ee-c07126bf43c3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/85e5c8d4-d519-4d3d-9c47-c568c801bf33?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4b/4b8c4cb1-6d0e-49e1-8691-59cf51842870?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6e/6e2a7dee-bcb6-4869-826b-b298ea9abde6?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl",
    "Holz/Kohle"
@@ -873,6 +1351,23 @@
   "grundstueck": 530,
   "wohnflaeche": 128,
   "haustyp": "Bungalow",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/816f6596-4ff7-4efb-ae9e-5057344f910b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0efe4179-2830-4938-8a25-5f4a22ff1366?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/79/79a288f6-b988-452a-8277-f53e9147fd54?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/bebeef17-4fba-423b-8df2-3c90dfdb1743?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d618e45a-1269-4ddd-8006-70aa5a347cc0?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/31/31c6aafe-7c78-4171-9e3f-04aa64a19e7b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/fe4f5ac8-3fd7-4041-a236-1ed6ad557545?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/61/610f87ca-0c7f-484b-a3f6-9c1c91cd3da8?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/8841a72b-ad6d-4696-9637-563bd7be520d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bf7b614b-1dd1-4fbe-9aa8-fc87f3b6a2c6?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ee/ee242f9a-666b-48d1-b204-dee7cd649116?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e0/e0b43d81-2f5e-4d46-9e49-64d38b5ccf6f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/36/3666e1b1-1ebf-491d-879f-79acfe783ff1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/925659e7-7cb4-4bdf-ae25-f15d03375381?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7c/7c654fd4-76b2-4f57-948b-3988f24306db?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Strom"
   ],
@@ -896,6 +1391,23 @@
   "grundstueck": 1606,
   "wohnflaeche": 184,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d67809aa-b07b-4183-92cc-7adb32fc30db?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c77a4197-8bb6-406b-8032-059f1ed2240c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b31e85c5-2ee3-4730-b24b-d42aecc6e580?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/50/5094aa8a-2eaf-46cf-a33a-460f0519ca5d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/36/36c00a99-8747-4ca0-a98e-f25757f7cf88?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8486eae-5cd3-472d-87ca-968c545ff678?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7a/7a09b070-5bd9-417d-bdbc-a6a19287f05f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7e/7e24e1fa-a466-4661-8067-a83e25f29d8b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/661d7b1a-8952-4f35-acc0-3d04e76a1159?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2061044-b80d-4a4e-ba6c-49566efd42d2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/02fec187-b30b-4857-9a1a-2ca6cab729e4?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1c/1ca7f465-038f-419e-8862-3746e7c2be5e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8bb749f1-a11d-4340-8394-5f12a0639dbf?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/78/78453f80-00fb-4c27-b9d7-67f1d83d8bfd?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f4f2167d-43cf-4d69-b005-0524ea05d7a1?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Gas"
   ],
@@ -935,6 +1447,11 @@
   "grundstueck": 757,
   "wohnflaeche": 174,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/661b56a1-19d0-4d33-abc0-6f9b3e7bdfaf?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/52c23c4d-bdd7-417a-b1b9-0a8c29cd544e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/51/51c63a28-1161-4abc-88bf-12684a077726?rule=$_59.AUTO"
+  ],
   "heizung": [],
   "ortsteil": null,
   "hinweise": [],
@@ -955,6 +1472,23 @@
   "grundstueck": 1470,
   "wohnflaeche": 106.7,
   "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/97/9780fdea-4588-46d7-b1a3-ceb9f1d6582e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/8777d722-0a5e-4c73-833c-b8a7a3cdee4d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a5325248-d3d2-4e54-8ef5-83bb232e7232?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/92b6a2de-b2c0-4960-8607-df22677e5154?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c4e19294-5678-4602-b4e9-e9d788a3a2d5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4f37b0f9-351e-48c1-a06d-00c7b372e722?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a332a459-22b0-4d6d-ada4-e42da0f728d6?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/577d76bf-f406-414e-ba58-2c163f441347?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1de99723-6f4d-4e21-975c-3fbef6e49e41?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e7/e7b3e650-272a-489c-b063-3fff1eb10ae1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d48b2510-0009-4cea-ba51-b408c3b08831?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2b/2b73f608-a3f6-4e96-a63d-4249ffd6b5a5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/47f7989b-9ecc-47de-b70b-ffe14d2cbf1a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d305728-8efb-44ae-a3e0-fe93c651565a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dca2919b-1133-4c87-b1fc-84779364ef6f?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Öl"
   ],
@@ -977,6 +1511,23 @@
   "grundstueck": 800,
   "wohnflaeche": 123,
   "haustyp": "Mehrfamilienhaus",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/05/0591e029-5184-4728-8403-4f74ee1c6709?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6b473f4f-d808-4a9e-a15d-6f1883a45a54?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cdc8e5eb-eaa0-4ff6-8ca9-23ca578904d2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f396fe1d-db7f-4e75-831d-5022b310337e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/4371da90-1534-471a-b62f-6527d788eefc?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/ab43fe60-bc11-4a77-b314-8e676d81db7a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/920519df-d37d-4556-8de0-b62346e145ed?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/40/40f97a68-8e7a-4355-b3c3-a9c951069516?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/832d93b8-0c95-420f-8912-24fdd1edf395?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a531486d-ac91-45f0-8d2d-2f193cb8f99b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/46/46a969a3-e235-4f72-9809-9f97369f66d7?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e0/e0a98e35-303e-452f-aeab-6bd9aeafb29a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/fe7831f4-591c-4da4-93cf-909aa4bcfcfc?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e9/e9ab0858-030d-415b-954b-6d8d8fb34ee6?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2b/2bf58f9f-40e1-458f-9b68-f803f8c27caf?rule=$_59.AUTO"
+  ],
   "heizung": [
    "Gas"
   ],
@@ -999,6 +1550,9 @@
  "https://www.kleinanzeigen.de/s-anzeige/ohne-makler-wohnhaus-mit-garage-in-06774-muldestausee-/3602926970-208-19275": {
   "baujahr": 1930,
   "grundstueck": 757,
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/08/08e0aecf-ca04-4943-b7b5-8427ba3dd721?rule=$_59.AUTO"
+  ],
   "heizung": [],
   "ortsteil": null,
   "hinweise": [],
@@ -1039,6 +1593,9 @@
  "https://www.kleinanzeigen.de/s-anzeige/wohnhaus-mit-garage-in-06774-muldestausee-provisionsfrei-schnell-sein-/3516035627-208-19275": {
   "baujahr": 1930,
   "grundstueck": 757,
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/07a88266-f4a5-40ca-b8eb-667e5547099a?rule=$_59.AUTO"
+  ],
   "heizung": [],
   "ortsteil": null,
   "hinweise": [],
@@ -1318,6 +1875,32 @@
    "Öl"
   ],
   "ortsteil": null,
+  "hinweise": [],
+  "sanierung": null,
+  "provision": 3.57
+ },
+ "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/563275410/": {
+  "baujahr": 1938,
+  "wohnflaeche": 110,
+  "haustyp": "Doppelhaushaelfte",
+  "zustand": "Sanierungsbeduerftig",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null,
+  "hinweise": [],
+  "sanierung": "sanierungsbedürftig",
+  "provision": 3.57
+ },
+ "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/619090068/": {
+  "baujahr": 1935,
+  "wohnflaeche": 156.67,
+  "haustyp": "Einfamilienhaus",
+  "zustand": "Gepflegt",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": "Muldenstein",
   "hinweise": [],
   "sanierung": null,
   "provision": 3.57

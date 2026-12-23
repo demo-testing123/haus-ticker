@@ -31,6 +31,7 @@
   <div class="band" id="band" hidden><button id="halt" type="button" aria-label="Laufband anhalten">❚❚</button><div class="lauf" id="lauf"></div></div>
   <main id="inhalt" tabindex="-1">
     <section id="s-haeuser" hidden aria-label="Häuser">
+      <div id="neues" class="neues" hidden></div>
       <details class="filterkasten" id="filterkasten"><summary><b>Filter und Sortierung</b><span id="filter-aktiv"></span></summary>
       <form class="filter" id="filter" aria-label="Filter">
         <label>Umkreis<select name="umkreis"><option value="">10 km um Bad Düben</option><option value="5">5 km um Bad Düben</option><option value="0">nur Bad Düben</option></select></label>
@@ -63,6 +64,9 @@
     <section id="s-mehr" hidden aria-label="Mehr">
       <div id="anleitung"><h2>App installieren</h2>
         <dl><dt>Android</dt><dd>In Chrome auf ⋮ tippen, dann „App installieren“ oder „Zum Startbildschirm hinzufügen“.</dd><dt>iPhone, iPad</dt><dd>In Safari auf Teilen tippen, dann „Zum Home-Bildschirm“.</dd><dt>Windows</dt><dd>In Chrome oder Edge auf das Installieren-Symbol rechts in der Adressleiste klicken.</dd></dl></div>
+      <h2>Vor dem Kauf prüfen</h2>
+      <p class="fliess">Bad Düben, Löbnitz und mehrere Orte ringsum liegen an der Mulde. In den amtlichen Karten siehst du kostenlos, ob ein Grundstück bei Hochwasser gefährdet ist und was der Boden dort wert ist. Die genaue Adresse steht in der Anzeige oder kommt vom Anbieter.</p>
+      <ul class="pruefen" id="pruefen"></ul>
       <h2>Quellen</h2><ul class="quellen" id="quellen"></ul>
       <h2>Selbst nachsehen</h2>
       <p class="fliess">Diese Portale und Makler sperren automatische Abrufe oder haben keine auslesbare Trefferliste. Ein Teil ihrer Anzeigen kommt über die Sammelsuchen trotzdem hier an.</p>
@@ -71,6 +75,7 @@
     </section>
   </main>
   <div id="meldung" role="status" hidden></div>
+  <dialog id="fotos" aria-label="Fotos"></dialog>
 </div>
 <script src="app.js"></script>
 </body>

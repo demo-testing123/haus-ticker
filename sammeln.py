@@ -25,6 +25,7 @@ KENNUNG = "Mozilla/5.0 (compatible; HausTicker/1.0)"
 PAUSE = 2.5            # Sekunden zwischen zwei Abrufen beim selben Anbieter
 MAX_DETAILS = 25       # neue Exposés je Lauf
 LINK_TAGE = 10         # so lange gilt eine Anzeige weiter, wenn ihre Quelle gerade nicht lesbar ist
+SAMMEL_TAGE = 2        # Sammelsuchen zeigen wechselnde Ausschnitte: erst nach zwei Tagen ohne Fund ist eine Anzeige dort weg
 VERSCHWUNDEN_TAGE = 45 # so lange bleibt ein verschwundenes Haus sichtbar
 
 
@@ -85,7 +86,7 @@ class Netz:
                 time.sleep(2 * PAUSE)  # Server kurz überlastet: ein zweiter Versuch
                 return self._roh(url, daten)
         except urllib.error.HTTPError as f:
-            if f.code in (401, 403, 429):
+            if f.code in (401, 403, 428, 429):
                 raise Gesperrt(f"Anbieter lehnt den Abruf ab ({f.code})")
             raise
         finally:
@@ -162,6 +163,7 @@ def zusammenfuehren(treffer):
         e["heizung"] = list(dict.fromkeys([a for h in g for a in h.get("heizung") or []] + heizung.erkennen(e["text"])))
         e["bilder"] = list(dict.fromkeys(h["bild"] for h in sorted(g, key=lambda h: h["quelle"] != "immowelt")  # Immowelt liefert passende Größen
                                           if h.get("bild")))[:3]
+        e["fotos"] = max((h["fotos"] for h in g), key=len)
         # Sammelsuchen verwechseln Bad Düben und Laußig (beide 04849), darum zählen zuerst Makler, Immowelt und Sparkasse
         gemeinde = next((h["ort"] for h in g if RANG[h["quelle"]] <= RANG["sparkasse"]), None) or next((h["ort"] for h in g if h["ort"] != "Bad Düben"), "Bad Düben")
         teil = next((h["ortsteil"] for h in g if h.get("ortsteil") and GEMEINDE[h["ortsteil"]] in nachbarn(gemeinde)), None) or ortsteil("", e["text"], gemeinde)
@@ -236,10 +238,15 @@ def zu_weit(h):
     return km is not None and not drin(km)
 
 
+def vollstaendig(url, d):
+    """Ältere Einträge ohne die neuen Angaben werden einmal nachgelesen."""
+    return "hinweise" in d and ("fotos" in d or "kleinanzeigen.de" not in url)
+
+
 def exposes_ergaenzen(netz, treffer, speicher):
     """Baujahr und Grundstück aus Exposés nachladen: nur wo erlaubt, nur einmal je Anzeige, nicht für erkannten Neubau."""
     def laden(quelle):
-        offen = [h for h in treffer if h["quelle"] == quelle and "hinweise" not in speicher.get(h["url"], {}) and not zu_weit(h) and bestand.einordnen(h)[0] != "neubau"]
+        offen = [h for h in treffer if h["quelle"] == quelle and not vollstaendig(h["url"], speicher.get(h["url"], {})) and not zu_weit(h) and bestand.einordnen(h)[0] != "neubau"]
         for h in offen[:MAX_DETAILS]:
             try:
                 speicher[h["url"]] = details(h["url"], netz.holen(h["url"]))
@@ -263,6 +270,7 @@ def exposes_ergaenzen(netz, treffer, speicher):
         h["wohnflaeche"] = h["wohnflaeche"] or d.get("wohnflaeche")
         h["typ"] = h["typ"] or d.get("haustyp") or ""
         h["zustand"] = d.get("zustand")
+        h["fotos"] = h["fotos"] or d.get("fotos") or []
         h["heizung"] = d.get("heizung")
         h["ortsteil"] = h["ortsteil"] or d.get("ortsteil")
         h["beschreibung"] = d.get("beschreibung", "")
@@ -278,11 +286,13 @@ def fortschreiben(gruppen, alt, stand, jetzt):
     bekannt = {u: h for h in alt.get("haeuser", []) for u in h["alle_urls"]}
     benutzt, liste = set(), []
     voll = {s["id"] for s in stand if s["vollstaendig"]}
+    sammel = {s["id"] for s in stand if s.get("art", "").startswith("Sammelsuche")}
     vor_tagen = lambda n: (date.fromisoformat(heute) - timedelta(days=n)).isoformat()
 
     def noch_gueltig(link):
-        """Quelle diesmal nicht lesbar, die Anzeige dort aber vor Kurzem noch gesehen."""
-        return link["quelle"] not in voll and link.get("gesehen", "") >= vor_tagen(LINK_TAGE)
+        """Quelle diesmal nicht lesbar oder eine Sammelsuche, die Anzeige dort aber vor Kurzem noch gesehen."""
+        tage = LINK_TAGE if link["quelle"] not in voll else SAMMEL_TAGE if link["quelle"] in sammel else None
+        return tage is not None and link.get("gesehen", "") >= vor_tagen(tage)
 
     for g in gruppen:
         vor = next((bekannt[u] for u in g["alle_urls"] if u in bekannt and bekannt[u]["id"] not in benutzt), None)
@@ -290,9 +300,9 @@ def fortschreiben(gruppen, alt, stand, jetzt):
             benutzt.add(vor["id"])
             for feld in ("baujahr", "grundstueck", "wohnflaeche", "zimmer"):  # Angaben aus gerade gesperrten Quellen behalten
                 g[feld] = g[feld] or vor[feld]
-            for feld in ("heizung", "bilder"):
+            for feld in ("heizung", "bilder", "fotos"):
                 g[feld] = g[feld] or vor.get(feld) or []
-            if any(noch_gueltig(l) for l in vor["links"]):
+            if any(l["quelle"] not in voll and noch_gueltig(l) for l in vor["links"]):
                 g["hinweise"] = list(dict.fromkeys(g["hinweise"] + vor.get("hinweise", [])))
                 g["zustand"] = g["zustand"] or vor.get("zustand")
                 g["provision"] = vor.get("provision") if g["provision"] is None else g["provision"]
@@ -310,7 +320,7 @@ def fortschreiben(gruppen, alt, stand, jetzt):
         h = dict(
             id=vor["id"] if vor else hashlib.sha1(g["alle_urls"][0].encode()).hexdigest()[:10],
             titel=re.sub(r"[\s!–-]*\bab mtl\..*", "", g["titel"], flags=re.I).strip(), art=bestand.art(g), status=status, grund=grund, preis=g["preis"], wohnflaeche=g["wohnflaeche"],
-            grundstueck=g["grundstueck"], zimmer=g["zimmer"], baujahr=g["baujahr"] if status == "bestand" else None, energieklasse=g["energieklasse"] or None, heizung=g["heizung"] if status != "neubau" else [], bilder=g["bilder"],
+            grundstueck=g["grundstueck"], zimmer=g["zimmer"], baujahr=g["baujahr"] if status == "bestand" else None, energieklasse=g["energieklasse"] or None, heizung=g["heizung"] if status != "neubau" else [], bilder=g["bilder"], fotos=g["fotos"] if status != "neubau" else [],
             zustand=g["zustand"], hinweise=g["hinweise"] if status != "neubau" else [], provision=g["provision"], versteigerung=g.get("versteigerung"), plz=g["plz"], ort=g["ort"], km=None if g["km"] is None else round(g["km"]), anbieter=[re.split(r" - | in Vertretung| Inh\. ", f)[0].strip() for f in g["anbieter"]] or (vor["anbieter"] if vor else []), links=links,
             alle_urls=sorted(set(g["alle_urls"]) | set(vor["alle_urls"] if vor else [])),
             eingestellt=min((d for d in (g["eingestellt"], vor and vor["eingestellt"]) if d), default=None),

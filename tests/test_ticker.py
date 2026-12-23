@@ -168,6 +168,12 @@ class Makler(unittest.TestCase):
         l = quellen.nestoria(kopf + karte.format("n1", "SALE", "Bungalow", "Haus im Ortsteil Krina (Gemeinde Muldestausee)") + karte.format("n2", "SALE", "5 Schlafzimmer Haus 104910912", "Schönes Haus") + karte.format("n3", "RENT", "Bungalow", "Krina"))
         self.assertEqual([(h["url"], h["preis"], h["ort"], h["ortsteil"]) for h in l], [("https://www.nestoria.de/adclickdetail/n1", 520000, "Muldestausee", "Krina")])
 
+    def test_fotos_bei_kleinanzeigen(self):
+        bild = '<div class="galleryimage-element{0}"\n data-ix="{1}"><script>{{"contentUrl":"https://img.kleinanzeigen.de/api/v1/prod-ads/images/a{1}?rule=$_59.JPG"}}</script><img src="https://img.kleinanzeigen.de/api/v1/prod-ads/images/a{1}?rule=$_59.AUTO"></div>'
+        d = quellen.details("https://www.kleinanzeigen.de/x", "<h1>Haus</h1>" + bild.format(" current", 0) + bild.format("", 1) + '<li><img src="https://img.kleinanzeigen.de/api/v1/prod-ads/images/fremd?rule=$_2.AUTO"></li>')
+        self.assertEqual([f[-14:] for f in d["fotos"]], ["a0?rule=$_59.AUTO"[-14:], "a1?rule=$_59.AUTO"[-14:]])
+        self.assertEqual(quellen.details("https://www.kleinanzeigen.de/x", "<h1>Haus</h1>")["fotos"], [])
+
     def test_leere_seite_faellt_auf(self):
         for leser in (quellen.fn, quellen.willuhn, quellen.prill, quellen.regio24, quellen.ohnemakler, quellen.engel, quellen.sparkasse, quellen.maklerkontor, quellen.bhimmo, quellen.meinestadt, quellen.immobilo, quellen.nestoria):
             self.assertRaises(ValueError, leser, "<html><p>Wartungsarbeiten</p></html>")
@@ -200,6 +206,10 @@ class Haken(unittest.TestCase):
         for x, soll in [("a | Käuferprovision | 3,57 % inkl. MwSt.", dict(provision=3.57)), ("a | Provision | 6.069,00 EUR | b", dict(provision_euro=6069)), ("a | Provision | Keine zusätzliche Käuferprovision", dict(provision=0)),
                         ("a | Provision | Mit Provision", {}), ("a | Käuferprovision | provisionspflichtig | Anmerkung zur Provision | Die Käuferprovision beträgt 3,00 % inkl.", dict(provision=3)), ("Gesamtprovision in Höhe von 7,14 %", {}), ("a | Käuferprovision | 3 % zzgl. MwSt.", dict(provision=3.57)), ("a | Provision | Mit Provision | Käuferprovision: 5.95% inkl. gesetzl. MwSt.", dict(provision=5.95))]:
             self.assertEqual(quellen.provision(x), soll, x)
+
+    def test_laengste_fotoreihe(self):
+        g = Dubletten().gruppen(("immowelt", h("Haus", preis=100000, wohnflaeche=90, fotos=["a"])), ("kleinanzeigen", h("Haus", preis=100000, wohnflaeche=90, fotos=["b", "c"])), ("sparkasse", h("Haus", preis=100000, wohnflaeche=90)))
+        self.assertEqual([x["fotos"] for x in g], [["b", "c"]])
 
     def test_reserviert_nur_im_titel(self):
         g = Dubletten().gruppen(("willuhn", h("RESERVIERT: Haus am See", preis=1, text="Stellplatz reserviert")), ("willuhn", h("Haus am Wald", preis=9, text="Stellplatz reserviert")))
@@ -283,6 +293,18 @@ class Verlauf(unittest.TestCase):
         s5 = self.lauf([a, b], s4, "2026-12-24T06:00:00+00:00")
         self.assertEqual(len(s5["haeuser"]), 2)
         self.assertIsNone(next(x for x in s5["haeuser"] if x["titel"] == a["titel"])["weg"])
+
+    def test_sammelsuche_mit_wechselnder_liste(self):
+        """Einmal nicht in der Liste heißt bei einer Sammelsuche noch nicht verkauft, nach zwei Tagen schon."""
+        def lauf(haeuser, alt, tag):
+            g = sammeln.zusammenfuehren([dict(x, quelle="immobilo") for x in haeuser])
+            return dict(haeuser=sammeln.fortschreiben(g, alt, [dict(id="immobilo", art="Sammelsuche", vollstaendig=True)], tag + "T06:00:00+00:00"))
+
+        s = lauf([h("Altbau saniert", preis=100000, wohnflaeche=90)], {}, "2026-12-20")
+        s = lauf([], s, "2026-12-22")
+        self.assertIsNone(s["haeuser"][0]["weg"])
+        s = lauf([], s, "2026-12-23")
+        self.assertEqual(s["haeuser"][0]["weg"], "2026-12-23")
 
     def test_gesperrte_quelle(self):
         """GitHub kommt nicht an Kleinanzeigen heran: Link und Baujahr bleiben, laufen aber irgendwann ab."""
