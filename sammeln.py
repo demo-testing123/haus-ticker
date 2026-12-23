@@ -196,8 +196,8 @@ def quelle_lesen(netz, q):
             fehler.append(str(f))
         except Exception as f:  # eine kaputte Quelle darf den Ticker nicht anhalten
             fehler.append(str(f) or type(f).__name__)
-            if isinstance(f, Gesperrt):
-                break
+            if isinstance(f, Gesperrt) or len(fehler) > 1 and isinstance(f, (urllib.error.URLError, TimeoutError)):
+                break  # gesperrt oder Server antwortet nicht: nicht jede weitere Seite abwarten
     s["anzahl"] = len(gefunden)
     if fehler:
         s["hinweis"] = fehler[0][:140]

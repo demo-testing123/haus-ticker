@@ -187,6 +187,20 @@ class Dubletten(unittest.TestCase):
         self.assertEqual(len(g), 2)
 
 
+class Abruf(unittest.TestCase):
+    def test_stummer_server_haelt_den_lauf_nicht_auf(self):
+        class Netz:
+            n = 0
+
+            def holen(self, *a):
+                self.n += 1
+                raise sammeln.urllib.error.URLError("timed out")
+
+        netz = Netz()
+        treffer, stand = sammeln.quelle_lesen(netz, dict(id="zvg", name="", art="", start="", leser=quellen.zvg, abrufe=["https://a.de/%d" % i for i in range(6)]))
+        self.assertEqual((netz.n, treffer, stand["ok"], stand["vollstaendig"]), (2, [], False, False))
+
+
 class Verlauf(unittest.TestCase):
     def lauf(self, haeuser, alt, jetzt, voll=True):
         stand = [dict(id="immowelt", vollstaendig=voll)]
