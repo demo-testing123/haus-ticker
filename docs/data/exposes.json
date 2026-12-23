@@ -572,19 +572,6 @@
   "sanierung": null,
   "provision": 3.57
  },
- "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/563275410/": {
-  "baujahr": 1938,
-  "wohnflaeche": 110,
-  "haustyp": "Doppelhaushaelfte",
-  "zustand": "Sanierungsbeduerftig",
-  "heizung": [
-   "Öl"
-  ],
-  "ortsteil": null,
-  "hinweise": [],
-  "sanierung": "sanierungsbedürftig",
-  "provision": 3.57
- },
  "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=bezugsfertiges-einfamilienhaus-mit-ausgebautem-keller-und-gepflegter-aussenanlage-zu-verkaufen-04838": {
   "baujahr": 1989,
   "grundstueck": 450,
@@ -644,17 +631,6 @@
   "sanierung": null,
   "provision": 3.57
  },
- "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/109573802/": {
-  "baujahr": 1983,
-  "wohnflaeche": 120,
-  "haustyp": "Einfamilienhaus",
-  "zustand": "Sanierungsbeduerftig",
-  "heizung": [
-   "Pellets",
-   "Holz/Kohle"
-  ],
-  "ortsteil": "Wölkau"
- },
  "https://immobilien.sparkasse.de/expose/FID-F14-228-146.html": {
   "wohnflaeche": 128,
   "heizung": [
@@ -710,19 +686,6 @@
   "hinweise": [],
   "sanierung": null
  },
- "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/619090068/": {
-  "baujahr": 1935,
-  "wohnflaeche": 156.67,
-  "haustyp": "Einfamilienhaus",
-  "zustand": "Gepflegt",
-  "heizung": [
-   "Gas"
-  ],
-  "ortsteil": "Muldenstein",
-  "hinweise": [],
-  "sanierung": null,
-  "provision": 3.57
- },
  "https://vvv-leipzig-immobilien.de/property/seenaehe-2-wohneinheiten-2025-modernisiert-fussbodenheizung-ueberdachter-innenhof/": {
   "baujahr": 1914,
   "grundstueck": 250,
@@ -771,14 +734,6 @@
   "sanierung": null,
   "provision": 0
  },
- "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/588346304/": {
-  "wohnflaeche": 71.8,
-  "haustyp": "Einfamilienhaus",
-  "heizung": [
-   "Gas"
-  ],
-  "ortsteil": null
- },
  "https://immobilien.sparkasse.de/expose/FID-F13-039-387.html": {
   "baujahr": 1972,
   "grundstueck": 963,
@@ -825,16 +780,6 @@
   ],
   "sanierung": "sanierungsbedürftig",
   "provision": 0
- },
- "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/090294150/": {
-  "baujahr": 1910,
-  "wohnflaeche": 90,
-  "haustyp": "Doppelhaushaelfte",
-  "zustand": "Gepflegt",
-  "heizung": [
-   "Gas"
-  ],
-  "ortsteil": null
  },
  "https://www.kleinanzeigen.de/s-anzeige/zwei-haeuser-auf-dem-land-zum-preis-von-einem-in-der-stadt-wohnen-und-vermieten-in-zschepplin/3553157931-208-29872": {
   "baujahr": 2009,
