@@ -16,9 +16,10 @@ from pathlib import Path
 
 import bestand
 import heizung
+import hochwasser
 from quellen import KUNSTTITEL, NUR_LINK, QUELLEN, RANG, details
 from robots import erlaubt
-from umkreis import GEMEINDE, UMKREIS, drin, entfernung, nachbarn, ortsname, ortsteil
+from umkreis import GEMEINDE, ORTSMITTE, UMKREIS, drin, entfernung, luftlinie, nachbarn, ortsname, ortsteil
 
 ZIEL = Path(__file__).parent / "docs" / "data" / "haeuser.json"
 KENNUNG = "Mozilla/5.0 (compatible; HausTicker/1.0)"
@@ -114,6 +115,8 @@ def gleich(a, b):
         return True
     if b["ort"] not in nachbarn(a["ort"]):
         return False
+    if a.get("az") and b.get("az"):  # gleiches Aktenzeichen beim Amtsgericht
+        return a["az"] == b["az"]
     fl, gr, pr = (_nah(a["wohnflaeche"], b["wohnflaeche"], .01, 1), _nah(a["grundstueck"], b["grundstueck"], .01, 1), _nah(a["preis"], b["preis"], .005))
     if a["wohnflaeche"] and b["wohnflaeche"] and not fl:
         return False
@@ -132,6 +135,21 @@ def gleich(a, b):
     if fl and gr and (zi or aehnlich):
         return True
     return aehnlich and (pr or fl) and not (a["preis"] and b["preis"] and not _nah(a["preis"], b["preis"], .25))
+
+
+def wasserlage(g, ort, teil):
+    """Hochwasserlage aus der genauesten Angabe: Adresse, sonst ungefährer Punkt, sonst nur der Ort. None in Sachsen-Anhalt, dort gibt es keine freie Karte."""
+    if any(h["plz"].startswith("06") for h in g) or GEMEINDE.get(teil, ort) in ("Muldestausee", "Gräfenhainichen", "Bad Schmiedeberg"):
+        return None
+    aus_expose = sorted((h["wasser"] for h in g if h.get("wasser")), key=lambda w: not w["genau"])
+    genau = next((w for w in aus_expose if w["genau"]), None)
+    mitte = ORTSMITTE.get(teil or ort)
+    if genau or not mitte:
+        return genau
+    for h in g:
+        if h["punkt"] and luftlinie(*h["punkt"], mitte) < 4:  # sonst passt der Punkt nicht zum genannten Ort
+            return hochwasser.pruefen(*h["punkt"], genau=any(x["adresse"] for x in g))
+    return aus_expose[0] if aus_expose else hochwasser.im_ort(*mitte)
 
 
 def zusammenfuehren(treffer):
@@ -168,6 +186,9 @@ def zusammenfuehren(treffer):
         gemeinde = next((h["ort"] for h in g if RANG[h["quelle"]] <= RANG["sparkasse"]), None) or next((h["ort"] for h in g if h["ort"] != "Bad Düben"), "Bad Düben")
         teil = next((h["ortsteil"] for h in g if h.get("ortsteil") and GEMEINDE[h["ortsteil"]] in nachbarn(gemeinde)), None) or ortsteil("", e["text"], gemeinde)
         e["ort"] = ortsname(gemeinde, teil)
+        e["wasser"] = wasserlage(g, gemeinde, teil)
+        funde = [h.get("ausstattung") or {} for h in g] + [bestand.ausstattung(e["text"])]
+        e["ausstattung"] = {k: any(f.get(k) for f in funde) for k in ("fussboden", "solar", "keller") if any(k in f for f in funde)}
         e["titel"] = e["titel"] or f"{bestand.art(dict(e, titel=g[0]['titel']))} in {teil or gemeinde}"
         e["km"] = entfernung(e["ort"])
         if not teil and gemeinde != "Bad Düben":  # ohne Ortsteil hilft die Koordinate
@@ -240,7 +261,7 @@ def zu_weit(h):
 
 def vollstaendig(url, d):
     """Ältere Einträge ohne die neuen Angaben werden einmal nachgelesen."""
-    return "hinweise" in d and ("fotos" in d or "kleinanzeigen.de" not in url)
+    return "ausstattung" in d and ("kleinanzeigen.de" not in url or d.get("karte") == hochwasser.STAND)
 
 
 def exposes_ergaenzen(netz, treffer, speicher):
@@ -249,7 +270,9 @@ def exposes_ergaenzen(netz, treffer, speicher):
         offen = [h for h in treffer if h["quelle"] == quelle and not vollstaendig(h["url"], speicher.get(h["url"], {})) and not zu_weit(h) and bestand.einordnen(h)[0] != "neubau"]
         for h in offen[:MAX_DETAILS]:
             try:
-                speicher[h["url"]] = details(h["url"], netz.holen(h["url"]))
+                d = details(h["url"], netz.holen(h["url"]))
+                punkt = d.pop("punkt")  # gespeichert wird nur das Ergebnis
+                speicher[h["url"]] = dict(d, karte=hochwasser.STAND, wasser=hochwasser.pruefen(*punkt) if punkt else None)
             except Gesperrt as f:
                 print("    Exposés gesperrt:", quelle, f)
                 break
@@ -274,6 +297,7 @@ def exposes_ergaenzen(netz, treffer, speicher):
         h["heizung"] = d.get("heizung")
         h["ortsteil"] = h["ortsteil"] or d.get("ortsteil")
         h["beschreibung"] = d.get("beschreibung", "")
+        h["ausstattung"], h["wasser"] = d.get("ausstattung"), d.get("wasser")
         h["hinweise"], h["sanierung"], h["provision"] = d.get("hinweise"), d.get("sanierung"), d.get("provision")
         if h["provision"] is None and d.get("provision_euro") and h["preis"]:
             h["provision"] = round(100 * d["provision_euro"] / h["preis"], 2)
@@ -305,7 +329,9 @@ def fortschreiben(gruppen, alt, stand, jetzt):
             if any(l["quelle"] not in voll and noch_gueltig(l) for l in vor["links"]):
                 g["hinweise"] = list(dict.fromkeys(g["hinweise"] + vor.get("hinweise", [])))
                 g["zustand"] = g["zustand"] or vor.get("zustand")
+                g["ausstattung"] = {**(vor.get("ausstattung") or {}), **g["ausstattung"]}
                 g["provision"] = vor.get("provision") if g["provision"] is None else g["provision"]
+            g["wasser"] = max((g["wasser"], vor.get("wasser")), key=lambda w: -1 if not w else 2 if w.get("genau") else 1 if "genau" in w else 0)
             if g["ort"] == "Bad Düben" or g["km"] is None:
                 g["ort"], g["km"] = vor["ort"], vor.get("km", entfernung(vor["ort"]))
         if g["zimmer"] and g["wohnflaeche"] and g["wohnflaeche"] / g["zimmer"] > 100:
@@ -321,7 +347,7 @@ def fortschreiben(gruppen, alt, stand, jetzt):
             id=vor["id"] if vor else hashlib.sha1(g["alle_urls"][0].encode()).hexdigest()[:10],
             titel=re.sub(r"[\s!–-]*\bab mtl\..*", "", g["titel"], flags=re.I).strip(), art=bestand.art(g), status=status, grund=grund, preis=g["preis"], wohnflaeche=g["wohnflaeche"],
             grundstueck=g["grundstueck"], zimmer=g["zimmer"], baujahr=g["baujahr"] if status == "bestand" else None, energieklasse=g["energieklasse"] or None, heizung=g["heizung"] if status != "neubau" else [], bilder=g["bilder"], fotos=g["fotos"] if status != "neubau" else [],
-            zustand=g["zustand"], hinweise=g["hinweise"] if status != "neubau" else [], provision=g["provision"], versteigerung=g.get("versteigerung"), plz=g["plz"], ort=g["ort"], km=None if g["km"] is None else round(g["km"]), anbieter=[re.split(r" - | in Vertretung| Inh\. ", f)[0].strip() for f in g["anbieter"]] or (vor["anbieter"] if vor else []), links=links,
+            zustand=g["zustand"], hinweise=g["hinweise"] if status != "neubau" else [], ausstattung=g["ausstattung"] if status != "neubau" else {}, wasser=g["wasser"] if status != "neubau" else None, provision=g["provision"], versteigerung=g.get("versteigerung"), plz=g["plz"], ort=g["ort"], km=None if g["km"] is None else round(g["km"]), anbieter=[re.split(r" - | in Vertretung| Inh\. ", f)[0].strip() for f in g["anbieter"]] or (vor["anbieter"] if vor else []), links=links,
             alle_urls=sorted(set(g["alle_urls"]) | set(vor["alle_urls"] if vor else [])),
             eingestellt=min((d for d in (g["eingestellt"], vor and vor["eingestellt"]) if d), default=None),
             entdeckt=vor["entdeckt"] if vor else (None if erstlauf else jetzt), zuletzt=jetzt, weg=None,

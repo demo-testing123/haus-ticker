@@ -27,6 +27,14 @@ ORTE = {
                     **_fern("Boyda,Brinnis,Großwölkau,Kleinwölkau,Hohenroda,Luckowehna,Mocherwitz")},
     "Doberschütz": {"Wöllnau": 9.8, "Mörtitz": 10.8, "Mensdorf": 10.8, "Winkelmühle": 10.9, "Battaune": 12.1, **_fern("Doberschütz,Bunitz,Mölbitz,Paschwitz,Rote Jahne,Sprotta,Sprotta-Siedlung")},
 }
+# Ortsmitten in Sachsen (Wikidata), für die Hochwasserkarte
+ORTSMITTE = {
+    "Bad Düben": (51.5919, 12.5853), "Hammermühle": (51.6133, 12.5849), "Schnaditz": (51.5898, 12.5465), "Alaunwerk": (51.6081, 12.5509), "Wellaune": (51.5713, 12.5564),
+    "Tiefensee": (51.5819, 12.5294), "Brösen": (51.5482, 12.5299), "Laußig": (51.5458, 12.6306), "Pristäblich": (51.5658, 12.6049), "Görschlitz": (51.578, 12.6499),
+    "Durchwehna": (51.6204, 12.6621), "Authausen": (51.5917, 12.6789), "Kossa": (51.6167, 12.6833), "Gruna": (51.5283, 12.6183), "Pressel": (51.579, 12.7043),
+    "Zschepplin": (51.5017, 12.6036), "Glaucha": (51.5512, 12.5828), "Hohenprießnitz": (51.5327, 12.5972), "Noitzsch": (51.527, 12.5549), "Löbnitz": (51.594, 12.464),
+    "Roitzschjora": (51.5919, 12.4864), "Reibitz": (51.556, 12.4576), "Scholitz": (51.546, 12.4852), "Badrina": (51.5401, 12.4866), "Lindenhayn": (51.5171, 12.4973), "Wöllnau": (51.5436, 12.7035),
+}
 PLZEN = {"Bad Düben": ("04849",), "Laußig": ("04838", "04849"), "Zschepplin": ("04838",), "Löbnitz": ("04509",), "Muldestausee": ("06774",), "Bad Schmiedeberg": ("06905",),
          "Gräfenhainichen": ("06772", "06773", "06774"), "Schönwölkau": ("04509",), "Doberschütz": ("04838",)}
 GEMEINDE = {teil: g for g, teile in ORTE.items() for teil in teile}
@@ -82,9 +90,9 @@ def entfernung(name):
     return ORTE.get(GEMEINDE.get(teil), {}).get(teil)
 
 
-def luftlinie(breite, laenge):
-    b, l = radians(breite - MITTE[0]), radians(laenge - MITTE[1])
-    return 12742 * asin(sqrt(sin(b / 2) ** 2 + cos(radians(MITTE[0])) * cos(radians(breite)) * sin(l / 2) ** 2))
+def luftlinie(breite, laenge, zu=MITTE):
+    b, l = radians(breite - zu[0]), radians(laenge - zu[1])
+    return 12742 * asin(sqrt(sin(b / 2) ** 2 + cos(radians(zu[0])) * cos(radians(breite)) * sin(l / 2) ** 2))
 
 
 def drin(km):

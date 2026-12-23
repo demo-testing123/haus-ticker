@@ -87,6 +87,30 @@ def haken(text):
     return ([f"erst in {spaeter[1]} Jahren bezugsfrei"] if spaeter else []) + [wort for muster, wort in _HAKEN if re.search(muster, text, re.I)]
 
 
+_AUSSTATTUNG = {
+    "fussboden": r"fu(?:ß|ss)bodenheizung|\bFBH\b",
+    "solar": r"photovoltai|\bPV[- ]?(?:Anlage|Module?)\b|solar(?:anlage|therm|kollektor|modul|strom|dach|heizung)|(?:Befeuerung|Energieträger):? \| [^|]*\bsolar\b",
+    "keller": r"(?<!erd)keller(?!berg|stra(?:ß|ss)e|str\.|ersatz|meister|weg|mann)",  # auch unterkellert, Teilkeller, Kellergeschoss
+}
+_FEHLT_DAVOR = re.compile(r"\b(?:kein(?:e|en|er)?|ohne|nicht)\s+(?:\w+\s+)?\w*$", re.I)
+_FEHLT_DANACH = re.compile(r"^\w*:?\s*\|?\s*(?:nein|nicht vorhanden)\b", re.I)
+_NUR_MOEGLICH = re.compile(r"(?:möglich\w*|denkbar|nachrüst\w*|vorbereite\w*|vorbereitung|geplant|geeignet|vorgesehen)", re.I)
+
+
+def ausstattung(text):
+    """{'keller': True}: steht in der Anzeige. False: ausdrücklich nicht vorhanden. Fehlt der Eintrag, sagt die Anzeige nichts dazu."""
+    text, e = text or "", {}
+    for name, muster in _AUSSTATTUNG.items():
+        for m in re.finditer(muster, text, re.I):
+            davor, danach = re.split(r"[.|•*]", text[max(0, m.start() - 45):m.start()])[-1], text[m.end():m.end() + 45]
+            if _FEHLT_DAVOR.search(davor) or _FEHLT_DANACH.search(danach):
+                e.setdefault(name, False)
+            elif name == "keller" or not _NUR_MOEGLICH.search(davor + " " + re.split(r"[.|•*,]", danach)[0]):
+                e[name] = True
+                break
+    return e
+
+
 def _funde(liste, text):
     return [grund for muster, grund in liste if re.search(muster, text, re.I)]
 

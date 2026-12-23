@@ -32,13 +32,19 @@
   <main id="inhalt" tabindex="-1">
     <section id="s-haeuser" hidden aria-label="Häuser">
       <div id="neues" class="neues" hidden></div>
-      <details class="filterkasten" id="filterkasten"><summary><b>Filter und Sortierung</b><span id="filter-aktiv"></span></summary>
+      <details class="filterkasten" id="filterkasten"><summary><b>Filter und Checkliste</b><span id="filter-aktiv"></span></summary>
       <form class="filter" id="filter" aria-label="Filter">
         <label>Umkreis<select name="umkreis"><option value="">10 km um Bad Düben</option><option value="5">5 km um Bad Düben</option><option value="0">nur Bad Düben</option></select></label>
         <label>Preis bis<select name="preis"><option value="">egal</option><option value="100000">100.000 €</option><option value="150000">150.000 €</option><option value="200000">200.000 €</option><option value="250000">250.000 €</option><option value="300000">300.000 €</option><option value="400000">400.000 €</option></select></label>
         <label>Wohnfläche ab<select name="flaeche"><option value="">egal</option><option value="80">80 m²</option><option value="100">100 m²</option><option value="120">120 m²</option><option value="150">150 m²</option><option value="200">200 m²</option></select></label>
         <label>Hausart<select name="art"><option value="">alle</option></select></label>
         <label>Sortierung<select name="sort"><option value="neu">Neueste zuerst</option><option value="preis">Preis aufsteigend</option><option value="qm">Preis je m²</option><option value="grund">Größtes Grundstück</option><option value="nah">Nächste zuerst</option></select></label>
+        <fieldset class="checkliste"><legend>Checkliste: Was soll das Haus haben?</legend>
+          <label>Nicht älter als<select name="alter"><option value="">egal</option></select></label>
+          <label class="haken"><input type="checkbox" name="fussboden"> Fußbodenheizung</label>
+          <label class="haken"><input type="checkbox" name="solar"> Solaranlage</label>
+          <label class="haken"><input type="checkbox" name="keller"> Keller</label>
+        </fieldset>
         <label class="haken"><input type="checkbox" name="ohnegasoel"> Gas und Öl ausblenden</label>
         <label class="haken"><input type="checkbox" name="ohnesanierung"> Sanierungsfälle ausblenden</label>
         <label class="haken"><input type="checkbox" name="freizeit"> Wochenendhäuser zeigen</label>
@@ -65,7 +71,8 @@
       <div id="anleitung"><h2>App installieren</h2>
         <dl><dt>Android</dt><dd>In Chrome auf ⋮ tippen, dann „App installieren“ oder „Zum Startbildschirm hinzufügen“.</dd><dt>iPhone, iPad</dt><dd>In Safari auf Teilen tippen, dann „Zum Home-Bildschirm“.</dd><dt>Windows</dt><dd>In Chrome oder Edge auf das Installieren-Symbol rechts in der Adressleiste klicken.</dd></dl></div>
       <h2>Vor dem Kauf prüfen</h2>
-      <p class="fliess">Bad Düben, Löbnitz und mehrere Orte ringsum liegen an der Mulde. In den amtlichen Karten siehst du kostenlos, ob ein Grundstück bei Hochwasser gefährdet ist und was der Boden dort wert ist. Die genaue Adresse steht in der Anzeige oder kommt vom Anbieter.</p>
+      <p class="fliess">Bad Düben, Löbnitz und mehrere Orte ringsum liegen an der Mulde. Für Häuser in Sachsen gleicht der Ticker die Lage mit den amtlichen Hochwasserkarten ab. Nennt die Anzeige keine Adresse, steht „vermutlich“ dabei oder nur etwas zum Ort. „Kein Hochwassergebiet“ heißt: Auf diesen Karten ist dort nichts eingezeichnet. Starkregen und kleine Bäche fehlen darin. Verlass dich vor dem Kauf auf die Karte und die Auskunft der Gemeinde.</p>
+      <p class="fliess leise">Hochwasserdaten: Sächsisches Landesamt für Umwelt, Landwirtschaft und Geologie, Abruf Dezember 2026.</p>
       <ul class="pruefen" id="pruefen"></ul>
       <h2>Quellen</h2><ul class="quellen" id="quellen"></ul>
       <h2>Selbst nachsehen</h2>

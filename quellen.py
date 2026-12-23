@@ -70,7 +70,7 @@ def adresse(x):
 
 def haus(url, titel, **k):
     h = dict(url=url, titel=titel, text="", preis=None, wohnflaeche=None, grundstueck=None, zimmer=None, baujahr=None,
-             typ="", ort="Bad Düben", plz=PLZ, anbieter=[], eingestellt=None, bauzustand="", energieklasse="", bild=None, fotos=[], ortsteil=None, km=None)
+             typ="", ort="Bad Düben", plz=PLZ, anbieter=[], eingestellt=None, bauzustand="", energieklasse="", bild=None, fotos=[], ortsteil=None, km=None, punkt=None, adresse=False, az=None)
     h.update(k)
     return h
 
@@ -93,6 +93,7 @@ def immowelt(t):
         if not wo or a.get("city") not in ORTE:
             continue  # außerhalb des Umkreises
         wo["ortsteil"] = teil if teil in ORTE[wo["ort"]] else None
+        wo["adresse"] = bool(a.get("street"))  # die Straße selbst bleibt draußen
         roh, hf, b = c.get("rawData", {}), c.get("hardFacts", {}), c.get("mainDescription") or {}
         fl = roh.get("surface") or {}
         p = c.get("provider") or {}
@@ -239,8 +240,26 @@ def zvg(t):
             continue
         liste.append(haus(
             "https://www.zvg-portal.de/index.php?button=Termine%20suchen#" + (az or "").replace(" ", ""),
-            f"Zwangsversteigerung {az}: {objekt[:110]}", **wo, text=k[:400] + " Bestandsimmobilie",
+            f"Zwangsversteigerung {az}: {objekt[:110]}", **wo, az=az, text=k[:400] + " Bestandsimmobilie",
             preis=zahl(such(r"Verkehrswert in € ([\d.,]+)", k)), anbieter=["Amtsgericht"], versteigerung=such(r"Termin (\w+, [\d. \w]+20\d\d)", k)))
+    return liste
+
+
+def zvg24(t):
+    """Zweiter Weg zu den Zwangsversteigerungen: Das Justizportal nimmt von GitHubs Servern oft keine Verbindung an."""
+    if "Zwangsversteigerungen" not in t:
+        raise ValueError("Trefferliste nicht gefunden, Seitenaufbau geändert?")
+    liste = []
+    for k in re.split(r'(?=<article class="group)', ohne_ballast(t))[1:]:
+        url, titel, x = such(r'href="(https://www\.zvg24\.net/zwangsversteigerung/amtsgericht/[^"]+)"', k), text(such(r"<h2[^>]*>(.*?)</h2>", k) or ""), text(k)
+        wo = lage(such(r"(\d{5} [^·€|]{2,60}) · Amtsgericht", x))
+        if not url or not wo or not re.search(r"haus|hälfte|hof\b", titel, re.I) or re.search(r"rohbau|hofräume", titel, re.I):
+            continue
+        az = re.search(r"/(\d+)-k-(\d+)-(\d+)/", url)
+        az = az and f"{az[1]} K {az[2]}/{az[3]}"
+        wert = lambda feld: zahl(such(rf"{feld} ([\d.,]+) m²", x))
+        liste.append(haus(url, f"Zwangsversteigerung {az}: {titel[:110]}", **wo, az=az, text="Bestandsimmobilie", preis=preis(x), wohnflaeche=wert(r"Wfl\."), grundstueck=wert(r"Grundst\."),
+                          anbieter=["Amtsgericht"], versteigerung=such(r"Termin (\d\d\.\d\d\.\d{4})", x)))  # das Bild ist ein Musterbild
     return liste
 
 
@@ -381,7 +400,7 @@ def sparkasse(t):
             f"https://immobilien.sparkasse.de/expose/{e['id']}.html", text(e["title"]), **wo, preis=preis(e.get("price") or ""), wohnflaeche=werte.get("livingSpace"),
             grundstueck=werte.get("propertySpace"), zimmer=werte.get("roomNumber"), bild=next(iter(e.get("images") or []), None))
         if e.get("lat") and e.get("lng"):
-            liste[e["id"]]["km"] = luftlinie(e["lat"], e["lng"])
+            liste[e["id"]].update(km=luftlinie(e["lat"], e["lng"]), punkt=(e["lat"], e["lng"]))
     return list(liste.values())
 
 
@@ -473,17 +492,22 @@ def details(url, t):
     d = dict(baujahr=int(jahr) if jahr else None, grundstueck=zahl(such(r"Grundstück(?:sfläche| ca\.)?:? \| ~?([\d.,]+) m²", x)),
              wohnflaeche=zahl(such(r"Wohnfläche(?: ca\.)?:? \| ~?([\d.,]+) m²(?! (?:\| )?Grundst)", x)), haustyp=such(r"Haustyp \| ([^|]+)", x),
              zustand=(such(r"(?:Objektz|\| Z)ustand:? \| ([^|]+)", x) or "").strip())
+    punkt, merkmale = None, ""
     vermietet = " vermietet" if "| Aktuell vermietet |" in x + " |" else ""  # Häkchen bei Kleinanzeigen
     if "kleinanzeigen.de" in url:
         volltext = text(such(r'id="viewad-description-text"[^>]*>(.*?)</p>', t) or "")
         d["beschreibung"] = volltext[:3000]
         galerie = [such(r'"(https://img\.kleinanzeigen\.de/api/v1/prod-ads/images/[^"?]+)', g) for g in re.split(r'class="galleryimage-element(?: [^"]*)?"\s+data-ix', t)[1:]]
         d["fotos"] = [f"{f}?rule=$_59.AUTO" for f in dict.fromkeys(filter(None, galerie))][:MAX_FOTOS]
+        merkmale = " | ".join(re.findall(r'<li[^>]*class="[^"]*checktag[^"]*"[^>]*>\s*([^<]+)', t))
         x += " | " + volltext
+        if such(r'id="street-address"[^>]*>\s*([^<\s])', t):  # nur mit Straße ist die Koordinate genau, sonst liegt sie irgendwo im Ort
+            punkt = tuple(float(such(rf'og:{k}" content="([\d.]+)', t) or 0) for k in ("latitude", "longitude")) + (True,)
     else:
         volltext = x.replace(" | ", " ")
     d = {k: (v.strip() if isinstance(v, str) else v) for k, v in d.items() if (v or k == "fotos") and v != "No information"}
-    return dict(d, heizung=heizung.erkennen(volltext), ortsteil=ortsteil("", volltext), hinweise=bestand.haken(volltext + vermietet), sanierung=bestand.sanierung(volltext), **provision(x))
+    return dict(d, heizung=heizung.erkennen(volltext), ortsteil=ortsteil("", volltext), hinweise=bestand.haken(volltext + vermietet), ausstattung=bestand.ausstattung(f"{volltext} | {merkmale}" if merkmale else x if "kleinanzeigen.de" not in url else volltext),
+                punkt=punkt if punkt and all(punkt) else None, sanierung=bestand.sanierung(volltext), **provision(x))
 
 
 def provision(x):
@@ -551,6 +575,9 @@ QUELLEN = [
          abrufe=["https://www.1a-immobilienmarkt.de/suchen/bad-dueben/haus-kaufen.html"]),
     dict(id="zvg", name="ZVG-Portal der Justiz", art="Zwangsversteigerungen", leser=zvg, leer_ok=True, start="https://www.zvg-portal.de/index.php?button=Termine%20suchen",
          abrufe=[("https://www.zvg-portal.de/index.php?button=Suchen", dict(_ZVG, land_abk=land, plz=plz)) for land, plz in (("sn", "04849"), ("sn", "04838"), ("sn", "04509"), ("st", "06774"), ("st", "06905"), ("st", "06772"))]),
+    dict(id="zvg24", name="Zvg24", art="Zwangsversteigerungen, Ersatz für das Justizportal", leser=zvg24, leer_ok=True, start="https://www.zvg24.net/zwangsversteigerung/bad-dueben",
+         abrufe=["https://www.zvg24.net/zwangsversteigerung/bad-dueben"] + [f"https://www.zvg24.net/zwangsversteigerung/bad-dueben?page={n}" for n in (2, 3, 4)],
+         seiten=lambda t: int(such(r"Seite \d+ von (\d+)", text(t)) or 1)),
     dict(id="kip", name="Kommunales Immobilienportal", art="Stadt Bad Düben", leser=kip, leer_ok=True, start="https://www.kip.net/sachsen/bad-dueben",
          abrufe=["https://www.kip.net/sachsen/bad-dueben"]),
 ]

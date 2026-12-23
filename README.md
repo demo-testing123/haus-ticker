@@ -19,8 +19,9 @@ Von Hand starten: Reiter *Actions* → *Ticker aktualisieren* → *Run workflow*
 ## Regeln
 
 - `robots.txt` wird vor jedem Abruf geprüft (`robots.py`, mit Platzhaltern). Lehnt ein Anbieter ab, wird das nicht umgangen. Er steht dann nur als Link auf der Seite.
-- Kleinanzeigen und Trovit weisen GitHubs Server zeitweise ab. Ein Lauf vom eigenen PC (`python sammeln.py`, dann committen und pushen) frischt sie auf. Ihre Anzeigen gelten danach noch zehn Tage.
+- Kleinanzeigen, Trovit und Regionalimmobilien24 weisen GitHubs Server zeitweise ab. Ein Lauf vom eigenen PC (`python sammeln.py`, dann committen und pushen) frischt sie auf. Ihre Anzeigen gelten danach noch zehn Tage.
 - Sammelsuchen zeigen wechselnde Ausschnitte. Fehlt eine Anzeige nur dort, gilt sie noch zwei Tage weiter (`SAMMEL_TAGE`).
+- Das Justizportal (zvg-portal.de) nimmt von GitHubs Servern oft keine Verbindung an. Zwangsversteigerungen kommen darum auch über zvg24.net, gleiche Aktenzeichen werden zusammengeführt.
 - Höchstens ein Abruf alle 2,5 Sekunden je Anbieter.
 - Gespeichert werden Eckdaten und der Link zum Original. Keine Beschreibungstexte, keine Namen von Privatleuten.
 - Bis zu 15 Fotos je Haus kommen aus der Immowelt-Trefferliste oder dem Kleinanzeigen-Exposé, Siegel und Logos werden ausgelassen. Fotos werden nicht kopiert: Gespeichert ist nur die Adresse, das Gerät lädt sie direkt vom Portal. Fehlt ein Foto oder sperrt das Portal, erscheint ein Platzhalter.
@@ -40,3 +41,14 @@ python -m http.server 8779 --directory docs
 ```
 
 Es wird nur die Python-Standardbibliothek gebraucht. Mit `HAUSTICKER_ZWISCHENSPEICHER=<Ordner>` werden Seiten nur einmal geholt.
+
+## Hochwasser
+
+- `hochwasser.bin` ist ein Raster der amtlichen Karten Sachsens (LfULG, [Kartendienst](https://luis.sachsen.de/arcgis/rest/services/wasser)): Gefährdung bei 20- und 100-jährlichem und bei Extremhochwasser, Deichschutz, festgesetzte Überschwemmungsgebiete, überflutete Flächen 2002 und 2013. Ein Bildpunkt ist rund 6 x 9 m groß. Der Ticker fragt den Kartendienst im Betrieb nicht ab.
+- Einmal im Jahr erneuern: `python hochwasserkarte.py` (braucht numpy und Pillow), danach `STAND` in `hochwasser.py` ändern.
+- „Genau“ heißt: Die Anzeige nennt die Straße. Sonst zählt der ungefähre Punkt mit 300 m Umkreis, ohne Punkt nur der Ort. Koordinaten und Straßen werden nicht gespeichert, nur das Ergebnis.
+- Sachsen-Anhalt schließt automatische Abrufe seiner Hochwasserkarten per robots.txt aus. Dort führt ein Link zur Karte.
+
+## Checkliste
+
+Fußbodenheizung, Solaranlage und Keller liest `bestand.ausstattung` aus Text und Ausstattungsliste der Anzeigen. Sagt eine Anzeige nichts dazu, steht das Haus unter „ohne Angabe“ und verschwindet nicht.

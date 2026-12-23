@@ -48,6 +48,8 @@ main{overflow-y:auto;overscroll-behavior:contain;padding:0 16px calc(var(--menue
 .filter label{font-size:14px;color:var(--leise);display:grid;gap:3px}
 .filter select{width:100%;min-height:44px;color:var(--tinte);background:var(--flaeche);border:1px solid var(--linie);border-radius:8px;padding:8px 10px;font-size:16px}
 .filter .haken{grid-column:1/-1;display:flex;align-items:center;gap:10px;min-height:44px;color:var(--tinte);font-size:16px}
+.checkliste{grid-column:1/-1;margin:4px 0 0;padding:6px 14px 8px;border:1px solid var(--linie);border-radius:10px;display:grid;gap:4px 16px}
+.checkliste legend{padding:0 6px;font-size:16px;font-weight:600;color:var(--tinte)}
 .haken input{flex:none;width:22px;height:22px;accent-color:var(--link)}
 .zahl{margin:0 0 8px;font-size:15px;color:var(--leise)}
 h2{font:700 23px/1.2 var(--schmal);margin:22px 0 10px}
@@ -148,8 +150,11 @@ header{padding-top:14px;padding-bottom:0;display:grid;grid-template-columns:1fr 
 main{padding-bottom:32px}
 .filterkasten{border:0;background:none;margin:14px 0 6px}.filterkasten summary{display:none}
 .filter{grid-template-columns:repeat(4,1fr);padding:0}.filter .haken,.filter .knopf,.filter label:first-child{grid-column:auto}
+.checkliste{grid-template-columns:repeat(4,1fr);align-items:end;padding-bottom:12px}
 .haus{display:flex}.haus .text{display:block}.haus .haken-zeile,.haus .merkmale,.haus .notiz{margin:0 0 2px}.haus .notiz{margin-top:5px}
 .foto{width:150px}
 .mehr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding-bottom:22px}
 .blatt h3{margin-top:0}
 }
+.liste .vielleicht{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}.vielleicht span{flex:1 1 14em}
+.punkt{display:block}

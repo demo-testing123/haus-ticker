@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T15:29:24+00:00",
+ "stand": "2026-12-23T15:59:03+00:00",
  "ort": "Bad Düben",
  "plz": "04849",
  "umkreis": 10,
@@ -13,7 +13,7 @@
    "anzahl": 13,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "fn",
@@ -24,7 +24,7 @@
    "anzahl": 4,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "prill",
@@ -35,7 +35,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "willuhn",
@@ -46,7 +46,7 @@
    "anzahl": 8,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "maklerkontor",
@@ -57,7 +57,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "bhimmo",
@@ -68,7 +68,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "immowelt",
@@ -79,7 +79,7 @@
    "anzahl": 226,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "sparkasse",
@@ -90,7 +90,7 @@
    "anzahl": 116,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "kleinanzeigen",
@@ -101,7 +101,7 @@
    "anzahl": 121,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "ohnemakler",
@@ -112,7 +112,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "engel",
@@ -123,18 +123,18 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "regio24",
    "name": "Regionalimmobilien24",
    "art": "Portal",
    "start": "https://www.regionalimmobilien24.de/nordsachsen/bad-dueben/kaufen/haus/",
-   "ok": false,
-   "anzahl": 0,
-   "hinweis": "Anbieter lehnt den Abruf ab (428)",
-   "vollstaendig": false,
-   "letzter_erfolg": "2026-12-23T15:26:17+00:00"
+   "ok": true,
+   "anzahl": 9,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "immosuchmaschine",
@@ -145,7 +145,7 @@
    "anzahl": 46,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "trovit",
@@ -156,7 +156,7 @@
    "anzahl": 64,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "immobilo",
@@ -167,7 +167,7 @@
    "anzahl": 55,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "nestoria",
@@ -175,10 +175,10 @@
    "art": "Sammelsuche",
    "start": "https://www.nestoria.de/immobilien/kaufen/bad-dueben",
    "ok": true,
-   "anzahl": 49,
+   "anzahl": 50,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "meinestadt",
@@ -189,7 +189,7 @@
    "anzahl": 55,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "markt",
@@ -200,7 +200,7 @@
    "anzahl": 60,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "1a",
@@ -211,18 +211,29 @@
    "anzahl": 10,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "zvg",
    "name": "ZVG-Portal der Justiz",
    "art": "Zwangsversteigerungen",
    "start": "https://www.zvg-portal.de/index.php?button=Termine%20suchen",
-   "ok": false,
+   "ok": true,
    "anzahl": 0,
-   "hinweis": "<urlopen error timed out>",
-   "vollstaendig": false,
-   "letzter_erfolg": "2026-12-23T15:26:17+00:00"
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
+  },
+  {
+   "id": "zvg24",
+   "name": "Zvg24",
+   "art": "Zwangsversteigerungen, Ersatz für das Justizportal",
+   "start": "https://www.zvg24.net/zwangsversteigerung/bad-dueben",
+   "ok": true,
+   "anzahl": 1,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   },
   {
    "id": "kip",
@@ -233,7 +244,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-23T15:29:24+00:00"
+   "letzter_erfolg": "2026-12-23T15:59:03+00:00"
   }
  ],
  "nur_link": [
@@ -342,6 +353,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -374,7 +387,7 @@
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -404,6 +417,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -436,7 +451,7 @@
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -466,6 +481,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -498,7 +515,7 @@
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -528,6 +545,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -560,7 +579,7 @@
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -608,6 +627,13 @@
    ],
    "zustand": "teilsaniert",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": true
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -646,7 +672,7 @@
    ],
    "eingestellt": "2026-12-21",
    "entdeckt": "2026-12-22T16:42:28+00:00",
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": []
   },
@@ -670,6 +696,11 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -694,7 +725,7 @@
    ],
    "eingestellt": "2026-12-17",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -737,6 +768,13 @@
    "hinweise": [
     "baufällig"
    ],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "frei",
+    "genau": false,
+    "nahe": 300,
+    "nahe_stufe": "hoch"
+   },
    "provision": 0,
    "versteigerung": null,
    "plz": "04849",
@@ -781,7 +819,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -831,6 +869,15 @@
    "hinweise": [
     "ganz oder teilweise vermietet"
    ],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false,
+    "nahe": 300,
+    "nahe_stufe": "hoch"
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -887,7 +934,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -928,6 +975,13 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "",
@@ -996,7 +1050,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1032,6 +1086,13 @@
    ],
    "zustand": "sanierungsbedürftig",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
@@ -1088,7 +1149,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1118,6 +1179,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1158,7 +1221,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1186,6 +1249,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1204,7 +1269,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1232,6 +1297,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1250,7 +1317,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1280,6 +1347,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1326,7 +1395,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1356,6 +1425,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -1406,7 +1477,7 @@
    ],
    "eingestellt": "2026-12-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1436,6 +1507,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": 0,
    "versteigerung": null,
    "plz": "04849",
@@ -1492,7 +1565,7 @@
    ],
    "eingestellt": "2026-12-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1536,6 +1609,13 @@
    ],
    "zustand": "gepflegt",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04838",
@@ -1580,7 +1660,7 @@
    ],
    "eingestellt": "2026-12-09",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1627,6 +1707,15 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "solar": true,
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04509",
@@ -1653,7 +1742,7 @@
    ],
    "eingestellt": "2026-12-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1701,6 +1790,11 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "frei",
+    "genau": false
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
@@ -1757,7 +1851,7 @@
    ],
    "eingestellt": "2026-12-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1784,7 +1878,7 @@
    "bilder": [
     "https://mms.immowelt.de/6/8/3/f/683fb468-9564-442c-a55a-d1e3f029ddb2.jpg?w=525&h=394",
     "https://cdnihddipa.cloudimg.io/6/8/3/f/683fb468-9564-442c-a55a-d1e3f029ddb2.jpg?ci_seal=be70d1b49f9679b93bd7f695e04b8dcfb7f10c5a",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93698b4b-2060-4d7e-a392-d21385024c65?rule=$_2.AUTO"
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93698b4b-2060-4d7e-a392-d21385024c65?rule=$_59.AUTO"
    ],
    "fotos": [
     "https://mms.immowelt.de/6/8/3/f/683fb468-9564-442c-a55a-d1e3f029ddb2.jpg",
@@ -1805,6 +1899,13 @@
    ],
    "zustand": "sanierungsbedürftig",
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "frei",
+    "genau": true,
+    "nahe": 100,
+    "nahe_stufe": "hoch"
+   },
    "provision": 4.44,
    "versteigerung": null,
    "plz": "04849",
@@ -1868,7 +1969,7 @@
    ],
    "eingestellt": "2026-11-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1897,6 +1998,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "06905",
@@ -1923,7 +2026,7 @@
    ],
    "eingestellt": "2026-11-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -1952,6 +2055,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04838",
@@ -1976,7 +2081,7 @@
    ],
    "eingestellt": "2026-11-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2005,6 +2110,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "06905",
@@ -2031,7 +2138,7 @@
    ],
    "eingestellt": "2026-11-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2060,6 +2167,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04838",
@@ -2084,7 +2193,7 @@
    ],
    "eingestellt": "2026-11-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2132,6 +2241,13 @@
    ],
    "zustand": "sanierungsbedürftig",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": true
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
@@ -2172,7 +2288,7 @@
    ],
    "eingestellt": "2026-11-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": []
   },
@@ -2197,6 +2313,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2235,7 +2353,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2265,6 +2383,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2320,7 +2440,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": "2026-12-22T23:52:25+00:00",
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2350,6 +2470,8 @@
    "fotos": [],
    "zustand": "sanierungsbedürftig",
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2400,7 +2522,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2430,6 +2552,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2474,7 +2598,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2503,6 +2627,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2541,7 +2667,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2571,6 +2697,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2621,7 +2749,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2651,6 +2779,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2701,7 +2831,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2731,6 +2861,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2775,7 +2907,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2804,6 +2936,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2848,7 +2982,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2878,6 +3012,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -2932,7 +3068,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -2962,6 +3098,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3022,7 +3160,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3052,6 +3190,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3104,7 +3244,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3134,6 +3274,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3189,7 +3331,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3219,6 +3361,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3284,7 +3428,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3332,6 +3476,11 @@
    ],
    "zustand": "modernisiert",
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "solar": true
+   },
+   "wasser": null,
    "provision": 3.57,
    "versteigerung": null,
    "plz": "06774",
@@ -3376,7 +3525,7 @@
    ],
    "eingestellt": "2026-11-11",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3424,6 +3573,10 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "06774",
@@ -3456,7 +3609,7 @@
    ],
    "eingestellt": "2026-11-10",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3504,6 +3657,13 @@
    ],
    "zustand": "renovierungsbedürftig",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false
+   },
    "provision": 0,
    "versteigerung": null,
    "plz": "04849",
@@ -3548,7 +3708,7 @@
    ],
    "eingestellt": "2026-11-06",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3578,6 +3738,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3614,7 +3776,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3654,6 +3816,15 @@
    "hinweise": [
     "Denkmal"
    ],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false,
+    "nahe": 300,
+    "nahe_stufe": "hoch"
+   },
    "provision": 5.95,
    "versteigerung": null,
    "plz": "04849",
@@ -3692,7 +3863,7 @@
    ],
    "eingestellt": "2026-10-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3742,6 +3913,13 @@
    "hinweise": [
     "ganz oder teilweise vermietet"
    ],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "frei",
+    "genau": false,
+    "nahe": 300,
+    "nahe_stufe": "hoch"
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04838",
@@ -3780,7 +3958,7 @@
    ],
    "eingestellt": "2026-10-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3810,6 +3988,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04838",
@@ -3840,7 +4020,7 @@
    ],
    "eingestellt": "2026-10-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3870,6 +4050,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -3946,7 +4128,7 @@
    ],
    "eingestellt": "2026-10-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -3994,6 +4176,14 @@
    ],
    "zustand": "saniert",
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false
+   },
    "provision": 2.5,
    "versteigerung": null,
    "plz": "04849",
@@ -4038,7 +4228,7 @@
    ],
    "eingestellt": "2026-10-01",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4068,6 +4258,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4112,7 +4304,7 @@
    ],
    "eingestellt": "2026-09-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4164,6 +4356,16 @@
    ],
    "zustand": "modernisiert",
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false,
+    "nahe": 300,
+    "nahe_stufe": "deich"
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04509",
@@ -4202,7 +4404,7 @@
    ],
    "eingestellt": "2026-09-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4250,6 +4452,15 @@
    ],
    "zustand": "gepflegt",
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "solar": true
+   },
+   "wasser": {
+    "stufe": "hoch",
+    "genau": false,
+    "tiefe": "bis 0,5 m"
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4288,7 +4499,7 @@
    ],
    "eingestellt": "2026-09-10",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4336,6 +4547,13 @@
    ],
    "zustand": "gepflegt",
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": true
+   },
    "provision": 3.0,
    "versteigerung": null,
    "plz": "04849",
@@ -4392,7 +4610,7 @@
    ],
    "eingestellt": "2026-09-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4422,6 +4640,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "06774",
@@ -4451,7 +4671,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4481,6 +4701,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "06774",
@@ -4510,7 +4732,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4540,6 +4762,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "06774",
@@ -4573,7 +4797,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4603,6 +4827,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "06774",
@@ -4632,7 +4858,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4676,6 +4902,11 @@
    ],
    "zustand": "renovierungsbedürftig",
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04509",
@@ -4696,7 +4927,7 @@
    ],
    "eingestellt": "2026-08-06",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4726,6 +4957,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4758,7 +4991,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4788,6 +5021,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4820,7 +5055,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4868,6 +5103,13 @@
    ],
    "zustand": "gepflegt",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -4906,7 +5148,7 @@
    ],
    "eingestellt": "2026-07-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -4954,6 +5196,14 @@
    ],
    "zustand": "modernisierungsbedürftig",
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": true
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
@@ -4998,7 +5248,7 @@
    ],
    "eingestellt": "2026-07-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5046,6 +5296,17 @@
    ],
    "zustand": "gepflegt",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "deich",
+    "genau": true,
+    "tiefe": "0,5 bis 1 m",
+    "jahre": [
+     2002
+    ]
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
@@ -5084,7 +5345,7 @@
    ],
    "eingestellt": "2026-07-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5114,6 +5375,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -5152,7 +5415,7 @@
    ],
    "eingestellt": "2026-07-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5182,6 +5445,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -5224,7 +5489,7 @@
    ],
    "eingestellt": "2026-07-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5254,6 +5519,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -5298,7 +5565,7 @@
    ],
    "eingestellt": "2026-07-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5332,6 +5599,15 @@
    ],
    "zustand": "sanierungsbedürftig",
    "hinweise": [],
+   "ausstattung": {
+    "keller": false
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false,
+    "nahe": 300,
+    "nahe_stufe": "hoch"
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -5370,7 +5646,7 @@
    ],
    "eingestellt": "2026-07-13",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5409,6 +5685,10 @@
    ],
    "zustand": "saniert",
    "hinweise": [],
+   "ausstattung": {
+    "solar": true
+   },
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "06774",
@@ -5435,7 +5715,7 @@
    ],
    "eingestellt": "2026-06-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5483,6 +5763,16 @@
    ],
    "zustand": "gepflegt",
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": true,
+    "nahe": 100,
+    "nahe_stufe": "hoch"
+   },
    "provision": 2.5,
    "versteigerung": null,
    "plz": "",
@@ -5533,7 +5823,7 @@
    ],
    "eingestellt": "2026-06-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5581,6 +5871,8 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": 4.76,
    "versteigerung": null,
    "plz": "06774",
@@ -5613,7 +5905,7 @@
    ],
    "eingestellt": "2026-06-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5643,6 +5935,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -5692,7 +5986,7 @@
    ],
    "eingestellt": "2026-06-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5740,6 +6034,15 @@
    ],
    "zustand": "gepflegt",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": true,
+    "nahe": 100,
+    "nahe_stufe": "hoch"
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
@@ -5790,7 +6093,7 @@
    ],
    "eingestellt": "2026-05-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5838,6 +6141,15 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false,
+    "nahe": 300,
+    "nahe_stufe": "hoch"
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04838",
@@ -5882,7 +6194,7 @@
    ],
    "eingestellt": "2026-05-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -5928,6 +6240,13 @@
    ],
    "zustand": "saniert",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
@@ -5972,7 +6291,7 @@
    ],
    "eingestellt": "2026-05-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6020,6 +6339,15 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "selten",
+    "genau": true,
+    "nahe": 25,
+    "nahe_stufe": "hoch"
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
@@ -6064,7 +6392,7 @@
    ],
    "eingestellt": "2026-05-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6112,6 +6440,10 @@
    ],
    "zustand": "sanierungsbedürftig",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": null,
    "provision": 3.57,
    "versteigerung": null,
    "plz": "06774",
@@ -6144,7 +6476,7 @@
    ],
    "eingestellt": "2026-04-24",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6189,6 +6521,15 @@
    ],
    "zustand": "gepflegt",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false,
+    "nahe": 300,
+    "nahe_stufe": "hoch"
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04838",
@@ -6233,7 +6574,7 @@
    ],
    "eingestellt": "2026-04-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6281,6 +6622,15 @@
    ],
    "zustand": "modernisiert",
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "solar": true,
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": true
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -6313,7 +6663,7 @@
    ],
    "eingestellt": "2026-02-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6343,6 +6693,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -6381,7 +6733,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6411,6 +6763,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -6449,7 +6803,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6479,6 +6833,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -6523,7 +6879,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6553,6 +6909,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -6591,7 +6949,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6621,6 +6979,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -6665,7 +7025,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6695,6 +7055,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04838",
@@ -6739,7 +7101,7 @@
    ],
    "eingestellt": "2026-02-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6789,6 +7151,11 @@
    ],
    "zustand": "modernisiert",
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "solar": true
+   },
+   "wasser": null,
    "provision": 3.0,
    "versteigerung": null,
    "plz": "06774",
@@ -6821,7 +7188,7 @@
    ],
    "eingestellt": "2026-01-22",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6867,6 +7234,11 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "frei",
+    "genau": false
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
@@ -6899,7 +7271,7 @@
    ],
    "eingestellt": "2025-10-23",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -6948,6 +7320,11 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "frei",
+    "genau": true
+   },
    "provision": 5.83,
    "versteigerung": null,
    "plz": "04849",
@@ -6986,7 +7363,7 @@
    ],
    "eingestellt": "2025-07-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7015,6 +7392,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -7041,7 +7420,7 @@
    ],
    "eingestellt": "2024-03-21",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7071,6 +7450,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -7115,7 +7496,7 @@
    ],
    "eingestellt": "2024-01-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7144,6 +7525,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04509",
@@ -7170,7 +7553,7 @@
    ],
    "eingestellt": "2023-03-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7199,6 +7582,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -7225,7 +7610,7 @@
    ],
    "eingestellt": "2022-01-19",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7255,6 +7640,8 @@
    "fotos": [],
    "zustand": "modernisiert",
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": 0,
    "versteigerung": null,
    "plz": "04849",
@@ -7347,7 +7734,7 @@
    ],
    "eingestellt": "2021-10-11",
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7397,6 +7784,11 @@
    "hinweise": [
     "Denkmal"
    ],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": 0,
    "versteigerung": null,
    "plz": "04838",
@@ -7415,7 +7807,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7448,6 +7840,11 @@
    ],
    "zustand": "sanierungsbedürftig",
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -7466,7 +7863,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": []
   },
@@ -7512,6 +7909,13 @@
     "erst in 5 Jahren bezugsfrei",
     "Wohnrecht oder Nießbrauch"
    ],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": false
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04849",
@@ -7536,7 +7940,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7564,6 +7968,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -7582,7 +7988,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7610,6 +8016,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -7636,7 +8044,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7664,6 +8072,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -7682,7 +8092,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7710,6 +8120,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04838",
@@ -7728,7 +8140,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": []
   },
@@ -7751,6 +8163,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -7769,7 +8183,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7798,6 +8212,11 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -7822,7 +8241,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7850,6 +8269,11 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -7871,7 +8295,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": []
   },
@@ -7894,6 +8318,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -7914,7 +8340,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -7942,6 +8368,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04509",
@@ -7960,7 +8388,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8007,6 +8435,15 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "solar": true,
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": 4.76,
    "versteigerung": null,
    "plz": "04838",
@@ -8031,7 +8468,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8059,6 +8496,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "06774",
@@ -8079,7 +8518,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8108,6 +8547,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -8129,7 +8570,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8142,6 +8583,14 @@
     },
     {
      "datum": "2026-12-22",
+     "preis": 344811
+    },
+    {
+     "datum": "2026-12-23",
+     "preis": 311714
+    },
+    {
+     "datum": "2026-12-23",
      "preis": 344811
     },
     {
@@ -8179,6 +8628,11 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -8197,7 +8651,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8229,6 +8683,13 @@
    ],
    "zustand": "sanierungsbedürftig",
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "frei",
+    "genau": true,
+    "nahe": 100,
+    "nahe_stufe": "deich"
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -8247,7 +8708,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8278,6 +8739,11 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": false
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -8296,7 +8762,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": []
   },
@@ -8319,6 +8785,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -8339,7 +8807,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8367,6 +8835,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -8385,7 +8855,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8413,6 +8883,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -8439,7 +8911,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8464,16 +8936,24 @@
     "Öl"
    ],
    "bilder": [
+    "https://bilder.regionalimmobilien24.de/get-file/img/images/immo/28109557301537c0aba970858c379b31/588851541/v/480x339/crop/jpg/9884f346bd36eabe8f433dd23ca6cd2a_1795599472.jpg",
     "https://www.immosuchmaschine.de/fotos/thumbs/060/586/60586465-1795675116.jpg"
    ],
    "fotos": [],
    "zustand": "gepflegt",
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04509",
-   "ort": "Löbnitz",
-   "km": 8,
+   "ort": "Löbnitz-Roitzschjora",
+   "km": 7,
    "anbieter": [],
    "links": [
     {
@@ -8493,7 +8973,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8527,6 +9007,13 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": 0,
    "versteigerung": null,
    "plz": "04838",
@@ -8545,7 +9032,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": []
   },
@@ -8586,6 +9073,14 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": 0,
    "versteigerung": null,
    "plz": "04849",
@@ -8604,7 +9099,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8632,6 +9127,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04838",
@@ -8650,7 +9147,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": []
   },
@@ -8673,6 +9170,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -8693,7 +9192,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8739,6 +9238,14 @@
    ],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {
+    "fussboden": true,
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": 0,
    "versteigerung": null,
    "plz": "04838",
@@ -8757,7 +9264,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8785,6 +9292,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -8805,7 +9314,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8835,6 +9344,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -8867,7 +9378,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8895,6 +9406,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -8921,7 +9434,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8949,6 +9462,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04838",
@@ -8967,7 +9482,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -8995,6 +9510,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -9013,7 +9530,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -9041,6 +9558,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -9059,7 +9578,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {
@@ -9085,6 +9604,11 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
    "provision": null,
    "versteigerung": null,
    "plz": "04509",
@@ -9108,7 +9632,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": []
   },
@@ -9131,6 +9655,8 @@
    "fotos": [],
    "zustand": null,
    "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
    "provision": null,
    "versteigerung": null,
    "plz": "04849",
@@ -9149,7 +9675,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-23T15:29:24+00:00",
+   "zuletzt": "2026-12-23T15:59:03+00:00",
    "weg": null,
    "preise": [
     {

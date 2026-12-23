@@ -7,6 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 import bestand
 import heizung
+import hochwasser
 import quellen
 import sammeln
 import umkreis
@@ -270,6 +271,67 @@ class Abruf(unittest.TestCase):
         netz = Netz()
         treffer, stand = sammeln.quelle_lesen(netz, dict(id="zvg", name="", art="", start="", leser=quellen.zvg, abrufe=["https://a.de/%d" % i for i in range(6)]))
         self.assertEqual((netz.n, treffer, stand["ok"], stand["vollstaendig"]), (2, [], False, False))
+
+
+class Ausstattung(unittest.TestCase):
+    def test_erkennen(self):
+        a = bestand.ausstattung
+        self.assertEqual(a("Das Haus ist voll unterkellert. PV-Anlage (8,6 kW) | Fußbodenheizung im EG"), dict(fussboden=True, solar=True, keller=True))
+        self.assertEqual(a("Der Bau ist nicht unterkellert"), dict(keller=False))
+        self.assertEqual(a("unterkellert | nein | Solaranlage: nein"), dict(keller=False, solar=False))
+        self.assertEqual(a("Ohne Keller, keine Fußbodenheizung."), dict(keller=False, fussboden=False))
+        self.assertEqual(a("Badezimmer | Teilkeller | Garage"), dict(keller=True))
+        self.assertEqual(a("Kein Garten. Der Keller ist trocken."), dict(keller=True))
+
+    def test_nichts_erfinden(self):
+        a = bestand.ausstattung
+        self.assertEqual(a("Fußbodenbelag / Fliesen, Am Kellerberg 2, mit Erdkeller"), {})
+        self.assertEqual(a("Das Dach ist für eine Photovoltaikanlage geeignet"), {})
+        self.assertEqual(a("Vorbereitung für Solaranlage"), {})
+
+    def test_kleinanzeigen_ohne_fremde_anzeigen(self):
+        t = '<h1>Haus</h1><p id="viewad-description-text">Schönes Haus.</p><li class="checktag">Keller</li><div>Ähnliche Anzeigen: Haus mit PV-Anlage und Fußbodenheizung</div>'
+        d = quellen.details("https://www.kleinanzeigen.de/s-anzeige/1", t)
+        self.assertEqual((d["ausstattung"], d["punkt"]), (dict(keller=True), None))
+
+    def test_mehrere_anzeigen_zusammen(self):
+        a = dict(h("Altbau saniert", preis=100000, wohnflaeche=90), quelle="immowelt", ausstattung=dict(keller=False))
+        b = dict(h("Altbau", url="https://k.de/7", preis=100000, wohnflaeche=90), quelle="kleinanzeigen", ausstattung=dict(keller=True))
+        self.assertEqual(sammeln.zusammenfuehren([a, b])[0]["ausstattung"], dict(keller=True))
+
+
+class Hochwasser(unittest.TestCase):
+    def test_amtlich_gepruefte_punkte(self):
+        """Gegen die Punktabfrage des LfULG vom 23.12.2026: Muldewiese, Kirchhof am Deich, Postweg"""
+        p = hochwasser.pruefen
+        wiese = p(51.5895, 12.577, True)
+        self.assertEqual((wiese["stufe"], wiese["haeufig"], wiese["jahre"]), ("hoch", True, [2002, 2013]))
+        self.assertEqual(p(51.59284, 12.55358, True)["stufe"], "deich")
+        self.assertEqual(p(51.59658, 12.59364, True), dict(stufe="frei", genau=True))
+        self.assertIsNone(p(52.5, 13.4, True))
+
+    def test_lage_des_hauses(self):
+        lage = lambda *g: sammeln.wasserlage([dict(dict(plz="04849", punkt=None, adresse=False), **x) for x in g], "Bad Düben", None)
+        postweg = (51.59658, 12.59364)
+        self.assertEqual(lage(dict(punkt=postweg))["genau"], False)
+        self.assertEqual(lage(dict(punkt=postweg), dict(adresse=True))["genau"], True)
+        self.assertEqual(lage(dict()), dict(stufe="ort", betroffen=True))
+        self.assertEqual(lage(dict(punkt=(51.50, 12.70)))["stufe"], "ort")  # Punkt passt nicht zum Ort
+        self.assertIsNone(lage(dict(plz="06774", punkt=postweg)))           # Sachsen-Anhalt
+
+
+class Versteigerung(unittest.TestCase):
+    KARTE = """<h1>Zwangsversteigerungen in Bad Düben</h1><article class="group x"><a href="https://www.zvg24.net/zwangsversteigerung/amtsgericht/leipzig/456-k-12-25/7">Bild</a>
+      <span>118.000 €</span><h2 class="mt-1"><a>Einfamilienhaus</a></h2><p>04849 Bad Düben · Amtsgericht Leipzig</p><p>Termin 05.02.2027 Wfl. 99 m² Grundst. 757 m²</p></article>
+      <article class="group x"><a href="https://www.zvg24.net/zwangsversteigerung/amtsgericht/leipzig/456-k-13-25/8">Bild</a><h2>Eigentumswohnung</h2><p>04849 Bad Düben · Amtsgericht Leipzig</p></article>
+      <article class="group x"><a href="https://www.zvg24.net/zwangsversteigerung/amtsgericht/leipzig/456-k-14-25/9">Bild</a><h2>Reihenhaus</h2><p>04315 Leipzig · Amtsgericht Leipzig</p></article>"""
+
+    def test_zvg24(self):
+        (x,) = quellen.zvg24(self.KARTE)
+        self.assertEqual((x["az"], x["preis"], x["wohnflaeche"], x["grundstueck"], x["versteigerung"], x["ort"]), ("456 K 12/25", 118000, 99, 757, "05.02.2027", "Bad Düben"))
+        justiz = dict(x, url="https://www.zvg-portal.de/#1", wohnflaeche=None, titel="Zwangsversteigerung 456 K 12/25: Haus")
+        self.assertTrue(sammeln.gleich(x, justiz))
+        self.assertFalse(sammeln.gleich(x, dict(justiz, az="456 K 99/25")))
 
 
 class Verlauf(unittest.TestCase):
