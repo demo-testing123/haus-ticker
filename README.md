@@ -55,7 +55,7 @@ Fußbodenheizung, Solaranlage und Keller liest `bestand.ausstattung` aus Text un
 
 ## Bauvorhaben
 
-- `plaene.py` holt alle drei Tage Bebauungspläne, Straßenplanung, Energievorhaben und Kiesabbau aus [RAPIS](https://rapis.sachsen.de), dem Raumordnungskataster der Landesdirektion Sachsen ([dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0)), und schreibt `docs/data/plaene.json`. Fällt der Dienst aus, bleibt der alte Stand mit seinem Datum stehen.
+- `plaene.py` holt alle drei Tage Bebauungspläne, Straßenplanung, Energievorhaben und Kiesabbau aus [RAPIS](https://rapis.sachsen.de), dem Raumordnungskataster der Landesdirektion Sachsen ([dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0)), und schreibt `docs/data/plaene.json`. Fällt der Dienst aus, bleibt der alte Stand mit seinem Datum stehen. Sofort neu abrufen: `gh workflow run ticker.yml -f plaene_neu=true`.
 - Gezeigt werden Planungen der letzten sechs und Beschlüsse der letzten fünf Jahre. `ERGAENZT` in `plaene.py` enthält von Hand geprüfte Stände, die RAPIS noch nicht kennt, etwa zur Ortsumgehung Wellaune.
 - `windgebiete.json` stammt aus dem zweiten Entwurf der [Teilfortschreibung Erneuerbare Energien](https://www.rpv-westsachsen.de/laufende-fortschreibungen/) (Karte 1). RAPIS zeigt noch den ersten Entwurf. **Nach dem Beschluss des Regionalplans von Hand erneuern.**
 - Je Haus wird nur gespeichert, welches Vorhaben wie weit weg ist, auf 100 oder 500 m gerundet. Die Adressprüfung in der App fragt OpenStreetMap (Nominatim) und rechnet auf dem Gerät.

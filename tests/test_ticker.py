@@ -4,6 +4,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from datetime import date
 from pathlib import Path
 
@@ -388,6 +389,10 @@ class Bauvorhaben(unittest.TestCase):
             self.assertEqual(json.loads(d.read_text("utf-8"))["abruf"], "2026-12-01")
             d.write_text(json.dumps(dict(abruf="2026-12-22", vorhaben=[dict(id="1")])), "utf-8")
             self.assertEqual(plaene.erneuern(None, d, self.HEUTE), [dict(id="1")])    # erst nach drei Tagen wieder fragen
+            gefragt = []
+            with mock.patch.dict("os.environ", PLAENE_NEU="1"), contextlib.redirect_stdout(io.StringIO()):
+                plaene.erneuern(gefragt.append, d, self.HEUTE)                          # von Hand angestoßen: sofort
+            self.assertEqual(len(gefragt), 1)
 
     def test_lage_des_hauses(self):
         v = [dict(id="7", art="wohnen", form=self.flaeche(12.59364, 51.59658))]

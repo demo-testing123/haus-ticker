@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "17 5,10,15,19 * * *"   # viermal täglich (UTC)
   workflow_dispatch:
+    inputs:
+      plaene_neu:
+        description: Bauvorhaben sofort neu abrufen
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["docs/**", "*.py", ".github/workflows/ticker.yml"]
@@ -28,6 +33,8 @@ jobs:
       - name: Quellen abfragen
         if: github.event_name != 'push'   # nach einem Push nur veröffentlichen
         run: python sammeln.py
+        env:
+          PLAENE_NEU: ${{ inputs.plaene_neu && '1' || '' }}
         continue-on-error: true
       - name: Stand sichern
         run: |

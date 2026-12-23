@@ -6,6 +6,7 @@ Windgebiete stehen in windgebiete.json, weil RAPIS nur ein Bild davon hat, und z
 Sachsen-Anhalt fehlt: Dort gibt es keinen offenen Dienst mit Bauleitplänen.
 """
 import json
+import os
 import re
 import urllib.parse
 from datetime import date, datetime, timedelta, timezone
@@ -175,7 +176,7 @@ def erneuern(holen, datei, heute=None):
     """Alle paar Tage neu abrufen. Klappt das nicht ganz, bleibt der alte Stand mit seinem Datum stehen."""
     heute = heute or date.today().isoformat()
     alt = json.loads(datei.read_text("utf-8")) if datei.exists() else dict(abruf="", vorhaben=[])
-    if alt["abruf"] and date.fromisoformat(heute) - date.fromisoformat(alt["abruf"]) < timedelta(days=ALLE_TAGE):
+    if not os.environ.get("PLAENE_NEU") and alt["abruf"] and date.fromisoformat(heute) - date.fromisoformat(alt["abruf"]) < timedelta(days=ALLE_TAGE):
         return alt["vorhaben"]
     try:
         vorhaben = zusammenstellen({n: [x for e in pfade for x in lesen(holen(adresse(e)))] for n, pfade in EBENEN.items()}, heute)
