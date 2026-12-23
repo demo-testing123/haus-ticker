@@ -360,5 +360,697 @@
    "Holz/Kohle"
   ],
   "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/gepflegtes-ein-zweifamilienhaus-mit-balkon-und-einliegerwohnung-mit-vielen-extras-zu-verkaufen-/3576143681-208-29870": {
+  "baujahr": 1970,
+  "grundstueck": 1224,
+  "wohnflaeche": 180,
+  "haustyp": "Einfamilienhaus freistehend",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F12-388-758.html": {
+  "baujahr": 1971,
+  "grundstueck": 1322,
+  "zustand": "gepflegt",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/588851541/": {
+  "baujahr": 1930,
+  "wohnflaeche": 179,
+  "haustyp": "Einfamilienhaus",
+  "zustand": "Gepflegt",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": "Roitzschjora"
+ },
+ "https://www.fn-real-estate.de/immobilien/haus-einfamilienhaus-in-muldestausee-kaufen-5b691b/": {
+  "baujahr": 1973,
+  "grundstueck": 2300,
+  "zustand": "sanierungsbedürftig",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=reihenmittelhaus-mit-grossem-grundstueck-nebengebaeuden-und-ausbaupotenzial-in-graefenhainichen-06773": {
+  "baujahr": 1883,
+  "grundstueck": 1177,
+  "wohnflaeche": 163,
+  "zustand": "Need of renovation",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/bezugsfertiges-einfamilienhaus-mit-ausgebautem-keller-und-gepflegter-aussenanlage-in-laussig-zu-verkaufen-/3444130705-208-29870": {
+  "baujahr": 1989,
+  "grundstueck": 450,
+  "wohnflaeche": 115,
+  "haustyp": "Einfamilienhaus freistehend",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-268-671.html": {
+  "baujahr": 1995,
+  "wohnflaeche": 135,
+  "heizung": [
+   "Wärmepumpe",
+   "Holz/Kohle",
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://vvv-leipzig-immobilien.de/property/zweites-wohnzimmer-im-gruenen-mit-eigenem-pool-einbaukueche-kamin-suedterrasse-doppelgarage/": {
+  "baujahr": 1996,
+  "grundstueck": 1117,
+  "wohnflaeche": 121.53,
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/563275410/": {
+  "baujahr": 1938,
+  "wohnflaeche": 110,
+  "haustyp": "Doppelhaushaelfte",
+  "zustand": "Sanierungsbeduerftig",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=bezugsfertiges-einfamilienhaus-mit-ausgebautem-keller-und-gepflegter-aussenanlage-zu-verkaufen-04838": {
+  "baujahr": 1989,
+  "grundstueck": 450,
+  "wohnflaeche": 115,
+  "zustand": "Gepflegt",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/gepflegtes-einfamilienhaus-in-ruhiger-wohnsiedlung-in-laussig/3594441467-208-29870": {
+  "baujahr": 1980,
+  "grundstueck": 562,
+  "wohnflaeche": 115,
+  "haustyp": "Einfamilienhaus freistehend",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-992-966.html": {
+  "wohnflaeche": 121,
+  "heizung": [
+   "Strom"
+  ],
+  "ortsteil": null
+ },
+ "https://vvv-leipzig-immobilien.de/property/bungalow-mit-garten-keller-und-garage-ihr-rueckzugsort-im-gruenen/": {
+  "baujahr": 1975,
+  "grundstueck": 800,
+  "wohnflaeche": 143.51,
+  "zustand": "renoviert",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": "Sprotta-Siedlung"
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/einziehen-und-wohlfuehlen-/3390075310-208-29870": {
+  "baujahr": 1971,
+  "grundstueck": 1322,
+  "wohnflaeche": 138,
+  "haustyp": "Einfamilienhaus freistehend",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/109573802/": {
+  "baujahr": 1983,
+  "wohnflaeche": 120,
+  "haustyp": "Einfamilienhaus",
+  "zustand": "Sanierungsbeduerftig",
+  "heizung": [
+   "Pellets",
+   "Holz/Kohle"
+  ],
+  "ortsteil": "Wölkau"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-228-146.html": {
+  "wohnflaeche": 128,
+  "heizung": [
+   "Strom"
+  ],
+  "ortsteil": null
+ },
+ "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=gepflegtes-einfamilienhaus-in-muldestausee-ot-broesa-zu-verkaufen-ab-mtl-912-50-eur-rate-06774": {
+  "baujahr": 2001,
+  "grundstueck": 600,
+  "wohnflaeche": 115,
+  "zustand": "Gepflegt",
+  "heizung": [
+   "Wärmepumpe",
+   "Strom"
+  ],
+  "ortsteil": "Brösa"
+ },
+ "https://vvv-leipzig-immobilien.de/property/ein-zuhause-zum-wohlfuehlen-bungalow-mit-kamin-und-idyllischem-garten-i-pv-anlage-mit-speicher/": {
+  "baujahr": 1995,
+  "grundstueck": 530,
+  "wohnflaeche": 128,
+  "zustand": "modernisiert",
+  "heizung": [
+   "Strom"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-mit-gewerbeeinheit/3601243433-208-29870": {
+  "grundstueck": 400,
+  "haustyp": "Einfamilienhaus freistehend",
+  "heizung": [],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-997-686.html": {
+  "wohnflaeche": 210,
+  "heizung": [
+   "Strom"
+  ],
+  "ortsteil": null
+ },
+ "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/619090068/": {
+  "baujahr": 1935,
+  "wohnflaeche": 156.67,
+  "haustyp": "Einfamilienhaus",
+  "zustand": "Gepflegt",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": "Muldenstein"
+ },
+ "https://vvv-leipzig-immobilien.de/property/seenaehe-2-wohneinheiten-2025-modernisiert-fussbodenheizung-ueberdachter-innenhof/": {
+  "baujahr": 1914,
+  "grundstueck": 250,
+  "wohnflaeche": 121,
+  "zustand": "modernisiert",
+  "heizung": [
+   "Strom"
+  ],
+  "ortsteil": null
+ },
+ "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=600-m-zum-goitzsche-see-doppelhaushaelfte-mit-garage-und-garten-in-muehlbeck-zu-verkaufen-06774": {
+  "baujahr": 1935,
+  "grundstueck": 641,
+  "wohnflaeche": 111,
+  "zustand": "Gepflegt",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/sehr-gepflegtes-einfamilienhaus-zweifamilienhaus-nebengelass/3443446298-208-29870": {
+  "baujahr": 1998,
+  "grundstueck": 650,
+  "wohnflaeche": 210,
+  "haustyp": "Andere Haustypen",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-190-209.html": {
+  "baujahr": 1963,
+  "grundstueck": 2223,
+  "zustand": "teil-/Vollrenovierungsbedürftig",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/588346304/": {
+  "wohnflaeche": 71.8,
+  "haustyp": "Einfamilienhaus",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-039-387.html": {
+  "baujahr": 1972,
+  "grundstueck": 963,
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/gemuetliches-wohnen/3406091436-208-29870": {
+  "baujahr": 1972,
+  "grundstueck": 963,
+  "wohnflaeche": 92,
+  "haustyp": "Bungalow",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-903-112.html": {
+  "baujahr": 2006,
+  "wohnflaeche": 95,
+  "zustand": "gepflegt",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/haus-herrenhaus-anwesen-rittergut-denkmal/3484006710-208-29870": {
+  "grundstueck": 10000,
+  "haustyp": "Mehrfamilienhaus",
+  "heizung": [],
+  "ortsteil": "Gruna"
+ },
+ "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/090294150/": {
+  "baujahr": 1910,
+  "wohnflaeche": 90,
+  "haustyp": "Doppelhaushaelfte",
+  "zustand": "Gepflegt",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/zwei-haeuser-auf-dem-land-zum-preis-von-einem-in-der-stadt-wohnen-und-vermieten-in-zschepplin/3553157931-208-29872": {
+  "baujahr": 2009,
+  "grundstueck": 1393,
+  "wohnflaeche": 303,
+  "haustyp": "Einfamilienhaus freistehend",
+  "heizung": [],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-903-103.html": {
+  "baujahr": 2001,
+  "wohnflaeche": 115,
+  "heizung": [
+   "Wärmepumpe",
+   "Holz/Kohle",
+   "Strom"
+  ],
+  "ortsteil": "Brösa"
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/leben-am-muldestausee-freistehendes-einfamilienhaus-mit-garage-heizung-von-2016-in-friedersdorf/3595843235-208-19275": {
+  "baujahr": 1973,
+  "grundstueck": 526,
+  "wohnflaeche": 100.99,
+  "haustyp": "Einfamilienhaus freistehend",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": "Friedersdorf"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-264-909.html": {
+  "wohnflaeche": 135,
+  "zustand": "projektiert",
+  "heizung": [
+   "Wärmepumpe"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/wohntraum-fuer-die-ganze-familie-gepflegtes-reihenhaus-mit-kamin-gartenidylle-und-garage-in-schlaitz/3569459648-208-19275": {
+  "baujahr": 1989,
+  "grundstueck": 344,
+  "wohnflaeche": 111.85,
+  "haustyp": "Reihenhaus",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": "Schlaitz"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-293-691.html": {
+  "wohnflaeche": 135,
+  "zustand": "projektiert",
+  "heizung": [
+   "Wärmepumpe"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/zweifamilienhaus-mit-werkstatt-keller-grossem-grundstueck-wohnen-viel-nutzflaeche-haus-efh/3590048742-208-19275": {
+  "baujahr": 1938,
+  "grundstueck": 1984,
+  "wohnflaeche": 167,
+  "heizung": [
+   "Öl",
+   "Holz/Kohle"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-059-326.html": {
+  "wohnflaeche": 247,
+  "heizung": [
+   "Wärmepumpe"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/ein-zuhause-zum-wohlfuehlen-bungalow-mit-kamin-und-idyllischem-garten-i-pv-anlage-mit-speicher/3568123343-208-29740": {
+  "baujahr": 1995,
+  "grundstueck": 530,
+  "wohnflaeche": 128,
+  "haustyp": "Bungalow",
+  "heizung": [
+   "Strom"
+  ],
+  "ortsteil": "Rösa"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-059-280.html": {
+  "wohnflaeche": 135,
+  "zustand": "projektiert",
+  "heizung": [
+   "Wärmepumpe"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/viel-raum-fuer-ihre-ideen-charmantes-haus-mit-idyllischem-grundstueck-in-muldestausee-schwemsal/3444226492-208-19275": {
+  "baujahr": 1900,
+  "grundstueck": 1606,
+  "wohnflaeche": 184,
+  "haustyp": "Einfamilienhaus freistehend",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-264-903.html": {
+  "wohnflaeche": 143,
+  "heizung": [
+   "Wärmepumpe"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/attraktives-wohnungspaket-12-wohnungen-in-gossa-muldestausee-duebener-heide-/3606188722-208-19275": {
+  "baujahr": 1975,
+  "grundstueck": 3294,
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": "Gossa"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-059-268.html": {
+  "wohnflaeche": 136,
+  "heizung": [
+   "Wärmepumpe"
+  ],
+  "ortsteil": "Durchwehna"
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/wohnhaus-mit-6-zimmern-ihre-gelegenheit-zum-immobilienkauf-provisionsfrei/3605733847-208-19275": {
+  "baujahr": 1930,
+  "grundstueck": 757,
+  "wohnflaeche": 174,
+  "haustyp": "Einfamilienhaus freistehend",
+  "heizung": [],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-059-211.html": {
+  "wohnflaeche": 99,
+  "heizung": [
+   "Wärmepumpe"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/wohnen-wo-andere-urlaub-machen-einfamilienhaus-in-seenaehe-mit-scheune-und-grossem-gartengrundstueck/3605495078-208-19275": {
+  "baujahr": 1930,
+  "grundstueck": 1470,
+  "wohnflaeche": 106.7,
+  "haustyp": "Einfamilienhaus freistehend",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": "Gröbern"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-059-238.html": {
+  "wohnflaeche": 137,
+  "heizung": [
+   "Wärmepumpe"
+  ],
+  "ortsteil": "Durchwehna"
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/ein-stueck-landleben-haus-mit-hof-scheune-und-garten/3593473956-208-19275": {
+  "baujahr": 1938,
+  "grundstueck": 800,
+  "wohnflaeche": 123,
+  "haustyp": "Mehrfamilienhaus",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-926-820.html": {
+  "baujahr": 2021,
+  "wohnflaeche": 114,
+  "zustand": "gepflegt",
+  "heizung": [
+   "Wärmepumpe"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/ohne-makler-wohnhaus-mit-garage-in-06774-muldestausee-/3602926970-208-19275": {
+  "baujahr": 1930,
+  "grundstueck": 757,
+  "heizung": [],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-450-750.html": {
+  "wohnflaeche": 142.23,
+  "zustand": "Erstbezug",
+  "heizung": [
+   "Wärmepumpe"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/ein-zuhause-viele-moeglichkeiten-wohnhaus-mit-gartengrundstueck-in-muehlbeck-nahe-goitzschesee/3549140909-208-19275": {
+  "baujahr": 1928,
+  "grundstueck": 634,
+  "wohnflaeche": 139.43,
+  "haustyp": "Mehrfamilienhaus",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-410-476.html": {
+  "wohnflaeche": 40,
+  "heizung": [
+   "Holz/Kohle"
+  ],
+  "ortsteil": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/wohnhaus-mit-garage-in-06774-muldestausee-provisionsfrei-schnell-sein-/3516035627-208-19275": {
+  "baujahr": 1930,
+  "grundstueck": 757,
+  "heizung": [],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-849-079.html": {
+  "baujahr": 1906,
+  "wohnflaeche": 266,
+  "zustand": "gepflegt",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": "Kossa"
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/wohnhaus-grundstueck-doberschuetz-naehe-leipzig/3116130636-208-3922": {
+  "wohnflaeche": 220,
+  "heizung": [],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-514-763.html": {
+  "wohnflaeche": 135,
+  "zustand": "teil-/vollsaniert",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-317-117.html": {
+  "wohnflaeche": 238.8,
+  "zustand": "teil-/Vollrenovierungsbedürftig",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-113-352.html": {
+  "wohnflaeche": 400,
+  "zustand": "teil-/Vollrenovierungsbedürftig",
+  "heizung": [],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-405-866.html": {
+  "wohnflaeche": 135,
+  "zustand": "projektiert",
+  "heizung": [],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-264-899.html": {
+  "wohnflaeche": 149,
+  "heizung": [],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-051-984.html": {
+  "baujahr": 1945,
+  "wohnflaeche": 79,
+  "heizung": [],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-317-402.html": {
+  "wohnflaeche": 135,
+  "zustand": "projektiert",
+  "heizung": [],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-428-075.html": {
+  "wohnflaeche": 303,
+  "heizung": [
+   "Strom"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-894-419.html": {
+  "wohnflaeche": 184,
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": "Schwemsal"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-359-722.html": {
+  "wohnflaeche": 210,
+  "zustand": "teil-/Vollrenovierungsbedürftig",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-478-324.html": {
+  "baujahr": 1990,
+  "wohnflaeche": 112.86,
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-268-663.html": {
+  "wohnflaeche": 160,
+  "zustand": "teil-/Vollrenovierungsbedürftig",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-903-129.html": {
+  "wohnflaeche": 99.54,
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-903-114.html": {
+  "wohnflaeche": 150,
+  "zustand": "gepflegt",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": "Schnaditz"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-903-116.html": {
+  "wohnflaeche": 49.18,
+  "heizung": [
+   "Holz/Kohle",
+   "Strom"
+  ],
+  "ortsteil": "Hammermühle"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-903-117.html": {
+  "baujahr": 1991,
+  "wohnflaeche": 115,
+  "zustand": "gepflegt",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-903-106.html": {
+  "wohnflaeche": 119,
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": "Hammermühle"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-903-102.html": {
+  "wohnflaeche": 102,
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-470-692.html": {
+  "baujahr": 1932,
+  "wohnflaeche": 210.25,
+  "zustand": "teil-/Vollrenovierungsbedürftig",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": "Wellaune"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-223-723.html": {
+  "baujahr": 1930,
+  "wohnflaeche": 165,
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-903-119.html": {
+  "wohnflaeche": 116,
+  "zustand": "vollsaniert",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-601-652.html": {
+  "wohnflaeche": 350,
+  "zustand": "teil-/Vollrenovierungsbedürftig",
+  "heizung": [],
+  "ortsteil": "Tiefensee"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-475-430.html": {
+  "baujahr": 1949,
+  "grundstueck": 13239,
+  "heizung": [
+   "Holz/Kohle"
+  ],
+  "ortsteil": null
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-478-793.html": {
+  "wohnflaeche": 125,
+  "zustand": "teil-/Vollrenovierungsbedürftig",
+  "heizung": [
+   "Holz/Kohle"
+  ],
+  "ortsteil": "Hammermühle"
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F13-903-110.html": {
+  "wohnflaeche": 172,
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null
  }
 }

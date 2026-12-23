@@ -52,6 +52,8 @@ function wann(h) {
 const preis = h => h.preis ? eur(h.preis) : "Preis auf Anfrage";
 const zimmer = h => h.zimmer && String(h.zimmer).replace(".", ",");
 const eckdaten = h => [h.art, h.wohnflaeche && nr(h.wohnflaeche) + " m²", h.zimmer && zimmer(h) + " Zi.", h.baujahr && "Bj. " + h.baujahr].filter(Boolean).map(t => t.replaceAll(" ", "\u00a0")).join(" · ");
+const imOrt = h => h.ort.startsWith("Bad Düben");
+const lage = h => h.km ? `${h.ort}, ${h.km}\u00a0km` : h.ort;
 const qm = h => h.preis && h.wohnflaeche ? h.preis / h.wohnflaeche : null;
 const gasOderOel = h => (h.heizung || []).some(a => a === "Gas" || a === "Öl");
 const zuTeuer = h => qm(h) > TEUER_AB;
@@ -103,7 +105,7 @@ function angaben(h) {
   const status = { bestand: "Bestandshaus", neubau: "Neubau, aussortiert", unklar: "nicht sicher zuzuordnen" }[h.status];
   const zeilen = [["Hausart", h.art], ["Wohnfläche", h.wohnflaeche && nr(h.wohnflaeche) + " m²"], ["Grundstück", h.grundstueck && nr(h.grundstueck) + " m²"], ["Zimmer", zimmer(h)], ["Baujahr", h.baujahr],
     ["Heizung", h.status !== "neubau" && (heizung(h) || "nicht angegeben, bitte nachfragen")], ["Energieklasse", h.energieklasse], ["Zustand", h.zustand], ["Preis je m²", qm(h) && eur(qm(h))],
-    ["Einordnung", h.baujahr ? status : `${status} (${h.grund})`], ["Versteigerung", h.versteigerung], ["Ort", `${h.plz} ${h.ort}`], ["Anbieter", h.anbieter.join(", ")],
+    ["Einordnung", h.baujahr ? status : `${status} (${h.grund})`], ["Versteigerung", h.versteigerung], ["Ort", `${h.plz || ""} ${h.ort}`.trim()], ["Entfernung", h.km > 0 && `etwa ${h.km} km bis Bad Düben (Luftlinie)`], ["Anbieter", h.anbieter.join(", ")],
     ["Online", wann(h)], ["Preisverlauf", h.preise.length > 1 && h.preise.map(p => `${datum(p.datum)}: ${eur(p.preis)}`).join(", ")]].filter(z => z[1]);
   return [foto(h, "titelfoto", "Titelfoto der Anzeige"),
     el("div", { class: "blatt" },
@@ -121,7 +123,7 @@ function karte(h) {
     el("span", { class: "text" },
       el("span", { class: "zeile" }, el("span", { class: "preis" }, preis(h)), istNeu(h) && el("span", { class: "neu" }, "NEU"), preissprung(h), el("span", { class: "wann" }, wann(h))),
       el("span", { class: "eck" }, eckdaten(h)),
-      h.status === "neubau" ? el("span", { class: "merkmale" }, h.grund) : el("span", { class: "merkmale" }, el("span", { class: "ort" }, h.ort), el("span", { class: gasOderOel(h) ? "minus" : null }, heizung(h) ? "Heizung: " + heizung(h) : "Heizung unbekannt"),
+      h.status === "neubau" ? el("span", { class: "merkmale" }, h.grund) : el("span", { class: "merkmale" }, el("span", { class: "ort" }, lage(h)), el("span", { class: gasOderOel(h) ? "minus" : null }, heizung(h) ? "Heizung: " + heizung(h) : "Heizung unbekannt"),
         qm(h) && el("span", { class: zuTeuer(h) ? "minus" : null }, eur(qm(h)) + " je m²"))),
     el("span", { class: "pfeil" }, bild(PFEIL)));
   function umklappen(auf) {
@@ -144,19 +146,20 @@ function zeichneHaeuser() {
   const f = new FormData($("#filter")), g = k => f.get(k), best = daten.haeuser.filter(h => !h.weg && h.status === "bestand");
   const mitFreizeit = g("freizeit") || g("art") === "Wochenendhaus";
   const passt = best.filter(h => h.id === gesucht || (mitFreizeit || h.art !== "Wochenendhaus") && (!g("flaeche") || h.wohnflaeche >= +g("flaeche")) && (!g("art") || h.art === g("art"))
-    && !(g("ohnegasoel") && gasOderOel(h)) && !(g("nurdueben") && !h.ort.startsWith("Bad Düben")));
+    && !(g("ohnegasoel") && gasOderOel(h)) && (!g("umkreis") || (g("umkreis") === "0" ? imOrt(h) : h.km != null && h.km <= +g("umkreis"))));
   const l = passt.filter(h => h.id === gesucht || !g("preis") || (h.preis && h.preis <= +g("preis")));
   const inf = x => x || Infinity;
   if (g("sort") === "preis") l.sort((a, b) => inf(a.preis) - inf(b.preis));
   if (g("sort") === "qm") l.sort((a, b) => inf(qm(a)) - inf(qm(b)));
+  if (g("sort") === "nah") l.sort((a, b) => a.km - b.km);
   if (g("sort") === "grund") l.sort((a, b) => (b.grundstueck || 0) - (a.grundstueck || 0));
   $("#liste").replaceChildren(...(l.length ? karten(l) : [leer("Mit diesen Filtern ist kein Haus dabei. Preis oder Wohnfläche lockerer einstellen.")]));
   const freizeit = mitFreizeit || g("art") ? 0 : best.filter(h => h.art === "Wochenendhaus").length, ohnePreis = g("preis") ? passt.filter(h => !h.preis).length : 0;
   $("#zahl").textContent = [l.length === best.length ? `${best.length} Häuser` : `${l.length} von ${best.length} Häusern`, freizeit && mal(freizeit, "Wochenendhaus", "Wochenendhäuser") + " ausgeblendet",
     ohnePreis && `${ohnePreis} ohne Preisangabe ausgeblendet`].filter(Boolean).join(", ");
   const text = n => $(`[name=${n}]`).selectedOptions[0]?.textContent;
-  $("#filter-aktiv").textContent = [text("sort"), g("preis") && "bis " + text("preis"), g("flaeche") && "ab " + text("flaeche"), g("art"), g("ohnegasoel") && "ohne Gas und Öl", g("nurdueben") && "nur Bad Düben", g("freizeit") && "mit Wochenendhäusern"].filter(Boolean).join(" · ");
-  $("#zuruecksetzen").hidden = l.length === best.length || !(g("preis") || g("flaeche") || g("art") || g("ohnegasoel") || g("nurdueben"));
+  $("#filter-aktiv").textContent = [text("sort"), g("preis") && "bis " + text("preis"), g("flaeche") && "ab " + text("flaeche"), g("art"), g("ohnegasoel") && "ohne Gas und Öl", g("umkreis") && text("umkreis"), g("freizeit") && "mit Wochenendhäusern"].filter(Boolean).join(" · ");
+  $("#zuruecksetzen").hidden = l.length === best.length || !(g("preis") || g("flaeche") || g("art") || g("ohnegasoel") || g("umkreis"));
   const unklar = daten.haeuser.filter(h => !h.weg && h.status === "unklar").length;
   $("#unklar-hinweis").hidden = !unklar;
   $("#unklar-hinweis").replaceChildren(`${mal(unklar, "weiteres Angebot ließ", "weitere Angebote ließen")} sich nicht sicher als Bestandshaus einordnen. `, el("a", { href: "#/aussortiert" }, "Selbst ansehen"));
@@ -181,7 +184,7 @@ function zeichneAussortiert() {
   kasten("#d-neubau", "Neubau", a.filter(h => h.status === "neubau"));
 }
 function laufband(l) {
-  const eintrag = (h, zu) => el("a", { href: "#/haus/" + h.id, tabindex: zu ? "-1" : null, "aria-hidden": zu ? "true" : null }, `${wann(h)}: ${preis(h)} · ${eckdaten(h)}`);
+  const eintrag = (h, zu) => el("a", { href: "#/haus/" + h.id, tabindex: zu ? "-1" : null, "aria-hidden": zu ? "true" : null }, `${wann(h)}: ${preis(h)} · ${h.ort} · ${eckdaten(h)}`);
   const n = ordnen(l.filter(tag)).slice(0, 10);
   $("#band").hidden = !n.length; $("#lauf").style.setProperty("--dauer", n.length * 6 + "s");
   $("#lauf").replaceChildren(...n.map(h => eintrag(h, false)), ...n.map(h => eintrag(h, true)));
@@ -189,7 +192,7 @@ function laufband(l) {
 function zeichneStand() {
   const min = Math.round((Date.now() - new Date(daten.stand)) / 6e4);
   const vor = min < 2 ? "gerade eben" : min < 60 ? `vor ${min} Minuten` : min < 120 ? "vor einer Stunde" : min < 2880 ? `vor ${Math.round(min / 60)} Stunden` : `vor ${Math.round(min / 1440)} Tagen`;
-  $("#stand").textContent = (navigator.onLine ? "" : "Offline. ") + `${daten.haeuser.filter(h => !h.weg && h.status === "bestand").length} Bestandshäuser, Stand ${vor}`;
+  $("#stand").textContent = (navigator.onLine ? "" : "Offline. ") + `${daten.haeuser.filter(h => !h.weg && h.status === "bestand").length} Bestandshäuser bis ${daten.umkreis || 0} km, Stand ${vor}`;
 }
 function zeichneAlles() {
   const a = daten.haeuser.filter(h => !h.weg), best = a.filter(h => h.status === "bestand");
@@ -218,7 +221,7 @@ function springe(id) {
   ziel.scrollIntoView({ block: "start" }); ziel.querySelector(".haus").focus({ preventScroll: true });
 }
 async function teilen(h, knopf) {
-  const url = location.origin + location.pathname + "#/haus/" + h.id, text = `${preis(h)} · ${eckdaten(h)}`;
+  const url = location.origin + location.pathname + "#/haus/" + h.id, text = `${preis(h)} · ${h.ort} · ${eckdaten(h)}`;
   try {
     if (navigator.share) await navigator.share({ title: h.titel, text, url });
     else await kopiere(`${h.titel}\n${text}\n${url}`, knopf);
@@ -254,6 +257,7 @@ async function lade() {
   } finally { k.classList.remove("laedt"); }
 }
 const alt = lager.lies("filter", {});
+if (alt.nurdueben) alt.umkreis = "0"; // früheres Häkchen „Nur Bad Düben“
 for (const e of $("#filter").elements) if (e.name in alt && e.name !== "art") e.type === "checkbox" ? e.checked = alt[e.name] : e.value = alt[e.name];
 $("#filter").addEventListener("change", () => {
   const o = {}; for (const e of $("#filter").elements) if (e.name) o[e.name] = e.type === "checkbox" ? e.checked : e.value;

@@ -42,6 +42,7 @@ main{overflow-y:auto;overscroll-behavior:contain;padding:0 16px calc(var(--menue
 .filterkasten summary span{display:block;font-size:14px;color:var(--leise)}
 .filter{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;padding:4px 14px 14px}
 .filter .knopf{grid-column:1/-1}
+.filter label:first-child{grid-column:1/-1}
 .hinweis{margin:14px 0 0;font-size:15px;color:var(--leise)}
 .ort{color:var(--tinte)}
 .filter label{font-size:14px;color:var(--leise);display:grid;gap:3px}
@@ -114,7 +115,7 @@ header{padding-top:14px;padding-bottom:0;display:grid;grid-template-columns:1fr 
 #menue b{position:static}
 main{padding-bottom:32px}
 .filterkasten{border:0;background:none;margin:14px 0 6px}.filterkasten summary{display:none}
-.filter{grid-template-columns:repeat(4,1fr);padding:0}.filter .haken{grid-column:auto}.filter .knopf{grid-column:auto}
+.filter{grid-template-columns:repeat(4,1fr);padding:0}.filter .haken,.filter .knopf,.filter label:first-child{grid-column:auto}
 .foto{width:150px}
 .mehr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding-bottom:22px}
 .blatt h3{margin-top:0}

@@ -7,6 +7,7 @@ from urllib.parse import unquote, urljoin
 
 import heizung
 from lzstring import entpacken
+from umkreis import ORTE, lage, luftlinie, ortsteil
 
 PLZ = "04849"
 
@@ -54,34 +55,21 @@ def preis(t):
 
 
 def vor_tagen(t, heute=None):
-    m = re.search(r"vor\s+(\d+)(\+?)\s+(tag|stunde|minute|woche)", t, re.I)
+    m = re.search(r"(?:vor|seit)\s+(\d+)(\+?)\s+(tag|stunde|minute|woche|monat)", t, re.I)
     if not m or m.group(2):
         return None
-    n = int(m.group(1)) * {"tag": 1, "woche": 7}.get(m.group(3).lower(), 0)
+    n = int(m.group(1)) * {"tag": 1, "woche": 7, "monat": 30}.get(m.group(3).lower(), 0)
     return ((heute or date.today()) - timedelta(days=n)).isoformat()
 
 
-# Beide Gemeinden teilen sich die 04849
-ORTSTEILE = {"Bad Düben": ("Wellaune", "Hammermühle", "Tiefensee", "Schnaditz", "Brösen"),
-             "Laußig": ("Authausen", "Durchwehna", "Görschlitz", "Gruna", "Kossa", "Pressel", "Pristäblich")}
-_GEMEINDE = {teil: gemeinde for gemeinde, teile in ORTSTEILE.items() for teil in teile}
-_ORTSTEIL = re.compile(r"(?:Ortsteils?|OT|Bad Düben,?(?: -|-)?|Laußig,?(?: -|-)?|[Hh]aus in|Wohnsiedlung von|Lagebeschreibung)\s*(" + "|".join(_GEMEINDE) + r")\b")
-
-
-def ortsteil(t):
-    """Nur eindeutige Angaben wie 'OT Hammermühle'. Ein 'Gasthof Hammermühle' in der Umgebung zählt nicht."""
-    m = _ORTSTEIL.search(t or "")
-    return m[1] if m else None
-
-
-def ortsname(ort, teil):
-    """'Laußig-Kossa', 'Bad Düben-Wellaune' oder nur die Gemeinde"""
-    return f"{_GEMEINDE[teil]}-{teil}" if teil in _GEMEINDE else ort
+def adresse(x):
+    """'06774 Muldestausee OT Rösa' aus einer Trefferkarte (Felder mit | getrennt)"""
+    return such(r"\b(\d{5},? [A-ZÄÖÜ][^|•]*)", x) or ""
 
 
 def haus(url, titel, **k):
     h = dict(url=url, titel=titel, text="", preis=None, wohnflaeche=None, grundstueck=None, zimmer=None, baujahr=None,
-             typ="", ort="Bad Düben", plz=PLZ, anbieter=[], eingestellt=None, bauzustand="", energieklasse="", bild=None, ortsteil=None)
+             typ="", ort="Bad Düben", plz=PLZ, anbieter=[], eingestellt=None, bauzustand="", energieklasse="", bild=None, ortsteil=None, km=None)
     h.update(k)
     return h
 
@@ -96,8 +84,10 @@ def immowelt(t):
     liste = []
     for c in daten.values():
         a = c.get("location", {}).get("address", {})
-        if a.get("city") != "Bad Düben":
-            continue  # Vorschläge aus Nachbarorten
+        wo, teil = lage(f"{a.get('zipCode') or ''} {a.get('city') or ''}"), a.get("district")
+        if not wo or a.get("city") not in ORTE:
+            continue  # außerhalb des Umkreises
+        wo["ortsteil"] = teil if teil in ORTE[wo["ort"]] else None
         roh, hf, b = c.get("rawData", {}), c.get("hardFacts", {}), c.get("mainDescription") or {}
         fl = roh.get("surface") or {}
         p = c.get("provider") or {}
@@ -108,7 +98,7 @@ def immowelt(t):
         liste.append(haus(
             c["url"].split("?")[0], text(titel), bild=foto["url"].split("?")[0] + "?w=525&h=394" if foto else None, text=text(b.get("description") or ""),
             preis=roh.get("price") or None, wohnflaeche=fl.get("main"), grundstueck=fl.get("plot"), zimmer=roh.get("nbroom"),
-            typ=(hf.get("title") or "").replace(" zum Kauf", ""), plz=a.get("zipCode") or PLZ, ortsteil=a.get("district") if a.get("district") in _GEMEINDE else None,
+            typ=(hf.get("title") or "").replace(" zum Kauf", ""), **wo,
             anbieter=[firma] if firma else [], eingestellt=(c.get("metadata", {}).get("creationDate") or "")[:10] or None,
             bauzustand=(c.get("tracking") or {}).get("building_state") or ("FIRST_TIME_USE" if "Erstbezug" in (hf.get("title") or "") else ""),
             energieklasse=(c.get("energyClass") or "").replace("_PLUS", "+")))
@@ -121,13 +111,14 @@ def kleinanzeigen(t):
         link = such(r'href="(/s-anzeige/[^"]+)"', k)
         f = felder("<" + k)
         ort = next((x for x in f if re.match(r"\d{5} ", x)), "")
-        if not link or not ort.startswith(PLZ):
-            continue
         titel = text(such(r"<h3[^>]*>(.*?)</h3>", k) or "")
+        wo = lage(ort) or (lage(titel) if ort.startswith(("04838", "04509")) else None)  # Eilenburg und Delitzsch stehen oft für die Dörfer ringsum
+        if not link or not wo:
+            continue
         flaeche = next((x for x in f if re.match(r"[\d.,]+ m²", x)), "")
         firma = such(r'alt="Logo des Unternehmens ([^"]+)"', k)  # Namen von Privatleuten werden nicht übernommen
         liste.append(haus(
-            urljoin("https://www.kleinanzeigen.de", link), titel,
+            urljoin("https://www.kleinanzeigen.de", link), titel, **wo,
             text=text(such(r"</h3>\s*<p[^>]*>(.*?)</p>", k) or ""), preis=preis(" | ".join(f)),
             wohnflaeche=zahl(such(r"([\d.,]+) m²", flaeche)), zimmer=zahl(such(r"([\d.,]+) Zi", flaeche)),
             bild=such(r'<img[^>]+src="(https://img\.kleinanzeigen\.de/api/v1/prod-ads/images/[^"]+)"', k),
@@ -141,13 +132,14 @@ def immosuchmaschine(t):
         k = k.split("</ul>")[0]
         f = felder(k)
         x = " | ".join(f)
-        if PLZ not in x:
+        wo = lage(adresse(x))
+        if not wo:
             continue
         titel = text(such(r'class="data_title">(.*?)</h3>', k) or "")
         nummer = such(r'id="item_(\d+)"', k)
         ziel = such(r'class="data_title"><a href="(https?://[^"]+)"', k) or f"https://www.immosuchmaschine.de/expose/{nummer}"
         liste.append(haus(
-            html.unescape(ziel), titel, text=text(such(r'class="data_desc">(.*?)</div>', k) or ""),
+            html.unescape(ziel), titel, **wo, text=text(such(r'class="data_desc">(.*?)</div>', k) or ""),
             preis=preis(such(r"Kaufpreis \| (€[^|]+)", x) or ""),
             wohnflaeche=zahl(such(r"Wohnfläche \| ([\d.,]+)", x) or such(r"([\d.,]+)\s*m² Wohnfl", x)),
             grundstueck=zahl(such(r"([\d.,]+)\s*m² Grundst", x)), zimmer=zahl(such(r"Zimmer \| ([\d.,]+)", x)),
@@ -160,7 +152,8 @@ def trovit(t):
     liste = []
     for k in re.split(r'(?=<[a-z]+[^>]*data-test="snippet")', ohne_ballast(t))[1:]:
         x = " | ".join(felder(k))
-        if PLZ not in x[:700]:
+        wo = lage(adresse(x[:700]))
+        if not wo:
             continue
         nummer = such(r'data-id="([^"]+)"', k)
         titel = text(such(r'title="([^"]+)"', k) or "")
@@ -168,7 +161,7 @@ def trovit(t):
         portal = such(r"Vor [^|]+\| ([^|]+) \| Ansehen", x) or ""
         firma = portal.split(" - ", 1)[1].title() if " - " in portal else None
         liste.append(haus(
-            f"https://de.trovit.com/immobilien/detail/{nummer}", titel,
+            f"https://de.trovit.com/immobilien/detail/{nummer}", titel, **wo,
             text=such(r"Land Sachsen \| (.*?) \| [\d.,]+ \| zimmer", x) or "", preis=preis(x),
             wohnflaeche=zahl(such(r"\| ([\d.,]+) m² \|", x)), zimmer=zahl(such(r"\| ([\d.,]+) \| zimmer", x)),
             anbieter=[firma] if firma else [], eingestellt=vor_tagen(x),
@@ -181,11 +174,12 @@ def eins_a(t):
     for k in re.split(r'(?=<div class="tabelle clearfix">)', ohne_ballast(t))[1:]:
         x = " | ".join(felder(k))
         link = such(r'href="(/expose/\d+\.html)"', k)
-        if not link or PLZ not in x:
+        wo = lage(adresse(x))
+        if not link or not wo:
             continue
         firma = such(r"Monatsrate berechnen \| ([^|]+) \| Aktualisiert", x)
         liste.append(haus(
-            urljoin("https://www.1a-immobilienmarkt.de", link), such(r"^([^|]+)", x).strip(), preis=preis(x),
+            urljoin("https://www.1a-immobilienmarkt.de", link), such(r"^([^|]+)", x).strip(), **wo, preis=preis(x),
             wohnflaeche=zahl(such(r"([\d.,]+) m² Wohnfl", x)), zimmer=zahl(such(r"\| ([\d.,]+) Zimmer", x)),
             anbieter=[firma.strip()] if firma else []))
     return liste
@@ -196,12 +190,13 @@ def markt(t):
     for k in re.split(r'(?=<[a-z]+[^>]*class="clsy-c-result-list-item(?:"| ))', ohne_ballast(t))[1:]:
         x = " | ".join(felder(k))
         link = such(r'class="clsy-c-result-list-item__title"><a href="([^"?]+)', k)
-        if not link or PLZ not in x:
+        wo = lage(adresse(x))
+        if not link or not wo:
             continue
         tag = re.search(r"\b(\d\d)\.(\d\d)\.(20\d\d)\b", x)
         b = such(r"Merken \| (.*?) \| [\d.]+ €", x) or ""
         liste.append(haus(
-            html.unescape(link), text(such(r'__title">(.*?)</h2>', k) or ""), text=b, preis=preis(such(r'__price-amount">(.*?)</div>', k) or ""),
+            html.unescape(link), text(such(r'__title">(.*?)</h2>', k) or ""), **wo, text=b, preis=preis(such(r'__price-amount">(.*?)</div>', k) or ""),
             wohnflaeche=zahl(such(r"([\d.,]+)\s*m² (?:große )?Wohnfl", b)), zimmer=zahl(such(r"(\d+)[- ]Zimmer", b)),
             grundstueck=zahl(such(r"([\d.]+)\s*m² (?:großes )?Grundst", b)),
             bild=such(r'<img[^>]+src="(https://imagecache\.markt\.de/[^"]+)"', k),
@@ -213,10 +208,11 @@ def reichenbach(t):
     liste = []
     for k in re.findall(r'<article class="thd-card.*?</article>', ohne_ballast(t), re.S):
         x = " | ".join(felder(k))
-        if "VERKAUFEN" not in x or "Haus · Bad Düben" not in x:
+        wo = lage(such(r"Haus · ([^|]+)", x) or "")
+        if "VERKAUFEN" not in x or not wo:
             continue
         liste.append(haus(
-            html.unescape(such(r'href="([^"]+)"', k)), text(such(r'thd-card__title">(.*?)</div>', k) or ""), preis=preis(x),
+            html.unescape(such(r'href="([^"]+)"', k)), text(such(r'thd-card__title">(.*?)</div>', k) or ""), **wo, preis=preis(x),
             wohnflaeche=zahl(text(such(r'title="Wohnfläche">(.*?)</span>', k) or "")),
             grundstueck=zahl(text(such(r'title="Grundstücksfläche">(.*?)</span>', k) or "")),
             zimmer=zahl(text(such(r'title="Zimmer">(.*?)</span>', k) or "")),
@@ -225,18 +221,19 @@ def reichenbach(t):
 
 
 def zvg(t):
-    """Justizportal: Termine für Sachsen, PLZ 04849. Details sperrt robots.txt, darum führt der Link zur Suche."""
+    """Justizportal: Termine je Postleitzahl im Umkreis. Details sperrt robots.txt, darum führt der Link zur Suche."""
     if "Insgesamt" not in t:
         raise ValueError("Antwort ohne Trefferzahl")
     liste = []
     for k in re.split(r"(?=Aktenzeichen)", text(ohne_ballast(t)))[1:]:
-        if PLZ not in k or not re.search(r"haus|hälfte|hof", k, re.I):
-            continue
         az = such(r"Aktenzeichen (\d+ K \d+/\d+)", k)
-        objekt = (such(r"Objekt/Lage (.*?) Verkehrswert", k) or "Haus").strip()
+        objekt = (such(r"Objekt/Lage (.*?) Verkehrswert", k) or "").strip()
+        wo = lage(objekt)
+        if not wo or not re.search(r"haus|hälfte|hof", objekt, re.I):  # aufgehobene Termine nennen kein Objekt
+            continue
         liste.append(haus(
             "https://www.zvg-portal.de/index.php?button=Termine%20suchen#" + (az or "").replace(" ", ""),
-            f"Zwangsversteigerung {az}: {objekt[:110]}", text=k[:400] + " Bestandsimmobilie",
+            f"Zwangsversteigerung {az}: {objekt[:110]}", **wo, text=k[:400] + " Bestandsimmobilie",
             preis=zahl(such(r"Verkehrswert in € ([\d.,]+)", k)), anbieter=["Amtsgericht"], versteigerung=such(r"Termin (\w+, [\d. \w]+20\d\d)", k)))
     return liste
 
@@ -250,12 +247,8 @@ def kip(t):
     return liste
 
 
-def ort_in(x):
-    return (such(PLZ + r" ([A-ZÄÖÜ][^|,·(]+)", x) or "Bad Düben").strip()
-
-
 def _karten(muster, t):
-    """Trefferkarten einer Maklerseite. Keine einzige Karte heißt: Seitenaufbau geändert. Keine in 04849 ist dagegen normal."""
+    """Trefferkarten einer Maklerseite. Keine einzige Karte heißt: Seitenaufbau geändert. Keine im Umkreis ist dagegen normal."""
     karten = re.split(muster, ohne_ballast(t))[1:]
     if not karten:
         raise ValueError("keine Trefferkarten gefunden, Seitenaufbau geändert?")
@@ -270,12 +263,13 @@ def willuhn(t):
     for k in _karten(r'(?=<div class="item-listing-wrap)', t):
         x = " | ".join(felder(k))
         art = such(r"m² \| ([^|]+) \| Details", x) or ""
-        if PLZ not in x or "Zu Verkaufen" not in x or KEIN_HAUS.search("| " + art):
+        wo = lage(adresse(x))
+        if not wo or "Zu Verkaufen" not in x or KEIN_HAUS.search("| " + art) or "Zinshaus" in art:  # Zinshaus: hier meist Ferienwohnungen
             continue
         link = re.search(r'item-title">\s*<a href="([^"]+)">(.*?)</a>', k, re.S)
         liste.append(haus(
             html.unescape(link[1]), text(link[2]), preis=preis(re.sub(r"(\d)€", r"\1 €", x)), wohnflaeche=zahl(such(r"\| ([\d.,]+) \| m²", x)),
-            zimmer=zahl(such(r"Zimmer: \| ([\d.,]+)", x)), typ=art, ort=ort_in(x), anbieter=["Willuhn Immobilien e.K."],
+            zimmer=zahl(such(r"Zimmer: \| ([\d.,]+)", x)), typ=art, **wo, anbieter=["Willuhn Immobilien e.K."],
             bild=such(r'<img[^>]+src="(https://vvv-leipzig-immobilien\.de/wp-content/[^"]+)"', k)))
     return liste
 
@@ -286,12 +280,13 @@ def prill(t):
         x = " | ".join(felder(k))
         ort = text(such(r'title="Lage"></i>\s*<div>(.*?)</div>', k) or "")
         art = text(such(r'item__property-type">.*?<div>(.*?)</div>', k) or "")
-        if not re.search(r"Düben|Laußig", ort) or "vermarktungsart--kauf" not in k or KEIN_HAUS.search("| " + art):
+        wo = lage(ort)
+        if not wo or "vermarktungsart--kauf" not in k or KEIN_HAUS.search("| " + art):
             continue
         link = re.search(r'item__title[^>]*>\s*<a href="([^"?]+)[^>]*>(.*?)</a>', k, re.S)
         wert = lambda feld: zahl(text(such(rf'title="{feld}"></i>(.*?)</div>', k) or "").replace("m²", ""))
         liste.append(haus(html.unescape(link[1]), text(link[2]), preis=preis(x), wohnflaeche=wert("Wohnfläche"), grundstueck=wert("Grundstücksfläche"),
-                          zimmer=wert("Zimmer"), typ=art, ort=ort, anbieter=["Prill Immobilien"]))
+                          zimmer=wert("Zimmer"), typ=art, **wo, anbieter=["Prill Immobilien"]))
     return liste
 
 
@@ -300,12 +295,13 @@ def fn(t):
     for k in _karten(r'(?=<div class="property" role="listitem")', t):
         x = " | ".join(felder(k))
         link = re.search(r'property-title">\s*<a href="([^"]+/haus-[^"]*kaufen[^"]*)">(.*?)</a>', k, re.S)
-        if not link or PLZ not in x:
+        wo = lage(adresse(x))
+        if not link or not wo:
             continue
         wert = lambda feld: zahl(such(rf"{feld}: \| ([\d.,]+)", x))
         liste.append(haus(html.unescape(link[1]), text(link[2]), preis=preis(such(r"Kaufpreis: \| ([^|]+)", x) or ""), wohnflaeche=wert(r"Wohnfläche ca\."),
                           grundstueck=wert(r"Grundstück ca\."), zimmer=wert("Zimmer"), typ=text(such(r'property-subtitle">(.*?)</div>', k) or "").split(", ")[-1],
-                          ort=ort_in(x), bild=such(r'<img[^>]+src="(https://www\.fn-real-estate\.de/wp-content/[^"]+)"', k), anbieter=["FN Real Estate GmbH"]))
+                          **wo, bild=such(r'<img[^>]+src="(https://www\.fn-real-estate\.de/wp-content/[^"]+)"', k), anbieter=["FN Real Estate GmbH"]))
     return liste
 
 
@@ -314,12 +310,13 @@ def regio24(t):
     for k in _karten(r'(?=<article id="oid-)', t):
         x, nummer = " | ".join(felder(k)), such(r'^<article id="oid-(\d+)"', k)
         link = such(rf'(https://www\.regionalimmobilien24\.de/[a-z-]+/kaufen/[a-z-]+/{nummer}/)', k)
-        if not link or PLZ not in text(such(r'listentry-adress[^>]*>(.*?)</p>', k) or ""):
+        wo = lage(text(such(r'listentry-adress[^>]*>(.*?)</p>', k) or ""))
+        if not link or not wo:
             continue
         firma = such(r'images/makler/[^>]+alt="([^"]+)"', k)
         liste.append(haus(
             link, text(such(r"<h2[^>]*>(.*?)</h2>", k) or ""), preis=preis(such(r"([\d.,]+ €) \| Kaufpreis", x) or ""), wohnflaeche=zahl(such(r"([\d.,]+) m² \| Wohnfläche", x)),
-            zimmer=zahl(such(r"\| ([\d.,]+) \| Räume", x)), ort=ort_in(x), anbieter=[html.unescape(firma)] if firma else [],
+            zimmer=zahl(such(r"\| ([\d.,]+) \| Räume", x)), **wo, anbieter=[html.unescape(firma)] if firma else [],
             bild=such(rf'(https://bilder\.regionalimmobilien24\.de/get-file/img/images/immo/[^/"]+/{nummer}/[^"\s)]+\.(?:jpe?g|png|webp))', t)))
     return liste
 
@@ -330,11 +327,12 @@ def ohnemakler(t):
         k = k.split("</a>")[0]
         x = " | ".join(felder(k))
         link = such(r'href="(/immobilie/\d+/)"', k)
-        if not link or PLZ not in x:
+        wo = lage(adresse(x))
+        if not link or not wo:
             continue
         flaechen = re.findall(r"\| ([\d.,]+)\s?m²", x)
         liste.append(haus(
-            urljoin("https://www.ohne-makler.net", link), text(such(r"<h4[^>]*>(.*?)</h4>", k) or ""), preis=preis(x), ort=ort_in(x), zimmer=zahl(such(PLZ + r"[^|]+\| (\d+) \|", x)),
+            urljoin("https://www.ohne-makler.net", link), text(such(r"<h4[^>]*>(.*?)</h4>", k) or ""), preis=preis(x), **wo, zimmer=zahl(such(r"\d{5} [^|]+\| (\d+) \|", x)),
             wohnflaeche=zahl(flaechen[0]) if flaechen else None, grundstueck=zahl(flaechen[1]) if len(flaechen) > 1 else None,
             bild=html.unescape(such(r'<img[^>]+src="(https://media\.ohne-makler\.net/[^"]+)"', k) or "") or None))
     return liste
@@ -350,20 +348,117 @@ def engel(t):
         for e in (daten.get("listings") or [] if isinstance(daten, dict) else []):
             e = e["listing"]
             orte = [a["text"] for a in e.get("addressComponents") or []]
-            if e.get("propertyType") != "house" or e.get("propertyMarketingType") != "sale" or "Düben" not in " ".join(orte):
+            if e.get("propertyType") != "house" or e.get("propertyMarketingType") != "sale" or not (wo := lage(" ".join(orte))):
                 continue
             wert = lambda d, feld: ((d or {}).get(feld) or {}).get("min")
             fotos = e.get("uploadCareImageIds")
             liste.append(haus(
-                f"https://www.engelvoelkers.com/de/de/exposes/{e['id']}", e["profile"]["title"], preis=wert(e.get("price"), "salesPrice"), wohnflaeche=wert(e.get("area"), "livingSurface"),
+                f"https://www.engelvoelkers.com/de/de/exposes/{e['id']}", e["profile"]["title"], **wo, preis=wert(e.get("price"), "salesPrice"), wohnflaeche=wert(e.get("area"), "livingSurface"),
                 grundstueck=wert(e.get("area"), "plotSurface"), zimmer=wert(e, "rooms"), anbieter=[e.get("shopName") or "Engel & Völkers"],
                 bauzustand="PROJECTED" if e.get("isDevelopmentProject") or e.get("isDevelopmentUnit") else "",
                 bild=f"https://uploadcare.engelvoelkers.com/{fotos[0]}/-/resize/640x/" if fotos else None))
     return liste
 
 
+def sparkasse(t):
+    """Trefferliste 'Bad Düben + 10 km' als JSON, mit Koordinaten"""
+    if '"totalItems":' not in t:
+        raise ValueError("Datenblock nicht gefunden, Seitenaufbau geändert?")
+    liste, lesen = {}, json.JSONDecoder()
+    for m in re.finditer(r'\{"id":"[^"]+","estateSubTypeId"', t):
+        e, _ = lesen.raw_decode(t, m.start())
+        wo = lage(e.get("subtitle"))
+        if not wo or e.get("objectType") != "house" or e.get("marketingType") != "buy":
+            continue
+        werte = {f["name"]: zahl(such(r"([\d.,]+)", f.get("value") or "")) for f in e.get("mainFacts") or []}  # im Feld "numeric" fehlt das Komma
+        liste[e["id"]] = haus(
+            f"https://immobilien.sparkasse.de/expose/{e['id']}.html", text(e["title"]), **wo, preis=preis(e.get("price") or ""), wohnflaeche=werte.get("livingSpace"),
+            grundstueck=werte.get("propertySpace"), zimmer=werte.get("roomNumber"), bild=next(iter(e.get("images") or []), None))
+        if e.get("lat") and e.get("lng"):
+            liste[e["id"]]["km"] = luftlinie(e["lat"], e["lng"])
+    return list(liste.values())
+
+
+def maklerkontor(t):
+    liste = []
+    for k in _karten(r'(?=<h2 class="smallsubtitle">)', t.split("Aktuelle Mietobjekte")[0]):
+        x = " | ".join(felder(k))
+        wo, titel = lage((such(r"Anschrift: \| (.*?\d{5} [^|]+)", x) or "").replace("|", " ")), x.split(" | ")[0]
+        if not wo or "Kaufpreis" not in x or re.search(r"wohnung|\bETW\b|büro|praxis|gewerbe|grundstück", titel, re.I):
+            continue
+        wert = lambda feld: zahl(such(rf"{feld}: \| (?:ca\. )?([\d.,]+)", x))
+        liste.append(haus("https://www.bitterfeld-maklerkontor.de/immobilienangebote#" + re.sub(r"\W+", "-", titel.lower()), titel, **wo, preis=wert("Kaufpreis"), wohnflaeche=wert("Wohnfläche"),
+                          grundstueck=wert("Grundstück"), zimmer=wert("Zimmer"), bild=such(r'<img[^>]+src="(https://assets\.coco-online\.de/[^"]+)"', k), anbieter=["Maklerkontor Bitterfeld-Köthen"]))
+    return liste
+
+
+def bhimmo(t):
+    liste = []
+    for k in _karten(r"(?=<article\b)", t):
+        x = " | ".join(felder(k))
+        link, titel = such(r'href="(/properties/[^"]+)"', k), text(such(r"<h3[^>]*>(.*?)</h3>", k) or "")
+        wo = lage(such(r"Zum Kauf \| ([^|]+)", x))
+        if not wo or not link or re.search(r"grundstück in|baugrundstück|wohnung\b", titel, re.I):
+            continue
+        liste.append(haus(urljoin("https://bh-immo.de", link), titel, **wo, preis=preis(x), wohnflaeche=zahl(such(r"([\d.,]+) \| m²", x)), zimmer=zahl(such(r"([\d.,]+) \| Zimmer", x)), anbieter=["BH Immo"]))
+    return liste
+
+
+def meinestadt(t):
+    """Zeigt Immowelt-Anzeigen nach Entfernung sortiert und verlinkt direkt dorthin."""
+    liste = []
+    for k in _karten(r'(?=<div data-component="MsResultListItem")', t):
+        x = " | ".join(felder(k))
+        link = such(r'aria-label="Go to estate" href="([^"?]+)', k)
+        wo = lage(text(such(r'<span class="mb-16 truncate[^"]*">(.*?)</span>', k) or ""))
+        if not link or not wo:
+            continue
+        liste.append(haus(html.unescape(link), text(such(r'data-component="MsHeadline"[^>]*>(.*?)</span>', k) or ""), **wo, preis=preis(x), wohnflaeche=zahl(such(r"\| ([\d.,]+) m²", x)),
+                          zimmer=zahl(such(r"\| ([\d.,]+) Zimmer", x)), bild=html.unescape(such(r'<img[^>]+src="(https://[^"]+)"', k) or "") or None))
+    return liste
+
+
+def immobilo(t):
+    liste = []
+    for k in _karten(r'(?=<a\s+class="js-item-title-link)', t):
+        feld = lambda n: html.unescape(such(rf'\bdata-{n}="([^"]*)"', k) or "")
+        wo = lage(feld("address"))
+        x = " | ".join(felder(k))
+        if not wo or not feld("url") or "Kapitalanlage" in (such(r"Immobilientyp: ([^|]+)", x) or ""):
+            continue
+        liste.append(haus(urljoin("https://www.immobilo.de", feld("url")), feld("title"), **wo, preis=preis(feld("price")), wohnflaeche=zahl(feld("space")), zimmer=zahl(feld("rooms")), bild=feld("image") or None,
+                          typ=such(r"Immobilientyp: ([^|]+)", x) or "", text=(such(r"Immobilientyp: [^|]+\|(.*)", x) or "").replace(" | ", " ")[:3000], portal=such(r"Quelle: \| ([^|]+)", x)))
+    return liste
+
+
+KUNSTTITEL = re.compile(r"haus zum kaufen|^haus - \d|^\d+ schlafzimmer |\b(?:LS)?\d{9}$|^über diese immobilie$|^haus „", re.I)  # von Sammelsuchen erzeugt
+
+
+def nestoria(t):
+    m = re.search(r'<script type="application/ld\+json">(\[.*?\])</script>', t, re.S)
+    orte = {}
+    for block in json.loads(m[1]) if m else []:
+        for e in block.get("about") or []:
+            a = e.get("address") or {}
+            orte[e.get("name")] = f"{a.get('postalCode') or ''} {a.get('addressLocality') or ''}"
+    liste = []
+    for k in _karten(r'(?=<article class="property-snippet)', t):
+        titel, nummer = text(such(r'class="property-title">(.*?)</div>', k) or ""), such(r'data-id="([^"]+)"', k)
+        wo = lage(orte.get(titel) or text(such(r'<span class="highlight">(.*?)</span>', k) or ""))
+        if not wo or 'data-operation-type="SALE"' not in k:
+            continue
+        x, beschreibung = " | ".join(felder(k)), text(such(r'property-description-full">(.*?)</div>', k) or "")
+        wo["ortsteil"] = wo["ortsteil"] or ortsteil(titel, beschreibung, wo["ort"])
+        if KUNSTTITEL.search(titel) and wo["ort"] in ("Muldestausee", "Schönwölkau") and not wo["ortsteil"]:
+            continue  # weder Ortsteil noch Wohnfläche: nicht zuzuordnen
+        liste.append(haus(f"https://www.nestoria.de/adclickdetail/{nummer}", titel, **wo, preis=preis(such(r'property-cover-price">(.*?)</div>', k) or ""), wohnflaeche=zahl(such(r"\| ([\d.,]+) \| m² \|", x)),
+                          zimmer=zahl(such(r"\| ([\d.,]+) \| Zimmer \|", x)), text=beschreibung, eingestellt=vor_tagen(such(r'published-date">(.*?)</span>', k) or ""),
+                          bild=such(r'<img[^>]+src="(https://images\.nestoria\.com/[^"]+)"', k), portal=text(such(r'source-name">(.*?)</span>', k) or "")))
+    return liste
+
+
 # ---------- Exposés: liefern Baujahr, Grundstück und Heizung ----------
-_ENDE = re.compile(r"Durch das Absenden|Ähnliche Immobilien|Kontaktieren Sie uns bei Bedarf|Ich stimme der Verarbeitung|Bildergalerie")
+_ENDE = re.compile(r"Durch das Absenden|Ähnliche Immobilien|Kontaktieren Sie uns bei Bedarf|Ich stimme der Verarbeitung|Bildergalerie|Sie wünschen sich unverbindliche Konditionen")
 
 
 def details(url, t):
@@ -378,10 +473,13 @@ def details(url, t):
     else:
         volltext = x.replace(" | ", " ")
     d = {k: (v.strip() if isinstance(v, str) else v) for k, v in d.items() if v and v != "No information"}
-    return dict(d, heizung=heizung.erkennen(volltext), ortsteil=ortsteil(volltext))
+    return dict(d, heizung=heizung.erkennen(volltext), ortsteil=ortsteil("", volltext))
 
 
 _IW = "https://www.immowelt.de/suche/kaufen/haus/{}sachsen/bad-duben-04849/ad08de10201"
+_IW_ORT = "https://www.immowelt.de/suche/{}/haeuser/kaufen"
+_KA = "https://www.kleinanzeigen.de/s-haus-kaufen/{}/{}c208l{}"
+_SP = "https://immobilien.sparkasse.de/immobilien/treffer?estateTypeGroupingId=396&marketingType=buy&{}perimeter=10&sortBy=default_asc&usageType=residential&zipCityEstateId=51.59167%2F12.58528%2F0__Bad%20D%C3%BCben"
 _ZVG = {"ger_name": "", "order_by": "2", "land_abk": "sn", "ger_id": "0", "plz": PLZ}
 
 # name, Startseite für Menschen, Leser, Abrufe (Adresse oder (Adresse, Formulardaten))
@@ -394,26 +492,41 @@ QUELLEN = [
          abrufe=["https://www.prill-immobilienmakler-leipzig.de/alle-immobilienangebote.html"]),
     dict(id="willuhn", name="Willuhn Immobilien", art="Makler, Leipzig", leser=willuhn, leer_ok=True, start="https://vvv-leipzig-immobilien.de/immobilienangebote-haeuser-wohnungen-zum-kauf/",
          abrufe=["https://vvv-leipzig-immobilien.de/immobilienangebote-haeuser-wohnungen-zum-kauf/"]),
+    dict(id="maklerkontor", name="Maklerkontor Bitterfeld-Köthen", art="Makler, Bitterfeld", leser=maklerkontor, leer_ok=True, start="https://www.bitterfeld-maklerkontor.de/immobilienangebote",
+         abrufe=["https://www.bitterfeld-maklerkontor.de/immobilienangebote"]),
+    dict(id="bhimmo", name="BH Immo", art="Makler, Bitterfeld-Wolfen", leser=bhimmo, leer_ok=True, start="https://bh-immo.de/properties", abrufe=["https://bh-immo.de/properties"]),
     dict(id="immowelt", name="Immowelt / Immonet", art="Portal", leser=immowelt, start=_IW.format(""),
-         abrufe=[_IW.format(s) for s in ("", "einfamilienhaus/", "doppelhaus/", "bungalow/", "mehrfamilienhaus/", "renovierungsbeduerftig/", "mit-keller/")]),
+         abrufe=[_IW.format(s) for s in ("", "einfamilienhaus/", "doppelhaus/", "bungalow/", "mehrfamilienhaus/", "renovierungsbeduerftig/", "mit-keller/")]
+         + [_IW_ORT.format(o) for o in ("laussig", "zschepplin", "loebnitz-b-delitzsch", "schoenwoelkau", "schwemsal", "roesa", "krina", "soellichau", "135059")]  # 135059 = Muldestausee
+         + ["https://www.immowelt.de/suche/kaufen/haus/grafenhainichen-06772/tornau-6772/nbh2de63039"]),
+    dict(id="sparkasse", name="Sparkassen-Immobilien", art="Sparkassen, LBS und Partner", leser=sparkasse, start=_SP.format(""),
+         abrufe=[_SP.format(f"page={n}&" if n > 1 else "") for n in range(1, 21)], seiten=lambda t: int(such(r'"pageCount":(\d+)', t) or 1)),
     dict(id="kleinanzeigen", name="Kleinanzeigen", art="Portal", leser=kleinanzeigen, start="https://www.kleinanzeigen.de/s-haus-kaufen/bad-dueben/c208l3923",
-         abrufe=["https://www.kleinanzeigen.de/s-haus-kaufen/bad-dueben/c208l3923"] + [f"https://www.kleinanzeigen.de/s-haus-kaufen/04849/seite:{n}/c208l3923" for n in (2, 3)]),
+         abrufe=[_KA.format("bad-dueben", "", 3923), _KA.format("04849", "seite:2/", 3923), _KA.format("04849", "seite:3/", 3923), _KA.format("laussig", "", 29869), _KA.format("muldestausee", "", 19274),
+                 _KA.format("muldestausee", "seite:2/", 19274), _KA.format("04838", "", 3922), _KA.format("04838", "seite:2/", 3922)]),
     dict(id="ohnemakler", name="ohne-makler.net", art="Portal, Verkauf von privat", leser=ohnemakler, leer_ok=True, start="https://www.ohne-makler.net/immobilien/haus-kaufen/sachsen/bad-duben/",
          abrufe=["https://www.ohne-makler.net/immobilien/haus-kaufen/sachsen/bad-duben/"]),
     dict(id="engel", name="Engel & Völkers", art="Maklerkette", leser=engel, leer_ok=True, start="https://www.engelvoelkers.com/de/de/immobilien/res/kaufen/haus/sachsen/bad-dueben",
          abrufe=["https://www.engelvoelkers.com/de/de/immobilien/res/kaufen/haus/sachsen/bad-dueben"]),
     dict(id="regio24", name="Regionalimmobilien24", art="Portal", leser=regio24, leer_ok=True, start="https://www.regionalimmobilien24.de/nordsachsen/bad-dueben/kaufen/haus/",
-         abrufe=["https://www.regionalimmobilien24.de/nordsachsen/bad-dueben/kaufen/haus/"]),
+         abrufe=["https://www.regionalimmobilien24.de/nordsachsen/bad-dueben/kaufen/haus/", "https://www.regionalimmobilien24.de/nordsachsen/laussig/kaufen/haus/"]),
     dict(id="immosuchmaschine", name="Immosuchmaschine", art="Sammelsuche, auch ImmoScout24", leser=immosuchmaschine, start="https://www.immosuchmaschine.de/g/04849-bad-dueben/haus-kaufen",
-         abrufe=["https://www.immosuchmaschine.de/g/04849-bad-dueben/haus-kaufen", "https://www.immosuchmaschine.de/g/04849-bad-dueben/einfamilienhaus-kaufen"]),
+         abrufe=["https://www.immosuchmaschine.de/g/04849-bad-dueben/haus-kaufen", "https://www.immosuchmaschine.de/g/04849-bad-dueben/einfamilienhaus-kaufen", "https://www.immosuchmaschine.de/g/04838-laussig/haus-kaufen",
+                 "https://www.immosuchmaschine.de/g/04509-loebnitz/haus-kaufen", "https://www.immosuchmaschine.de/g/06774-muldestausee/haus-kaufen"]),
     dict(id="trovit", name="Trovit", art="Sammelsuche, auch immobilien.de", leser=trovit, start="https://de.trovit.com/immobilien/haus-bad-d%C3%BCben",
-         abrufe=["https://de.trovit.com/immobilien/haus-bad-d%C3%BCben"]),
+         abrufe=["https://de.trovit.com/immobilien/haus-bad-d%C3%BCben", "https://de.trovit.com/immobilien/haus-lau%C3%9Fig", "https://de.trovit.com/immobilien/haus-muldestausee", "https://de.trovit.com/immobilien/schwemsal"]),
+    dict(id="immobilo", name="immobilo", art="Sammelsuche, auch ImmoScout24", leser=immobilo, start="https://www.immobilo.de/kaufen/haus/bad-dueben",
+         abrufe=[f"https://www.immobilo.de/kaufen/haus/{o}" for o in ("bad-dueben", "laussig", "muldestausee")]),
+    dict(id="nestoria", name="Nestoria", art="Sammelsuche", leser=nestoria, start="https://www.nestoria.de/immobilien/kaufen/bad-dueben",
+         abrufe=[f"https://www.nestoria.de/immobilien/kaufen/{o}" for o in ("bad-dueben", "bad-dueben?page=2", "laussig", "zschepplin", "muldestausee")]),
+    dict(id="meinestadt", name="meinestadt.de", art="Portal, zeigt Immowelt-Anzeigen", leser=meinestadt, start="https://www.meinestadt.de/bad-dueben/immobilien/haus-kaufen",
+         abrufe=[f"https://www.meinestadt.de/{o}" for o in ("bad-dueben/immobilien/haus-kaufen", "bad-dueben/immobilien/haus-kaufen?page=2", "laussig/immobilien/haus-kaufen", "zschepplin/immobilien/haus-kaufen", "muldestausee/immobilien/haus-kaufen")]),
     dict(id="markt", name="markt.de", art="Portal", leser=markt, start="https://www.markt.de/bad-dueben/immobilien/kaufen/haeuser/",
-         abrufe=["https://www.markt.de/bad-dueben/immobilien/kaufen/haeuser/"]),
+         abrufe=[f"https://www.markt.de/{o}/immobilien/kaufen/haeuser/" for o in ("bad-dueben", "laussig", "muldestausee")]),
     dict(id="1a", name="1A-Immobilienmarkt", art="Portal", leser=eins_a, start="https://www.1a-immobilienmarkt.de/suchen/bad-dueben/haus-kaufen.html",
          abrufe=["https://www.1a-immobilienmarkt.de/suchen/bad-dueben/haus-kaufen.html"]),
     dict(id="zvg", name="ZVG-Portal der Justiz", art="Zwangsversteigerungen", leser=zvg, leer_ok=True, start="https://www.zvg-portal.de/index.php?button=Termine%20suchen",
-         abrufe=[("https://www.zvg-portal.de/index.php?button=Suchen", _ZVG)]),
+         abrufe=[("https://www.zvg-portal.de/index.php?button=Suchen", dict(_ZVG, land_abk=land, plz=plz)) for land, plz in (("sn", "04849"), ("sn", "04838"), ("sn", "04509"), ("st", "06774"), ("st", "06905"), ("st", "06772"))]),
     dict(id="kip", name="Kommunales Immobilienportal", art="Stadt Bad Düben", leser=kip, leer_ok=True, start="https://www.kip.net/sachsen/bad-dueben",
          abrufe=["https://www.kip.net/sachsen/bad-dueben"]),
 ]
@@ -423,12 +536,11 @@ RANG = {q["id"]: i for i, q in enumerate(QUELLEN)}
 NUR_LINK = [
     ("ImmoScout24", "https://www.immobilienscout24.de/Suche/de/sachsen/nordsachsen-kreis/bad-dueben/haus-kaufen"),
     ("immobilien.de", "https://www.immobilien.de/"),
-    ("Sparkassen-Immobilien", "https://immobilien.sparkasse.de/"),
     ("Busch Immobilien", "https://www.busch-immobilien-leipzig.de/"),
     ("HausHirsch", "https://haushirsch.de/suche/"),
     ("Estelle Immobilien", "https://estelle-immobilien.de/immobilien-angebote/"),
     ("Heimat Makler", "https://www.heimat-makler.de/immobilien/"),
-    ("Nestoria", "https://www.nestoria.de/haus/kaufen/bad-dueben"),
+    ("Senger & Frank, Dessau", "https://ivc-frank.de/immobilienangebote.html"),
     ("Quoka", "https://www.quoka.de/immobilien/haus-kaufen/"),
     ("LVZ-Immo", "https://www.lvz-immo.de/"),
 ]

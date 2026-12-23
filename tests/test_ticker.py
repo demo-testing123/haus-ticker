@@ -8,6 +8,7 @@ import bestand
 import heizung
 import quellen
 import sammeln
+import umkreis
 from robots import erlaubt
 
 HEUTE = date(2026, 12, 22)
@@ -53,7 +54,7 @@ class Filter(unittest.TestCase):
 
     def test_baujahr_im_text(self):
         for t, j in (("Baujahr ca. 1870 bietet", 1870), ("Das Haus wurde 1984 in", None), ("wurde errichtet 1984", 1984),
-                     ("(BJ 2021)", 2021), ("Dieser im Jahr 2012 von einem", 2012), ("ca. 1963 errichtete", 1963), ("13239 m²", None)):
+                     ("(BJ 2021)", 2021), ("Dieser im Jahr 2012 von einem", 2012), ("ca. 1963 errichtete", 1963), ("im Jahr 1920 errichtete und 1999 umfassend erweiterte Wohnhaus", 1920), ("13239 m²", None)):
             self.assertEqual(bestand.baujahr_aus_text(t), j, t)
 
 
@@ -84,9 +85,22 @@ class Heizung(unittest.TestCase):
 
 class Orte(unittest.TestCase):
     def test_ortsteil(self):
-        for t, o in (("Doppelhaushälfte in Bad Düben OT Hammermühle", "Bad Düben-Hammermühle"), ("Einfamilienhaus in Pressel zu verkaufen", "Laußig-Pressel"), ("Gemeinde Laußig mit ihrem Ortsteil Kossa", "Laußig-Kossa"),
-                     ("in Bad Düben-Wellaune bietet", "Bad Düben-Wellaune"), ("Angebote bieten der Gasthof Hammermühle", "Bad Düben"), ("", "Bad Düben")):
-            self.assertEqual(quellen.ortsname("Bad Düben", quellen.ortsteil(t)), o, t)
+        for titel, t, o in (("Doppelhaushälfte in Bad Düben OT Hammermühle", "", "Bad Düben-Hammermühle"), ("Einfamilienhaus in Pressel zu verkaufen", "", "Laußig-Pressel"), ("", "Gemeinde Laußig mit ihrem Ortsteil Kossa", "Laußig-Kossa"),
+                            ("", "in Bad Düben-Wellaune bietet", "Bad Düben-Wellaune"), ("", "Angebote bieten der Gasthof Hammermühle", "Bad Düben"), ("", "", "Bad Düben"), ("Haus in Pouch", "", "Bad Düben")):
+            self.assertEqual(umkreis.ortsname("Bad Düben", umkreis.ortsteil(titel, t, "Bad Düben")), o, (titel, t))
+
+    def test_adresse_und_entfernung(self):
+        for a, o, km in (("06774 Muldestausee OT Rösa", "Muldestausee-Rösa", 7.3), ("04838 Hohenprießnitz", "Zschepplin-Hohenprießnitz", 6.7), ("04849 Bad Dueben", "Bad Düben", 0), ("04509, Löbnitz, Land Sachsen", "Löbnitz", 8.4),
+                         ("06774 Muldenstausee", "Muldestausee", None), ("06774 Muldestausee (Pouch)", "Muldestausee-Pouch", umkreis.FERN), ("06905 Bad Schmiedeberg", "Bad Schmiedeberg", umkreis.FERN), ("06905 Bad Schmiedeberg OT Söllichau", "Bad Schmiedeberg-Söllichau", 5.7)):
+            l = umkreis.lage(a)
+            name = umkreis.ortsname(l["ort"], l["ortsteil"])
+            self.assertEqual((name, umkreis.entfernung(name)), (o, km), a)
+        for a in ("04838 Eilenburg", "18314 Löbnitz", "01277 Dresden Gruna", "", None):  # gleichnamige Orte woanders
+            self.assertIsNone(umkreis.lage(a), a)
+
+    def test_grenze(self):
+        self.assertEqual([umkreis.drin(k) for k in (0, 10.4, 10.6, None, umkreis.FERN)], [True, True, False, False, False])
+        self.assertAlmostEqual(umkreis.luftlinie(51.6166, 12.4988), 6.55, delta=.05)
 
 
 class Makler(unittest.TestCase):
@@ -152,6 +166,20 @@ class Dubletten(unittest.TestCase):
                          ("reichenbach", h("Doppelhaushälfte", preis=125000, wohnflaeche=100, grundstueck=729, zimmer=4)))
         self.assertEqual(len(g), 1)
         self.assertEqual(len(g[0]["links"]), 3)
+
+    def test_sammelsuche_ohne_flaeche(self):
+        t = "In dem geplanten Gebiet befindet sich ein zweistöckiges massiv errichtetes Objekt mit zwei Garagen"
+        g = self.gruppen(("immowelt", h("Gebäude als Ausbauhaus", preis=140000, wohnflaeche=350, text=t)), ("immobilo", h("Massives Objekt", preis=140000, text=t)),
+                         ("nestoria", h("10 Schlafzimmer Haus Bad Düben LS107117012", preis=67000)), ("kleinanzeigen", h("Reihenhaus mit viel Platz", preis=67000, wohnflaeche=210)))
+        self.assertEqual(sorted((x["titel"], x["wohnflaeche"]) for x in g), [("Gebäude als Ausbauhaus", 350), ("Reihenhaus mit viel Platz", 210)])
+
+    def test_katalogpreis_daneben(self):
+        g = self.gruppen(("immowelt", h("Stadtvilla individuell planen", preis=448690, wohnflaeche=151)), ("nestoria", h("8 Schlafzimmer Haus Bad Düben Deutschland 104910912", preis=449000)))
+        self.assertEqual(len(g), 2)
+
+    def test_gleicher_preis_in_anderem_ort_ist_ein_anderes_haus(self):
+        g = self.gruppen(("immowelt", h("Haus A", preis=150000, wohnflaeche=120)), ("immowelt", h("Haus B", preis=150000, wohnflaeche=120, ort="Löbnitz")))
+        self.assertEqual([(x["ort"], round(x["km"])) for x in g], [("Bad Düben", 0), ("Löbnitz", 8)])
 
     def test_verschiedene_haeuser_bleiben_getrennt(self):
         g = self.gruppen(("immowelt", h("Doppelhaushälfte A", preis=150000, wohnflaeche=125, zimmer=7, grundstueck=1400)),

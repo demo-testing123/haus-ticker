@@ -1,6 +1,6 @@
 # Haus-Ticker Bad Düben
 
-Zeigt aktuelle **Bestandshäuser** in Bad Düben (04849) aus mehreren Quellen auf einer Seite. Neubau-Werbung von Hausbaufirmen wird aussortiert, dasselbe Haus auf mehreren Portalen erscheint nur einmal.
+Zeigt aktuelle **Bestandshäuser** in Bad Düben (04849) und bis 10 km Umkreis aus mehreren Quellen auf einer Seite. Neubau-Werbung von Hausbaufirmen wird aussortiert, dasselbe Haus auf mehreren Portalen erscheint nur einmal.
 
 **Seite:** https://demo-testing123.github.io/haus-ticker/
 
@@ -10,8 +10,9 @@ GitHub Actions startet viermal täglich `sammeln.py`:
 
 1. `quellen.py` liest die Trefferlisten der Anbieter. Pro Anbieter gibt es eine Funktion.
 2. `bestand.py` entscheidet zwischen Bestand, Neubau und unklar und nennt den Grund.
-3. `sammeln.py` führt Dubletten zusammen, merkt sich Preisänderungen und verschwundene Häuser und schreibt `docs/data/haeuser.json`.
-4. `docs/index.html` zeigt das Ergebnis.
+3. `umkreis.py` kennt die Orte ringsum mit ihrer Entfernung (Luftlinie, Wikidata) und erkennt den Ortsteil.
+4. `sammeln.py` führt Dubletten zusammen, merkt sich Preisänderungen und verschwundene Häuser und schreibt `docs/data/haeuser.json`.
+5. `docs/index.html` zeigt das Ergebnis.
 
 Von Hand starten: Reiter *Actions* → *Ticker aktualisieren* → *Run workflow*.
 
@@ -22,7 +23,7 @@ Von Hand starten: Reiter *Actions* → *Ticker aktualisieren* → *Run workflow*
 - Höchstens ein Abruf alle 2,5 Sekunden je Anbieter.
 - Gespeichert werden Eckdaten und der Link zum Original. Keine Beschreibungstexte, keine Namen von Privatleuten.
 - Fotos werden nicht kopiert: Gespeichert ist nur die Adresse, das Gerät lädt sie direkt vom Portal. Fehlt ein Foto oder sperrt das Portal, erscheint ein Platzhalter.
-- Der Ortsteil kommt von Immowelt oder aus eindeutigen Angaben im Text. 04849 gilt auch für Laußig (Pressel, Kossa …), der Filter „Nur Bad Düben“ blendet diese Häuser aus. Straßen werden nicht übernommen.
+- Der Ortsteil kommt von Immowelt oder aus eindeutigen Angaben im Text, ersatzweise zählt die Koordinate der Sparkasse. Gezeigt wird, was auf ganze Kilometer gerundet höchstens 10 km entfernt ist (`UMKREIS` in `umkreis.py`). Nennt eine Anzeige in Muldestausee oder Schönwölkau keinen Ortsteil, steht das Haus unter „nicht sicher zuzuordnen“. Straßen werden nicht übernommen.
 - Die Heizungsart kommt aus dem Anzeigentext (`heizung.py`). Häuser mit Gas- oder Ölheizung und Häuser über 4.000 € je m² Wohnfläche (`TEUER_AB` in `docs/app.js`) stehen immer unten.
 
 ## Lokal

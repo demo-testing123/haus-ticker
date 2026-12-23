@@ -27,7 +27,7 @@ NEUBAU_WORTE = [
     (r"kfw[ -]?(?:40|55)\b|\bqng\b|effizienzhaus 40", "KfW-/QNG-Neubaustandard"),
     (r"schlüsselfertig|frei planbar|individuell (?:geplant|planbar)|maßgeschneidert und flexibel|grundriss variabel|"
      r"so individuell wie du|feels like home|gestaltungsmöglichkeiten sind|nach ihren wünschen (?:gebaut|geplant)|"
-     r"wohntraum verwirklichen|haus bauen|bauen sie", "Planungsangebot"),
+     r"wohntraum verwirklichen|verwirkliche\w*\b.{0,20}\btraum vo[mn] eigenheim|haus bauen|bauen sie", "Planungsangebot"),
 ]
 BESTAND_WORTE = [
     (r"sanierungsbed|sanierungsstau|renovierungsbed|modernisierungsbed|teilsaniert|kernsaniert|\bsaniert|modernisiert|renoviert",
@@ -45,11 +45,8 @@ BAUJAHR_DAVOR = re.compile(r"\b((?:1[5-9]|20)\d\d)\s+(?:errichtete|erbaute|gebau
 
 
 def baujahr_aus_text(text):
-    for muster in (BAUJAHR, BAUJAHR_DAVOR):
-        treffer = muster.search(text or "")
-        if treffer:
-            return int(treffer.group(1))
-    return None
+    funde = [m for m in (BAUJAHR.search(text or ""), BAUJAHR_DAVOR.search(text or "")) if m]
+    return int(min(funde, key=lambda m: m.start())[1]) if funde else None  # "1920 errichtete und 1999 erweiterte": das erste zählt
 
 
 def _funde(liste, text):
@@ -101,7 +98,7 @@ def einordnen(haus, heute=None):
 
 NEUBAU_ZUSTAND = ("PROJECTED", "NEW_BUILD", "NEW", "UNDER_CONSTRUCTION", "FIRST_TIME_USE", "FIRST_TIME_OCCUPANCY")
 ZUSTAND = {"MODERNISED": "modernisiert", "RENOVATED": "renoviert", "REFURBISHED": "saniert", "WELL_KEPT": "gepflegt", "MAINTAINED": "gepflegt",
-           "NEED_OF_RENOVATION": "renovierungsbedürftig", "TO_BE_RENOVATED": "renovierungsbedürftig", "PARTLY_REFURBISHED": "teilsaniert"}
+           "NEED_OF_RENOVATION": "renovierungsbedürftig", "TO_BE_RENOVATED": "renovierungsbedürftig", "PARTLY_REFURBISHED": "teilsaniert", "FULLY_RENOVATED": "vollständig renoviert", "PARTLY_RENOVATED": "teilweise renoviert"}
 
 
 def art(haus):

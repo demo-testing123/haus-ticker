@@ -2,7 +2,7 @@
  "id": "/haus-ticker/",
  "name": "Haus-Ticker Bad Düben",
  "short_name": "Haus-Ticker",
- "description": "Bestandshäuser in Bad Düben aus neun Quellen, ohne Neubau-Werbung.",
+ "description": "Bestandshäuser in Bad Düben und 10 km Umkreis aus vielen Quellen, ohne Neubau-Werbung.",
  "lang": "de",
  "start_url": "./",
  "scope": "./",
