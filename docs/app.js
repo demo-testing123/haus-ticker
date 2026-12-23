@@ -22,6 +22,7 @@ const STERN = "m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9L3.5 9.
 const TEILEN = "M12 15V4m0 0L8 8m4-4 4 4M5 12v7.5h14V12";
 const BLATT = "M9 4h10v13H9zM5 8v12h10";
 const AUGE = "M3 12s3.5-6.5 9-6.5S21 12 21 12s-3.5 6.5-9 6.5S3 12 3 12zM4 20 20 4";
+const KRAN = "M5 21V4h13M5 8h5M10 4v4M16 4v6m-2 3h4v-3h-4zM2.5 21h8";
 const PFEIL = "m6 9 6 6 6-6";
 
 function el(tag, attr = {}, ...kinder) {
@@ -100,6 +101,85 @@ function hochwasser(h) {
     w.jahre && `Fläche war ${w.jahre.join(" und ")} überflutet.`,
     w.nahe && `Weniger als ${w.nahe} m entfernt beginnt ein Hochwassergebiet${w.nahe_stufe === "deich" ? " hinter einem Deich" : ""}.`)];
 }
+// ---------- Geplante Bauvorhaben ----------
+const ARTEN = { wind: "Windkraft", strasse: "Straße", kies: "Kiesabbau", energie: "Energie", solar: "Solar", gewerbe: "Gewerbe", handel: "Einzelhandel", freizeit: "Freizeit", wohnen: "Wohnen", sonst: "Bebauungsplan" };
+let plaene = null;
+async function holePlaene() {
+  if (!plaene) { const r = await fetch("data/plaene.json", { cache: "no-cache" }); if (!r.ok) throw Error(r.status); plaene = await r.json(); }
+  return plaene;
+}
+/** Meter bis zum Rand des Vorhabens, 0 mitten darin. Dieselbe Rechnung steht in plaene.py. */
+function abstand(breite, laenge, form) {
+  const my = 111320, mx = my * Math.cos(breite * Math.PI / 180);
+  let innen = false, nah = 1e9;
+  for (const teil of form.teile) {
+    const p = teil.map(([x, y]) => [(x - laenge) * mx, (y - breite) * my]);
+    if (p.length === 1) nah = Math.min(nah, Math.hypot(...p[0]));
+    for (let i = 1; i < p.length; i++) {
+      const [x1, y1] = p[i - 1], dx = p[i][0] - x1, dy = p[i][1] - y1, t = Math.max(0, Math.min(1, -(x1 * dx + y1 * dy) / (dx * dx + dy * dy || 1)));
+      nah = Math.min(nah, Math.hypot(x1 + t * dx, y1 + t * dy));
+      if (form.art === "flaeche" && y1 > 0 !== p[i][1] > 0 && x1 - y1 * dx / dy > 0) innen = !innen;
+    }
+  }
+  return innen ? 0 : nah;
+}
+const runden = m => m < 1 ? 0 : m < 1000 ? Math.max(100, Math.round(m / 100) * 100) : Math.round(m / 500) * 500;
+const weite = m => m < 1000 ? `${m} m` : `${nr1(m / 1000)} km`;
+const nr1 = n => n.toLocaleString("de-DE", { maximumFractionDigits: 1 });
+/** Ein Vorhaben als Listeneintrag; wo: "entfernt" oder "von der Ortsmitte" */
+function vorhaben(v, m, wo) {
+  const p = v.form.teile[0], [x, y] = p[p.length >> 1], art = ARTEN[v.art], imPlan = !["wind", "strasse", "kies"].includes(v.art); // nur Bebauungspläne zeigt die amtliche Karte
+  return el("li", {}, el("b", {}, v.name), el("span", {}, `${art}, ${m ? `etwa ${weite(m)} ${wo}` : wo === "entfernt" ? "das Haus liegt im Plangebiet" : "in der Ortsmitte"}`),
+    el("small", {}, [v.stand, v.ha && `${nr1(v.ha)} ha`, v.datum && "Stand " + datum(v.datum, { month: "long", year: "numeric" })].filter(Boolean).join(", ") + ". ",
+      v.link && aussen(v.link, {}, "Quelle"), v.link && imPlan && " · ", imPlan && aussen(`https://rapis.ipm-gis.de/client/?center=${x},${y},4326&level=10`, {}, "Amtliche Karte")));
+}
+const rapis = () => ["Daten: ", aussen("https://rapis.sachsen.de", {}, `RAPIS Sachsen ${datum(plaene.abruf, { month: "2-digit", year: "numeric" })}`), ", ", aussen("https://www.govdata.de/dl-de/by-2-0", {}, "Lizenz dl-de/by-2-0"), "."];
+const MULDE = "https://www.gemeinde-muldestausee.de/Bauen-Wirtschaft-Entwicklung/";
+function bauvorhaben(h) {
+  const id = "b" + ++zaehler, feld = el("div", { class: "vorhaben", id, hidden: true }), anzahl = h.bau?.nahe.length;
+  const knopf = el("button", { class: "knopf zweit", type: "button", "aria-expanded": "false", "aria-controls": id, onclick: async () => {
+    if (!feld.firstChild) await fuelle();
+    if (!feld.firstChild) return; // nicht geladen, die Meldung steht unten
+    feld.hidden = !feld.hidden; knopf.setAttribute("aria-expanded", String(!feld.hidden));
+  } }, bild(KRAN), el("span", {}, "Bauvorhaben prüfen" + (anzahl ? ` (${anzahl} in der Nähe)` : "")));
+  async function fuelle() {
+    if (land(h) !== "Sachsen") {
+      feld.append(el("p", {}, "Sachsen-Anhalt hat keine offene Karte mit Bauplänen, deshalb kann der Ticker hier nichts ausmessen."), ...(h.ort.startsWith("Muldestausee") ? [
+        el("p", {}, "Die Gemeinde Muldestausee veröffentlicht ihre ", aussen(MULDE + "Planen-Bauen-Wohnen/Bebauungspl%C3%A4ne/", {}, "Bebauungspläne nach Ortsteil"), " und ", aussen(MULDE + "Planen-Bauen-Wohnen/%C3%96ffentlichkeitsbeteiligung-Tr%C3%A4gerbeteiligung/", {}, "laufende Beteiligungen"), "."),
+        el("p", {}, "Windräder: Seit Juni 2026 verfolgt die Gemeinde ", aussen(MULDE + "Klima-Energie/Windenergie/", {}, "keine Windparks"), " mehr.")] : [el("p", {}, "Frag beim Bauamt der Gemeinde nach.")]));
+      return;
+    }
+    try { await holePlaene(); } catch { feld.replaceChildren(); melde("Bauvorhaben nicht geladen. Internet prüfen und noch einmal tippen."); return; }
+    const liste = el("ul"), kopf = el("p", { "aria-live": "polite" });
+    const zeig = (text, funde, wo) => {
+      const l = funde.map(([i, m]) => [plaene.vorhaben.find(v => v.id === i), m]).filter(([v]) => v);
+      kopf.textContent = text + (l.length ? "" : " In der Nähe ist nichts eingetragen."); liste.replaceChildren(...l.map(([v, m]) => vorhaben(v, m, wo)));
+    };
+    const g = h.bau?.genau, ort = h.ort.split("-").at(-1);
+    zeig(!h.bau ? "Der Ort ist nicht genau genug bekannt." : g === null ? `Die Anzeige nennt keine genaue Lage. Gemessen ist ab der Ortsmitte von ${ort}.` : g ? "Gemessen ab der Adresse in der Anzeige." : "Die Lage ist nur ungefähr bekannt, die Entfernungen deshalb auch.", h.bau?.nahe || [], g === null ? "von der Ortsmitte" : "entfernt");
+    if (!h.bau) kopf.textContent = "Der Ort ist nicht genau genug bekannt. Mit der Adresse geht es.";
+    const eingabe = el("input", { id: id + "a", type: "text", autocomplete: "off", placeholder: "Straße und Hausnummer" }), los = el("button", { class: "knopf", type: "submit" }, "Prüfen");
+    const formular = el("form", { onsubmit: async e => {
+      e.preventDefault(); if (!eingabe.value.trim()) return eingabe.focus();
+      los.disabled = true;
+      try {
+        const o = await sucheAdresse(eingabe.value.trim(), h);
+        if (!o) { kopf.textContent = "Diese Adresse wurde nicht gefunden. Schreib Straße, Hausnummer und Ort."; liste.replaceChildren(); return; }
+        const funde = plaene.vorhaben.map(v => [v.id, abstand(+o.lat, +o.lon, v.form), v.art]).filter(([, m, a]) => m <= plaene.reichweite[a]).sort((a, b) => a[1] - b[1]).map(([i, m]) => [i, runden(m)]);
+        const a = o.address || {}, wo = [[a.road || o.name, a.house_number].filter(Boolean).join(" "), a.village || a.town || a.hamlet || a.municipality].filter(Boolean).join(", ");
+        zeig(`Gemessen ab ${wo}.${a.house_number ? "" : " Die Hausnummer wurde nicht gefunden, die Entfernungen sind deshalb ungefähr."}`, funde, "entfernt");
+      } catch { kopf.textContent = "Die Adresssuche antwortet gerade nicht. Versuch es später noch einmal."; } finally { los.disabled = false; }
+    } }, el("label", { for: id + "a" }, g ? "Andere Adresse prüfen" : "Mit Adresse genau prüfen"), el("div", {}, eingabe, los), el("small", {}, "Zum Suchen geht die Adresse an ", aussen("https://www.openstreetmap.org/copyright", {}, "OpenStreetMap"), ". Der Ticker speichert sie nicht."));
+    feld.append(kopf, liste, formular, el("small", {}, "Einzelne Baugenehmigungen, etwa für ein Haus nebenan, stehen nicht darin. Die kennt das Bauamt. ", ...rapis()));
+  }
+  return el("div", { class: "bau" }, knopf, feld);
+}
+async function sucheAdresse(text, h) {
+  const ort = h.ort.split("-")[0], frage = /,|\d{5}/.test(text) ? text : `${text}, ${h.plz} ${ort}`;
+  const r = await fetch("https://nominatim.openstreetmap.org/search?" + new URLSearchParams({ format: "jsonv2", addressdetails: 1, limit: 1, countrycodes: "de", bounded: 1, viewbox: "12.38,51.72,12.80,51.46", "accept-language": "de", q: frage }));
+  if (!r.ok) throw Error(r.status);
+  return (await r.json())[0];
+}
 /** Checkliste: true und false stehen in der Anzeige, sonst sagt sie nichts dazu */
 const PUNKTE = { fussboden: ["Fußbodenheizung", "eine Fußbodenheizung"], solar: ["Solaranlage", "eine Solaranlage"], keller: ["Keller", "einen Keller"] };
 const hat = (h, k) => h.ausstattung?.[k];
@@ -176,7 +256,7 @@ function anfrage(h) {
   const haken = (h.hinweise || []).join(" "), unklar = gewaehlt().filter(k => hat(h, k) === undefined);
   const fragen = [nurSammelsuche(h) && "Ist das Haus noch zu haben?", !h.preis && "Wie hoch ist der Kaufpreis?", /vermietet/.test(haken) && "Was ist vermietet, zu welcher Miete, und wann könnte ich selbst einziehen?", /bezugsfrei/.test(haken) && "Ab wann könnte ich einziehen?", /Wohnrecht/.test(haken) && "Welches Wohnrecht oder welcher Nießbrauch besteht?",
     sanieren(h) && "Was muss gemacht werden, etwa an Dach, Elektrik und Leitungen?", heizung(h) ? "Wie alt ist die Heizung, und wann wurde sie zuletzt gewartet?" : "Welche Heizung ist eingebaut, und wie alt ist sie?", !h.baujahr && "Wann wurde das Haus gebaut?",
-    !h.grundstueck && "Wie groß ist das Grundstück?", !h.energieklasse && "Welche Energieklasse steht im Energieausweis?", h.provision == null && "Fällt eine Käuferprovision an, und wie hoch ist sie?", !h.wasser?.genau && "Wie lautet die genaue Adresse?", unklar.length && `Gibt es ${unklar.map(k => PUNKTE[k][1]).join(" und ")}?`, "War das Grundstück schon von Hochwasser betroffen, etwa 2002 oder 2013?", "Wann wäre eine Besichtigung möglich?"].filter(Boolean);
+    !h.grundstueck && "Wie groß ist das Grundstück?", !h.energieklasse && "Welche Energieklasse steht im Energieausweis?", h.provision == null && "Fällt eine Käuferprovision an, und wie hoch ist sie?", !h.wasser?.genau && "Wie lautet die genaue Adresse?", unklar.length && `Gibt es ${unklar.map(k => PUNKTE[k][1]).join(" und ")}?`, "War das Grundstück schon von Hochwasser betroffen, etwa 2002 oder 2013?", "Sind in der Nachbarschaft Bauvorhaben geplant?", "Wann wäre eine Besichtigung möglich?"].filter(Boolean);
   return `Guten Tag,\n\nich interessiere mich für Ihr Angebot „${h.titel}“ in ${h.ort}${h.preis ? ` für ${eur(h.preis)}` : ""}. Können Sie mir bitte noch sagen:\n\n${fragen.map(f => "- " + f).join("\n")}\n\nVielen Dank und freundliche Grüße\n`;
 }
 async function kopiere(t, knopf) {
@@ -195,6 +275,7 @@ function angaben(h) {
     el("div", { class: "blatt" },
       el("h3", {}, h.titel),
       el("dl", { class: "tafel" }, ...zeilen.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, ...(Array.isArray(v) ? v : [String(v)]))])),
+      h.status !== "neubau" && !h.weg && bauvorhaben(h),
       el("div", { class: "ziele" }, ...h.links.map((l, i) => aussen(l.url, { class: i ? "knopf zweit" : "knopf" }, (i ? "Auch bei " : "Anzeige öffnen bei ") + (namen[l.quelle] || l.quelle))),
         h.status !== "neubau" && !h.weg && el("button", { class: "knopf zweit", type: "button", onclick: e => kopiere(anfrage(h), e.currentTarget) }, bild(BLATT), el("span", {}, "Anfrage kopieren")),
         el("button", { class: "knopf zweit", type: "button", onclick: e => teilen(h, e.currentTarget) }, bild(TEILEN), el("span", {}, "Teilen"))),
@@ -355,6 +436,12 @@ function zeichneAlles() {
     q.ok ? el("small", {}, q.art + (q.hinweis ? ", teilweise gelesen: " + q.hinweis : ""))
       : el("small", { class: "aus" }, "Gerade nicht lesbar" + (q.letzter_erfolg ? `, zuletzt gelesen am ${datum(q.letzter_erfolg)}. Bekannte Häuser bleiben zehn Tage im Ticker.` : `: ${q.hinweis}`)))));
   $("#pruefen").replaceChildren(...Object.keys(KARTEN).map(l => el("li", {}, el("b", {}, l + ": "), ...kartenlinks(l))));
+  $("#alle-vorhaben").ontoggle = async e => {
+    if (!e.target.open || $("#vorhaben").firstChild) return;
+    try { await holePlaene(); } catch { e.target.open = false; melde("Bauvorhaben nicht geladen. Internet prüfen und noch einmal tippen."); return; }
+    const l = plaene.vorhaben.map(v => [v, abstand(51.592, 12.585, v.form)]).filter(([, m]) => m < 12000).sort((a, b) => a[1] - b[1]);
+    $("#vorhaben").replaceChildren(...l.map(([v, m]) => vorhaben(v, runden(m), "vom Zentrum Bad Düben"))); $("#rapis").replaceChildren(...rapis());
+  };
   $("#selbst").replaceChildren(...daten.nur_link.map(n => el("li", {}, aussen(n.url, {}, n.name))));
 }
 
@@ -416,7 +503,7 @@ async function lade() {
     const r = await fetch("data/haeuser.json", { cache: "no-cache" });
     if (!r.ok) throw Error(r.status);
     const n = await r.json();
-    if (!daten || daten.stand !== n.stand) { daten = n; merkeBesuch(); zeichneAlles(); weg(); }
+    if (!daten || daten.stand !== n.stand) { daten = n; plaene = null; merkeBesuch(); zeichneAlles(); weg(); }
     else { const pause = Date.now() - besuch.zeit > PAUSE; merkeBesuch(); if (pause) zeichneListen(); else zeichneStand(); }
   } catch {
     if (daten) zeichneStand(); else $("#stand").textContent = "Angebote nicht geladen. Internet prüfen und oben rechts aktualisieren.";

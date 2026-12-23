@@ -1,6 +1,6 @@
 // Erst Netz, dann Speicher: online immer aktuell, offline der letzte Stand.
 const SPEICHER = "haus-ticker-1";
-const GERUEST = ["./", "index.html", "app.css", "app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "data/haeuser.json"];
+const GERUEST = ["./", "index.html", "app.css", "app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "data/haeuser.json", "data/plaene.json"];
 self.addEventListener("install", e => e.waitUntil(caches.open(SPEICHER).then(c => c.addAll(GERUEST)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith("haus-ticker-") && n !== SPEICHER).map(n => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {

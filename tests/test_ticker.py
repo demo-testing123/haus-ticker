@@ -1,5 +1,8 @@
-import sys
+import contextlib
+import io
 import json
+import sys
+import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
@@ -8,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 import bestand
 import heizung
 import hochwasser
+import plaene
 import quellen
 import sammeln
 import umkreis
@@ -318,6 +322,91 @@ class Hochwasser(unittest.TestCase):
         self.assertEqual(lage(dict()), dict(stufe="ort", betroffen=True))
         self.assertEqual(lage(dict(punkt=(51.50, 12.70)))["stufe"], "ort")  # Punkt passt nicht zum Ort
         self.assertIsNone(lage(dict(plz="06774", punkt=postweg)))           # Sachsen-Anhalt
+
+
+class Bauvorhaben(unittest.TestCase):
+    HEUTE = "2026-12-23"
+
+    def flaeche(self, l=12.60, b=51.60, d=.002):
+        return dict(art="flaeche", teile=[[[l, b], [l + d, b], [l + d, b + d], [l, b + d], [l, b]]])
+
+    def zusammen(self, **ebenen):
+        leer = {n: [] for n in plaene.EBENEN}
+        return [v for v in plaene.zusammenstellen({**leer, **ebenen}, self.HEUTE) if v["art"] != "wind"]
+
+    def plan(self, name, jahr, nr=1, status="im Verfahren", **k):
+        ms = int((date(jahr, 6, 1) - date(1970, 1, 1)).total_seconds() * 1000)
+        return dict(dict(name=name, status=status, dat_ro=ms, rok_nr=nr, objectid=nr, gemeinde="Bad Düben, Stadt", shape_area=20000), **k)
+
+    def test_abstand(self):
+        f = self.flaeche()
+        self.assertEqual(plaene.abstand(51.601, 12.601, f), 0)
+        self.assertAlmostEqual(plaene.abstand(51.599, 12.601, f), 111, delta=2)       # 0,001 Grad südlich
+        linie = dict(art="linie", teile=[[[12.60, 51.60], [12.61, 51.60]]])
+        self.assertAlmostEqual(plaene.abstand(51.601, 12.605, linie), 111, delta=2)   # Lot auf die Strecke, nicht zum Endpunkt
+        ring = dict(art="flaeche", teile=[*self.flaeche(d=.01)["teile"], *self.flaeche(12.604, 51.604, .002)["teile"]])
+        self.assertGreater(plaene.abstand(51.605, 12.605, ring), 50)                  # im Loch der Fläche
+
+    def test_runden(self):
+        self.assertEqual([plaene.runden(m) for m in (0, 20, 449, 960, 1100, 1300, 2749)], [0, 100, 400, 1000, 1000, 1500, 2500])
+
+    def test_arten_und_namen(self):
+        for name, typ, art in (("BPlan Agrar-Photovoltaik Pristäblich", "", "solar"), ("V-BPlan Laußig Solarpark Pressel", "S", "solar"), ("BPlan sonstiges Sondergebiet Biogasanlage Wannewitz", "", "energie"),
+                               ("BPlan B-Zentrum Einzelhandelsstandort Dommitzscher Straße", "S", "handel"), ("BPlan Krautgärten", "W", "wohnen"), ("ErgSatz Pressener Straße", "", "wohnen"), ("BPlan Umnutzung alte Gärtnerei (Körbitzweg)", "", "sonst")):
+            self.assertEqual(plaene.einordnen(name, typ), art, name)
+        self.assertEqual(plaene.sauber("V-BPlan Laußig Solarpark Pressel"), "Laußig Solarpark Pressel")
+        self.assertEqual(plaene.sauber("BPlan Nr. 22 Ferienhof Sausedlitz"), "Ferienhof Sausedlitz")
+
+    def test_altes_und_erledigtes_faellt_weg(self):
+        neu, alt = (self.plan("BPlan Neu", 2025, 1), self.flaeche()), (self.plan("BPlan Alt", 1998, 2), self.flaeche(12.7))
+        self.assertEqual([v["name"] for v in self.zusammen(planung=[neu, alt])], ["Neu"])
+        fertig = (self.plan("BPlan Neu", 2026, 3, "rechtskräftig"), self.flaeche())
+        self.assertEqual([(v["name"], v["stand"]) for v in self.zusammen(planung=[neu], in_kraft=[fertig])], [("Neu", "beschlossen, vielleicht schon gebaut")])
+        zweimal = [(self.plan("BPlan Park, 2. Änderung", 2022, 4), self.flaeche()), (self.plan("BPlan Park, 2.Änderung", 2021, 5), self.flaeche())]
+        self.assertEqual([v["id"] for v in self.zusammen(planung=zweimal)], ["4"])
+
+    def test_kiesgrube(self):
+        ms = lambda j: int((date(j, 12, 30) - date(1970, 1, 1)).total_seconds() * 1000)
+        g = lambda bis: (dict(name="Kiessandtagebau Brösen", status="Aktiv", bp_bis=ms(bis), betriebsnu=6008, objectid=1, shape_area=1e6), self.flaeche())
+        antrag = (self.plan("ABP Kiessandtagebau Brösen, Betr.-Nr.: 6008", 2023, thema_det="Abschlussbetriebsplan"), self.flaeche())
+        (v,) = self.zusammen(kies=[g(2028), g(2030)], kies_antrag=[antrag])
+        self.assertEqual((v["stand"], len(v["form"]["teile"])), ("Abbau genehmigt bis 2030, Abschluss beantragt", 2))
+        self.assertEqual(self.zusammen(kies=[g(2025)]), [])
+
+    def test_fehlermeldung_mit_status_200(self):
+        with self.assertRaises(ValueError):
+            plaene.lesen('{"error":{"code":500}}')
+
+    def test_ausfall_laesst_alten_stand_stehen(self):
+        with tempfile.TemporaryDirectory() as o:
+            d = Path(o) / "plaene.json"
+            d.write_text(json.dumps(dict(abruf="2026-12-01", vorhaben=[dict(id="1")])), "utf-8")
+            def kaputt(url):
+                raise OSError("keine Verbindung")
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(plaene.erneuern(kaputt, d, self.HEUTE), [dict(id="1")])
+            self.assertEqual(json.loads(d.read_text("utf-8"))["abruf"], "2026-12-01")
+            d.write_text(json.dumps(dict(abruf="2026-12-22", vorhaben=[dict(id="1")])), "utf-8")
+            self.assertEqual(plaene.erneuern(None, d, self.HEUTE), [dict(id="1")])    # erst nach drei Tagen wieder fragen
+
+    def test_lage_des_hauses(self):
+        v = [dict(id="7", art="wohnen", form=self.flaeche(12.59364, 51.59658))]
+        lage = lambda *g, v=v: sammeln.baulage([dict(dict(plz="04849", punkt=None, adresse=False), **x) for x in g], "Bad Düben", None, v)
+        self.assertEqual(lage(dict(punkt=(51.597, 12.594), adresse=True)), dict(genau=True, nahe=[["7", 0]]))
+        self.assertEqual(lage(dict())["genau"], None)
+        self.assertIsNone(lage(dict(plz="06774", punkt=(51.597, 12.594))))
+        self.assertIsNone(lage(dict(), v=[]))   # ohne Pläne nicht behaupten, dass nichts geplant ist
+
+    def test_adresse_wird_bei_neuen_plaenen_nachgelesen(self):
+        d = dict(ausstattung={}, karte=hochwasser.STAND, wasser=dict(stufe="frei", genau=True), plan="alt")
+        u = "https://www.kleinanzeigen.de/s-anzeige/1"
+        self.assertEqual([sammeln.vollstaendig(u, d, k) for k in ("alt", "neu", None)], [True, False, True])
+        self.assertTrue(sammeln.vollstaendig(u, dict(d, wasser=None), "neu"))          # nie eine Adresse gehabt
+
+    def test_windgebiete(self):
+        w = json.loads(plaene.WIND.read_text("utf-8"))["gebiete"]
+        self.assertEqual({g["id"] for g in w}, {"wind-13", "wind-14", "wind-16"})
+        self.assertAlmostEqual(plaene.abstand(51.592, 12.585, w[0]["form"]), 2050, delta=60)
 
 
 class Versteigerung(unittest.TestCase):

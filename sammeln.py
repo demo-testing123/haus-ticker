@@ -17,6 +17,7 @@ from pathlib import Path
 import bestand
 import heizung
 import hochwasser
+import plaene
 from quellen import KUNSTTITEL, NUR_LINK, QUELLEN, RANG, details
 from robots import erlaubt
 from umkreis import GEMEINDE, ORTSMITTE, UMKREIS, drin, entfernung, luftlinie, nachbarn, ortsname, ortsteil
@@ -152,7 +153,21 @@ def wasserlage(g, ort, teil):
     return aus_expose[0] if aus_expose else hochwasser.im_ort(*mitte)
 
 
-def zusammenfuehren(treffer):
+def baulage(g, ort, teil, vorhaben):
+    """Geplante Vorhaben in der Nähe. genau: True = Adresse bekannt, False = ungefährer Punkt, None = nur ab Ortsmitte gemessen. Ohne Pläne oder in Sachsen-Anhalt None."""
+    mitte = ORTSMITTE.get(teil or ort)
+    if not vorhaben or any(h["plz"].startswith("06") for h in g):
+        return None
+    aus_expose = next((h["bau"] for h in g if h.get("bau") and h["bau"]["genau"]), None)
+    if aus_expose or not mitte:
+        return aus_expose
+    for h in g:
+        if h["punkt"] and luftlinie(*h["punkt"], mitte) < 4:
+            return dict(genau=any(x["adresse"] for x in g), nahe=plaene.nahe(vorhaben, *h["punkt"]))
+    return dict(genau=None, nahe=plaene.nahe(vorhaben, *mitte, zugabe=1000 if (teil or ort) == "Bad Düben" else 300))  # die Stadt ist größer als die Dörfer
+
+
+def zusammenfuehren(treffer, vorhaben=()):
     gruppen = []
     for h in sorted(treffer, key=lambda h: RANG[h["quelle"]]):
         passend = [g for g in gruppen if any(gleich(h, x) for x in g)]
@@ -186,7 +201,7 @@ def zusammenfuehren(treffer):
         gemeinde = next((h["ort"] for h in g if RANG[h["quelle"]] <= RANG["sparkasse"]), None) or next((h["ort"] for h in g if h["ort"] != "Bad Düben"), "Bad Düben")
         teil = next((h["ortsteil"] for h in g if h.get("ortsteil") and GEMEINDE[h["ortsteil"]] in nachbarn(gemeinde)), None) or ortsteil("", e["text"], gemeinde)
         e["ort"] = ortsname(gemeinde, teil)
-        e["wasser"] = wasserlage(g, gemeinde, teil)
+        e["wasser"], e["bau"] = wasserlage(g, gemeinde, teil), baulage(g, gemeinde, teil, vorhaben)
         funde = [h.get("ausstattung") or {} for h in g] + [bestand.ausstattung(e["text"])]
         e["ausstattung"] = {k: any(f.get(k) for f in funde) for k in ("fussboden", "solar", "keller") if any(k in f for f in funde)}
         e["titel"] = e["titel"] or f"{bestand.art(dict(e, titel=g[0]['titel']))} in {teil or gemeinde}"
@@ -259,20 +274,25 @@ def zu_weit(h):
     return km is not None and not drin(km)
 
 
-def vollstaendig(url, d):
-    """Ältere Einträge ohne die neuen Angaben werden einmal nachgelesen."""
+def vollstaendig(url, d, plankennung=None):
+    """Ältere Einträge ohne die neuen Angaben werden einmal nachgelesen, Anzeigen mit Adresse auch, wenn neue Bauvorhaben dazukommen: Die Adresse speichern wir nicht."""
+    if plankennung and d.get("wasser") and d.get("plan") != plankennung:
+        return False
     return "ausstattung" in d and ("kleinanzeigen.de" not in url or d.get("karte") == hochwasser.STAND)
 
 
-def exposes_ergaenzen(netz, treffer, speicher):
+def exposes_ergaenzen(netz, treffer, speicher, vorhaben=()):
     """Baujahr und Grundstück aus Exposés nachladen: nur wo erlaubt, nur einmal je Anzeige, nicht für erkannten Neubau."""
+    kennung = hashlib.sha1(" ".join(sorted(v["id"] for v in vorhaben)).encode()).hexdigest()[:8] if vorhaben else None
+
     def laden(quelle):
-        offen = [h for h in treffer if h["quelle"] == quelle and not vollstaendig(h["url"], speicher.get(h["url"], {})) and not zu_weit(h) and bestand.einordnen(h)[0] != "neubau"]
+        offen = [h for h in treffer if h["quelle"] == quelle and not vollstaendig(h["url"], speicher.get(h["url"], {}), kennung) and not zu_weit(h) and bestand.einordnen(h)[0] != "neubau"]
         for h in offen[:MAX_DETAILS]:
             try:
                 d = details(h["url"], netz.holen(h["url"]))
                 punkt = d.pop("punkt")  # gespeichert wird nur das Ergebnis
-                speicher[h["url"]] = dict(d, karte=hochwasser.STAND, wasser=hochwasser.pruefen(*punkt) if punkt else None)
+                speicher[h["url"]] = dict(d, karte=hochwasser.STAND, wasser=hochwasser.pruefen(*punkt) if punkt else None,
+                                          **(dict(plan=kennung, bau=dict(genau=punkt[2], nahe=plaene.nahe(vorhaben, *punkt[:2]))) if punkt and vorhaben else {}))
             except Gesperrt as f:
                 print("    Exposés gesperrt:", quelle, f)
                 break
@@ -298,9 +318,15 @@ def exposes_ergaenzen(netz, treffer, speicher):
         h["ortsteil"] = h["ortsteil"] or d.get("ortsteil")
         h["beschreibung"] = d.get("beschreibung", "")
         h["ausstattung"], h["wasser"] = d.get("ausstattung"), d.get("wasser")
+        h["bau"] = d.get("bau")
         h["hinweise"], h["sanierung"], h["provision"] = d.get("hinweise"), d.get("sanierung"), d.get("provision")
         if h["provision"] is None and d.get("provision_euro") and h["preis"]:
             h["provision"] = round(100 * d["provision_euro"] / h["preis"], 2)
+
+
+def genauer(neu, vorher):
+    """Die genauere Lage gewinnt, bei gleicher Genauigkeit die neue."""
+    return max((neu, vorher), key=lambda w: -1 if not w else {True: 2, False: 1}.get(w.get("genau"), 0))
 
 
 def fortschreiben(gruppen, alt, stand, jetzt):
@@ -331,7 +357,7 @@ def fortschreiben(gruppen, alt, stand, jetzt):
                 g["zustand"] = g["zustand"] or vor.get("zustand")
                 g["ausstattung"] = {**(vor.get("ausstattung") or {}), **g["ausstattung"]}
                 g["provision"] = vor.get("provision") if g["provision"] is None else g["provision"]
-            g["wasser"] = max((g["wasser"], vor.get("wasser")), key=lambda w: -1 if not w else 2 if w.get("genau") else 1 if "genau" in w else 0)
+            g["wasser"], g["bau"] = genauer(g["wasser"], vor.get("wasser")), genauer(g["bau"], vor.get("bau"))
             if g["ort"] == "Bad Düben" or g["km"] is None:
                 g["ort"], g["km"] = vor["ort"], vor.get("km", entfernung(vor["ort"]))
         if g["zimmer"] and g["wohnflaeche"] and g["wohnflaeche"] / g["zimmer"] > 100:
@@ -347,7 +373,7 @@ def fortschreiben(gruppen, alt, stand, jetzt):
             id=vor["id"] if vor else hashlib.sha1(g["alle_urls"][0].encode()).hexdigest()[:10],
             titel=re.sub(r"[\s!–-]*\bab mtl\..*", "", g["titel"], flags=re.I).strip(), art=bestand.art(g), status=status, grund=grund, preis=g["preis"], wohnflaeche=g["wohnflaeche"],
             grundstueck=g["grundstueck"], zimmer=g["zimmer"], baujahr=g["baujahr"] if status == "bestand" else None, energieklasse=g["energieklasse"] or None, heizung=g["heizung"] if status != "neubau" else [], bilder=g["bilder"], fotos=g["fotos"] if status != "neubau" else [],
-            zustand=g["zustand"], hinweise=g["hinweise"] if status != "neubau" else [], ausstattung=g["ausstattung"] if status != "neubau" else {}, wasser=g["wasser"] if status != "neubau" else None, provision=g["provision"], versteigerung=g.get("versteigerung"), plz=g["plz"], ort=g["ort"], km=None if g["km"] is None else round(g["km"]), anbieter=[re.split(r" - | in Vertretung| Inh\. ", f)[0].strip() for f in g["anbieter"]] or (vor["anbieter"] if vor else []), links=links,
+            zustand=g["zustand"], hinweise=g["hinweise"] if status != "neubau" else [], ausstattung=g["ausstattung"] if status != "neubau" else {}, wasser=g["wasser"] if status != "neubau" else None, bau=g["bau"] if status != "neubau" else None, provision=g["provision"], versteigerung=g.get("versteigerung"), plz=g["plz"], ort=g["ort"], km=None if g["km"] is None else round(g["km"]), anbieter=[re.split(r" - | in Vertretung| Inh\. ", f)[0].strip() for f in g["anbieter"]] or (vor["anbieter"] if vor else []), links=links,
             alle_urls=sorted(set(g["alle_urls"]) | set(vor["alle_urls"] if vor else [])),
             eingestellt=min((d for d in (g["eingestellt"], vor and vor["eingestellt"]) if d), default=None),
             entdeckt=vor["entdeckt"] if vor else (None if erstlauf else jetzt), zuletzt=jetzt, weg=None,
@@ -377,12 +403,13 @@ def main():
     if not treffer:
         print("Keine einzige Quelle lieferte Daten, der alte Stand bleibt.")
         return 1
-    exposes_ergaenzen(netz, treffer, speicher)
+    vorhaben = plaene.erneuern(netz.holen, ZIEL.with_name("plaene.json"), jetzt[:10])
+    exposes_ergaenzen(netz, treffer, speicher, vorhaben)
     # letzten Erfolg je Quelle merken
     frueher = {s["id"]: s for s in alt.get("quellen", [])}
     for s in stand:
         s["letzter_erfolg"] = jetzt if s["ok"] else frueher.get(s["id"], {}).get("letzter_erfolg")
-    gruppen = zusammenfuehren(treffer)
+    gruppen = zusammenfuehren(treffer, vorhaben)
     nah = [g for g in gruppen if drin(g["km"]) or g["km"] is None and bestand.einordnen(g)[0] != "neubau"]
     haeuser = fortschreiben(nah, alt, stand, jetzt)
     aktuell = {u for h in haeuser for u in h["alle_urls"]} | {h["url"] for h in treffer}

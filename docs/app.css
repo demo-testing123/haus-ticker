@@ -158,3 +158,14 @@ main{padding-bottom:32px}
 }
 .liste .vielleicht{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}.vielleicht span{flex:1 1 14em}
 .punkt{display:block}
+/* Bauvorhaben */
+.bau{margin:0 0 9px}.bau>.knopf{width:100%;min-height:48px}
+div.vorhaben{margin:10px 0 14px;padding:4px 14px 12px;border:1px solid var(--linie);border-radius:10px;background:var(--grund)}
+.vorhaben p{margin:10px 0 0}.vorhaben small{display:block;font-size:14px;color:var(--leise)}
+.vorhaben ul,ul.vorhaben{list-style:none;margin:6px 0 0;padding:0}
+.vorhaben li{padding:9px 0;border-top:1px solid var(--linie)}.vorhaben li:first-child{border-top:0}
+.vorhaben li b,.vorhaben li span{display:block;overflow-wrap:anywhere}
+.vorhaben form{margin:8px 0 12px;padding-top:12px;border-top:1px solid var(--linie);display:grid;gap:5px}
+.vorhaben form div{display:flex;gap:8px}
+.vorhaben input{flex:1;min-width:0;min-height:44px;font-size:16px;color:var(--tinte);background:var(--flaeche);border:1px solid var(--linie);border-radius:8px;padding:8px 11px}
+.vorhaben form .knopf{flex:none;min-height:44px}

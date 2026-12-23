@@ -108,6 +108,28 @@
   "wasser": {
    "stufe": "frei",
    "genau": true
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": [
+    [
+     "3230096",
+     400
+    ],
+    [
+     "3230083",
+     500
+    ],
+    [
+     "3210174",
+     500
+    ],
+    [
+     "wind-16",
+     1000
+    ]
+   ]
   }
  },
  "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=einziehen-und-loswohnen-bungalow-in-schoener-siedlung-zu-verkaufen-04849": {
@@ -218,6 +240,16 @@
    "tiefe": "0,5 bis 1 m",
    "jahre": [
     2002
+   ]
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": [
+    [
+     "3180122",
+     1500
+    ]
    ]
   }
  },
@@ -379,6 +411,28 @@
   "wasser": {
    "stufe": "frei",
    "genau": true
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": [
+    [
+     "3220095",
+     100
+    ],
+    [
+     "3210174",
+     400
+    ],
+    [
+     "3230083",
+     700
+    ],
+    [
+     "wind-16",
+     2000
+    ]
+   ]
   }
  },
  "https://www.kleinanzeigen.de/s-anzeige/bebautes-grundstueck-im-aussenbereich/3601517604-208-3923": {
@@ -474,6 +528,24 @@
    "genau": true,
    "nahe": 25,
    "nahe_stufe": "hoch"
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": [
+    [
+     "3230096",
+     100
+    ],
+    [
+     "3260061",
+     600
+    ],
+    [
+     "wind-16",
+     1500
+    ]
+   ]
   }
  },
  "https://www.kleinanzeigen.de/s-anzeige/einziehen-und-wohlfuehlen-modernes-zuhause-mit-a-energieeffizienz/3573399210-208-3923": {
@@ -546,6 +618,20 @@
    "genau": true,
    "nahe": 100,
    "nahe_stufe": "hoch"
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": [
+    [
+     "3230096",
+     500
+    ],
+    [
+     "wind-16",
+     2000
+    ]
+   ]
   }
  },
  "https://www.kleinanzeigen.de/s-anzeige/wohn-und-geschaeftshaus-in-zentraler-aber-ruhiger-lage/3596152937-208-3923": {
@@ -618,6 +704,20 @@
   "wasser": {
    "stufe": "frei",
    "genau": true
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": [
+    [
+     "3210023",
+     200
+    ],
+    [
+     "3220016",
+     500
+    ]
+   ]
   }
  },
  "https://www.kleinanzeigen.de/s-anzeige/charmantes-kleines-einfamilienhaus-in-zentrumsnaher-lage-von-bad-dueben-zu-verkaufen-/3419196596-208-3923": {
@@ -656,6 +756,24 @@
    "genau": true,
    "nahe": 100,
    "nahe_stufe": "hoch"
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": [
+    [
+     "3230096",
+     700
+    ],
+    [
+     "3180122",
+     2000
+    ],
+    [
+     "wind-16",
+     2000
+    ]
+   ]
   }
  },
  "https://www.kleinanzeigen.de/s-anzeige/mehrgenerationenhaus-in-wellaune-ihr-traum-vom-leben-mit-viel-platz-und-garten/3536011655-208-3923": {
@@ -844,6 +962,16 @@
    "genau": true,
    "nahe": 100,
    "nahe_stufe": "deich"
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": [
+    [
+     "3180122",
+     300
+    ]
+   ]
   }
  },
  "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus/3470090375-208-3923": {
@@ -1147,6 +1275,16 @@
    "genau": true,
    "nahe": 100,
    "nahe_stufe": "hoch"
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": [
+    [
+     "6036",
+     600
+    ]
+   ]
   }
  },
  "https://immobilien.sparkasse.de/expose/FID-F14-268-671.html": {
@@ -1917,6 +2055,11 @@
   "wasser": {
    "stufe": "frei",
    "genau": true
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": []
   }
  },
  "https://immobilien.sparkasse.de/expose/FID-F14-059-238.html": {
@@ -2444,6 +2587,42 @@
    "Öl"
   ],
   "ortsteil": null,
+  "hinweise": [],
+  "ausstattung": {
+   "keller": true
+  },
+  "sanierung": null,
+  "provision": 3.57,
+  "karte": "2026-12",
+  "wasser": null
+ },
+ "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/563275410/": {
+  "baujahr": 1938,
+  "wohnflaeche": 110,
+  "haustyp": "Doppelhaushaelfte",
+  "zustand": "Sanierungsbeduerftig",
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": null,
+  "hinweise": [],
+  "ausstattung": {
+   "keller": true
+  },
+  "sanierung": "sanierungsbedürftig",
+  "provision": 3.57,
+  "karte": "2026-12",
+  "wasser": null
+ },
+ "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/619090068/": {
+  "baujahr": 1935,
+  "wohnflaeche": 156.67,
+  "haustyp": "Einfamilienhaus",
+  "zustand": "Gepflegt",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": "Muldenstein",
   "hinweise": [],
   "ausstattung": {
    "keller": true
