@@ -2631,5 +2631,42 @@
   "provision": 3.57,
   "karte": "2026-12",
   "wasser": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/charmantes-zweifamilienhaus-in-roesa/3495766933-208-29740": {
+  "grundstueck": 480,
+  "wohnflaeche": 190,
+  "haustyp": "Mehrfamilienhaus",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b4feb15-ae51-41ae-9c8c-b3df11ebbe7f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c1/c1a59ebe-4098-4f5b-8ca6-40dbe430b17f?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/23/2385d991-b9eb-47f8-948a-993401cce7e1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/60/60b0c536-0d2f-4860-8536-ee82c6007d6b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b0/b0f37cf6-35b4-4281-818c-7954d391c23e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c8/c85aa6e5-d9eb-4a33-af40-99280d484288?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0bfc7646-f83a-42eb-bd1a-2c2fd82cb290?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d4f9c071-2228-4381-8123-15eb13f9dfdc?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cdd69438-1476-4710-a5f3-5454e9cd2eec?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/dd8f61b9-7d08-4d4e-97f7-58bd8b97f790?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/abbe3456-e011-422c-bfc7-38b715f12825?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd8a20bb-2bda-4583-bd4a-ad4e84164c91?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/8568db3e-dbf9-4c45-83c3-30b74a8ae1e9?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6a/6aae9e4c-647c-46ed-8c66-dc14b721e6e7?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/4940e460-f4dd-4aad-a8d4-58142c07f441?rule=$_59.AUTO"
+  ],
+  "heizung": [],
+  "ortsteil": null,
+  "hinweise": [],
+  "ausstattung": {},
+  "sanierung": "renovierungsbedürftig",
+  "karte": "2026-12",
+  "wasser": {
+   "stufe": "frei",
+   "genau": true
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": []
+  }
  }
 }
