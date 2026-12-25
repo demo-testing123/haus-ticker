@@ -2596,42 +2596,6 @@
   "karte": "2026-12",
   "wasser": null
  },
- "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/563275410/": {
-  "baujahr": 1938,
-  "wohnflaeche": 110,
-  "haustyp": "Doppelhaushaelfte",
-  "zustand": "Sanierungsbeduerftig",
-  "heizung": [
-   "Öl"
-  ],
-  "ortsteil": null,
-  "hinweise": [],
-  "ausstattung": {
-   "keller": true
-  },
-  "sanierung": "sanierungsbedürftig",
-  "provision": 3.57,
-  "karte": "2026-12",
-  "wasser": null
- },
- "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/619090068/": {
-  "baujahr": 1935,
-  "wohnflaeche": 156.67,
-  "haustyp": "Einfamilienhaus",
-  "zustand": "Gepflegt",
-  "heizung": [
-   "Gas"
-  ],
-  "ortsteil": "Muldenstein",
-  "hinweise": [],
-  "ausstattung": {
-   "keller": true
-  },
-  "sanierung": null,
-  "provision": 3.57,
-  "karte": "2026-12",
-  "wasser": null
- },
  "https://www.kleinanzeigen.de/s-anzeige/charmantes-zweifamilienhaus-in-roesa/3495766933-208-29740": {
   "grundstueck": 480,
   "wohnflaeche": 190,
@@ -2658,6 +2622,69 @@
   "hinweise": [],
   "ausstattung": {},
   "sanierung": "renovierungsbedürftig",
+  "karte": "2026-12",
+  "wasser": {
+   "stufe": "frei",
+   "genau": true
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": []
+  }
+ },
+ "https://immobilien.sparkasse.de/expose/FID-F14-531-247.html": {
+  "baujahr": 1932,
+  "wohnflaeche": 210.25,
+  "zustand": "teil-/Vollrenovierungsbedürftig",
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": "Wellaune",
+  "hinweise": [
+   "ganz oder teilweise vermietet"
+  ],
+  "ausstattung": {
+   "keller": true
+  },
+  "sanierung": null,
+  "karte": "2026-12",
+  "wasser": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/gepflegtes-einfamilienhaus-mit-moderner-ausstattung-in-muldestausee-ot-broesa-zu-verkaufen-ab-mtl-912-50-eur-rate-/3306271244-208-29720": {
+  "baujahr": 2001,
+  "grundstueck": 600,
+  "wohnflaeche": 115,
+  "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/66895dcb-0e86-4f63-acde-f849c8831387?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/06/06f62c98-73de-47b3-90be-d136431c8c68?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2da6e1b4-00b5-4dc2-bbbe-7053620d015c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ea/eac3dbaa-be2c-4af0-8f3a-67dfe9254f12?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bd/bdf21814-af04-49c5-9684-8a6bf02968bb?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/29ccfc03-6a38-41a3-ba8c-5810037be12a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/80d74ec8-b88a-40c3-9cdc-37821b52ea93?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c402a1d8-9a3d-440a-96ab-a9a8988323ac?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0f2a0784-1893-40b7-976d-75dc0feaba63?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d56b0543-d31a-4562-97e4-ca7db7408b51?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/72/72ccdbec-f475-4ffc-852f-f81958cf7bb3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc81439b-c7c8-4300-808d-0b30c431094c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4af57673-ea33-488e-a6b8-e252dd433bfa?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6bc9141-13bb-43f8-bbb3-61fdff0f6127?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/33/33012a6d-836f-4c0f-92d0-eac4a2e08cc5?rule=$_59.AUTO"
+  ],
+  "heizung": [
+   "Wärmepumpe",
+   "Strom"
+  ],
+  "ortsteil": "Brösa",
+  "hinweise": [],
+  "ausstattung": {
+   "fussboden": true,
+   "solar": true
+  },
+  "sanierung": null,
+  "provision": 3.0,
   "karte": "2026-12",
   "wasser": {
    "stufe": "frei",
