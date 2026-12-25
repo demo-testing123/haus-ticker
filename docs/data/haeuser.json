@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T12:19:09+00:00",
+ "stand": "2026-12-25T20:36:27+00:00",
  "ort": "Bad Düben",
  "plz": "04849",
  "umkreis": 10,
@@ -13,7 +13,7 @@
    "anzahl": 13,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "fn",
@@ -24,7 +24,7 @@
    "anzahl": 4,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "prill",
@@ -35,7 +35,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "willuhn",
@@ -46,7 +46,7 @@
    "anzahl": 8,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "maklerkontor",
@@ -57,7 +57,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "bhimmo",
@@ -68,7 +68,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "immowelt",
@@ -79,7 +79,7 @@
    "anzahl": 223,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "sparkasse",
@@ -87,10 +87,10 @@
    "art": "Sparkassen, LBS und Partner",
    "start": "https://immobilien.sparkasse.de/immobilien/treffer?estateTypeGroupingId=396&marketingType=buy&perimeter=10&sortBy=default_asc&usageType=residential&zipCityEstateId=51.59167%2F12.58528%2F0__Bad%20D%C3%BCben",
    "ok": true,
-   "anzahl": 121,
+   "anzahl": 122,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "kleinanzeigen",
@@ -101,7 +101,7 @@
    "anzahl": 122,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "ohnemakler",
@@ -112,7 +112,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "engel",
@@ -123,18 +123,18 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "regio24",
    "name": "Regionalimmobilien24",
    "art": "Portal",
    "start": "https://www.regionalimmobilien24.de/nordsachsen/bad-dueben/kaufen/haus/",
-   "ok": false,
-   "anzahl": 0,
-   "hinweis": "Anbieter lehnt den Abruf ab (428)",
-   "vollstaendig": false,
-   "letzter_erfolg": "2026-12-24T20:41:22+00:00"
+   "ok": true,
+   "anzahl": 9,
+   "hinweis": "",
+   "vollstaendig": true,
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "immosuchmaschine",
@@ -145,7 +145,7 @@
    "anzahl": 46,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "trovit",
@@ -153,10 +153,10 @@
    "art": "Sammelsuche, auch immobilien.de",
    "start": "https://de.trovit.com/immobilien/haus-bad-d%C3%BCben",
    "ok": true,
-   "anzahl": 59,
+   "anzahl": 58,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "immobilo",
@@ -167,7 +167,7 @@
    "anzahl": 55,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "nestoria",
@@ -175,10 +175,10 @@
    "art": "Sammelsuche",
    "start": "https://www.nestoria.de/immobilien/kaufen/bad-dueben",
    "ok": true,
-   "anzahl": 51,
+   "anzahl": 49,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "meinestadt",
@@ -189,7 +189,7 @@
    "anzahl": 54,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "markt",
@@ -200,7 +200,7 @@
    "anzahl": 60,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "1a",
@@ -211,7 +211,7 @@
    "anzahl": 10,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "zvg",
@@ -233,7 +233,7 @@
    "anzahl": 1,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   },
   {
    "id": "kip",
@@ -244,7 +244,7 @@
    "anzahl": 0,
    "hinweis": "",
    "vollstaendig": true,
-   "letzter_erfolg": "2026-12-25T12:19:09+00:00"
+   "letzter_erfolg": "2026-12-25T20:36:27+00:00"
   }
  ],
  "nur_link": [
@@ -286,6 +286,141 @@
   }
  ],
  "haeuser": [
+  {
+   "id": "fba25b287a",
+   "titel": "++Wohnen, wo andere Urlaub machen – Traumhaus mit Pool, Kamin & Wintergarten in der Dübener Heide++",
+   "art": "Einfamilienhaus",
+   "status": "unklar",
+   "grund": "kein Baujahr und keine eindeutigen Angaben",
+   "preis": 599000,
+   "wohnflaeche": 210,
+   "grundstueck": null,
+   "zimmer": 6,
+   "baujahr": null,
+   "energieklasse": null,
+   "heizung": [],
+   "bilder": [],
+   "fotos": [],
+   "zustand": null,
+   "hinweise": [],
+   "ausstattung": {},
+   "wasser": {
+    "stufe": "ort",
+    "betroffen": true
+   },
+   "bau": {
+    "genau": null,
+    "nahe": [
+     [
+      "3230096",
+      500
+     ],
+     [
+      "3210174",
+      800
+     ],
+     [
+      "3260061",
+      900
+     ],
+     [
+      "3220095",
+      1000
+     ],
+     [
+      "3230083",
+      1000
+     ],
+     [
+      "3210092",
+      1500
+     ],
+     [
+      "3180122",
+      2000
+     ],
+     [
+      "wind-16",
+      2000
+     ]
+    ]
+   },
+   "provision": null,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben",
+   "km": 0,
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.immosuchmaschine.de/expose/61134830",
+     "gesehen": "2026-12-25"
+    }
+   ],
+   "alle_urls": [
+    "https://www.immosuchmaschine.de/expose/61134830"
+   ],
+   "eingestellt": null,
+   "entdeckt": "2026-12-25T20:36:27+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-25",
+     "preis": 599000
+    }
+   ]
+  },
+  {
+   "id": "2d0b5ca93c",
+   "titel": "Bungalow in Muldestausee",
+   "art": "Bungalow",
+   "status": "unklar",
+   "grund": "Ortsteil nicht genannt, vielleicht weiter als 10 km entfernt",
+   "preis": 520000,
+   "wohnflaeche": 120,
+   "grundstueck": null,
+   "zimmer": 5,
+   "baujahr": null,
+   "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://images.trovit.com/v1/eyJrZXkiOiJoYXVzX2J1bmdhbG93XzMzOTAwMDU3OTUzNDE4ODI5NTcuanBnIiwiYnJhbmQiOiJ0cm92aXQiLCJjb3VudHJ5IjoiREUiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0="
+   ],
+   "fotos": [],
+   "zustand": null,
+   "hinweise": [],
+   "ausstattung": {},
+   "wasser": null,
+   "bau": null,
+   "provision": null,
+   "versteigerung": null,
+   "plz": "06774",
+   "ort": "Muldestausee",
+   "km": null,
+   "anbieter": [],
+   "links": [
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-3390005795341917191",
+     "gesehen": "2026-12-25"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-3390005795341917191"
+   ],
+   "eingestellt": null,
+   "entdeckt": "2026-12-25T20:36:27+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-25",
+     "preis": 520000
+    }
+   ]
+  },
   {
    "id": "dae2f43b42",
    "titel": "Villa zum Verkauf, Paul-Schiebel-Straße, Roitzsch",
@@ -367,7 +502,7 @@
    ],
    "eingestellt": null,
    "entdeckt": "2026-12-24T12:33:35+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -457,7 +592,7 @@
    ],
    "eingestellt": null,
    "entdeckt": "2026-12-24T12:33:35+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -559,6 +694,7 @@
    "heizung": [],
    "bilder": [
     "https://mms.immowelt.de/d/c/d/d/dcddbcb0-c0bf-483b-9f4e-69cdef6bf78b.jpg?w=525&h=394",
+    "https://cdnihddipa.cloudimg.io/d/c/d/d/dcddbcb0-c0bf-483b-9f4e-69cdef6bf78b.jpg?ci_seal=22cb16f4f08a3a06881385755cb1643e82330c3c",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/43b95942-bb13-4b42-bdb9-4281cd2525e8?rule=$_2.AUTO"
    ],
    "fotos": [],
@@ -582,18 +718,30 @@
      "gesehen": "2026-12-25"
     },
     {
+     "quelle": "sparkasse",
+     "url": "https://immobilien.sparkasse.de/expose/FID-F14-532-785.html",
+     "gesehen": "2026-12-25"
+    },
+    {
      "quelle": "kleinanzeigen",
      "url": "https://www.kleinanzeigen.de/s-anzeige/dein-chef-muss-dein-bett-nicht-kennen/3607054226-208-3923",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "meinestadt",
+     "url": "https://www.immowelt.de/expose/262zfcpf2sqw",
      "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
+    "https://immobilien.sparkasse.de/expose/FID-F14-532-785.html",
+    "https://www.immowelt.de/expose/262zfcpf2sqw",
     "https://www.immowelt.de/expose/4eddbed8-950d-4d24-91cb-152e30ea71c4",
     "https://www.kleinanzeigen.de/s-anzeige/dein-chef-muss-dein-bett-nicht-kennen/3607054226-208-3923"
    ],
    "eingestellt": "2026-12-24",
    "entdeckt": "2026-12-25T12:19:09+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -699,7 +847,7 @@
    ],
    "eingestellt": null,
    "entdeckt": "2026-12-24T20:41:22+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -787,7 +935,7 @@
    ],
    "eingestellt": null,
    "entdeckt": "2026-12-24T12:33:35+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -836,7 +984,7 @@
    ],
    "eingestellt": null,
    "entdeckt": "2026-12-23T20:45:21+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -943,6 +1091,11 @@
      "gesehen": "2026-12-25"
     },
     {
+     "quelle": "immobilo",
+     "url": "https://www.immobilo.de/immobilien/neubau-einfamilienhaus-in-laussig-massiv-bauen-mit-festpreisgarantie-preis-inkl-grundstueck-HBJ8JF",
+     "gesehen": "2026-12-25"
+    },
+    {
      "quelle": "meinestadt",
      "url": "https://www.immowelt.de/expose/263wp5tv2duc",
      "gesehen": "2026-12-25"
@@ -950,13 +1103,14 @@
    ],
    "alle_urls": [
     "https://immobilien.sparkasse.de/expose/FID-F14-525-927.html",
+    "https://www.immobilo.de/immobilien/neubau-einfamilienhaus-in-laussig-massiv-bauen-mit-festpreisgarantie-preis-inkl-grundstueck-HBJ8JF",
     "https://www.immosuchmaschine.de/expose/61109019",
     "https://www.immowelt.de/expose/263wp5tv2duc",
     "https://www.immowelt.de/expose/fa23a526-e048-4169-a913-2d5ea57e4e56"
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -1014,6 +1168,11 @@
      "gesehen": "2026-12-25"
     },
     {
+     "quelle": "immobilo",
+     "url": "https://www.immobilo.de/immobilien/traumhaus-bauen-in-laussig-town-country-massivhaus-nahe-duebener-heide-preis-inkl-grundstueck-HBJ8JL",
+     "gesehen": "2026-12-25"
+    },
+    {
      "quelle": "meinestadt",
      "url": "https://www.immowelt.de/expose/26gx4hliagqd",
      "gesehen": "2026-12-25"
@@ -1021,13 +1180,14 @@
    ],
    "alle_urls": [
     "https://immobilien.sparkasse.de/expose/FID-F14-525-928.html",
+    "https://www.immobilo.de/immobilien/traumhaus-bauen-in-laussig-town-country-massivhaus-nahe-duebener-heide-preis-inkl-grundstueck-HBJ8JL",
     "https://www.immosuchmaschine.de/expose/61109024",
     "https://www.immowelt.de/expose/26gx4hliagqd",
     "https://www.immowelt.de/expose/28faa290-c64b-4a5b-8f06-5161bc6e9ba7"
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -1085,6 +1245,11 @@
      "gesehen": "2026-12-25"
     },
     {
+     "quelle": "immobilo",
+     "url": "https://www.immobilo.de/immobilien/massivhaus-mit-grundstueck-in-laussig-bei-bad-dueben-eilenburg-bauen-preis-inkl-grundstueck-HBJ8KC",
+     "gesehen": "2026-12-25"
+    },
+    {
      "quelle": "meinestadt",
      "url": "https://www.immowelt.de/expose/26q9ja8l12c8",
      "gesehen": "2026-12-25"
@@ -1092,13 +1257,14 @@
    ],
    "alle_urls": [
     "https://immobilien.sparkasse.de/expose/FID-F14-525-930.html",
+    "https://www.immobilo.de/immobilien/massivhaus-mit-grundstueck-in-laussig-bei-bad-dueben-eilenburg-bauen-preis-inkl-grundstueck-HBJ8KC",
     "https://www.immosuchmaschine.de/expose/61109023",
     "https://www.immowelt.de/expose/26q9ja8l12c8",
     "https://www.immowelt.de/expose/bb863f91-2baa-4ee7-979e-bb824d68dcc3"
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -1156,6 +1322,11 @@
      "gesehen": "2026-12-25"
     },
     {
+     "quelle": "immobilo",
+     "url": "https://www.immobilo.de/immobilien/hausbau-in-laussig-schluesselfertiges-massivhaus-auf-baugrundstueck-preis-inkl-grundstueck-HBJ8JY",
+     "gesehen": "2026-12-25"
+    },
+    {
      "quelle": "meinestadt",
      "url": "https://www.immowelt.de/expose/26cdkee7b7vc",
      "gesehen": "2026-12-25"
@@ -1163,13 +1334,14 @@
    ],
    "alle_urls": [
     "https://immobilien.sparkasse.de/expose/FID-F14-525-931.html",
+    "https://www.immobilo.de/immobilien/hausbau-in-laussig-schluesselfertiges-massivhaus-auf-baugrundstueck-preis-inkl-grundstueck-HBJ8JY",
     "https://www.immosuchmaschine.de/expose/61109026",
     "https://www.immowelt.de/expose/26cdkee7b7vc",
     "https://www.immowelt.de/expose/b12fdc00-2a2c-4605-a3b4-1b34a23a50b7"
    ],
    "eingestellt": "2026-12-22",
    "entdeckt": "2026-12-23T12:24:23+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -1277,7 +1449,7 @@
    ],
    "eingestellt": "2026-12-21",
    "entdeckt": "2026-12-22T16:42:28+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": []
   },
@@ -1327,6 +1499,131 @@
     {
      "datum": "2026-12-24",
      "preis": 164900
+    }
+   ]
+  },
+  {
+   "id": "ed2b2de38d",
+   "titel": "Freistehendes EFH, 4 Zimmer, ca. 112 m² Wohnfläche und 1.580 m² Grundstück",
+   "art": "Einfamilienhaus",
+   "status": "bestand",
+   "grund": "Baujahr 1990",
+   "preis": 150000,
+   "wohnflaeche": 113,
+   "grundstueck": 1580,
+   "zimmer": 4,
+   "baujahr": 1990,
+   "energieklasse": "F",
+   "heizung": [
+    "Öl"
+   ],
+   "bilder": [
+    "https://mms.immowelt.de/2/c/c/d/2ccd23bf-030e-4649-b35e-b8866d8f3c84.jpg?w=525&h=394",
+    "https://cdnihddipa.cloudimg.io/f/c/9/0/fc90c271-de62-436e-9510-388c02432187.png?ci_seal=b0a0fa5e61c66cfc2a17bc0514e7eaa7fd984cee",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41ac6bad-42a7-47ac-82f6-b9cd401898d5?rule=$_2.AUTO"
+   ],
+   "fotos": [
+    "https://mms.immowelt.de/2/c/c/d/2ccd23bf-030e-4649-b35e-b8866d8f3c84.jpg",
+    "https://mms.immowelt.de/f/c/9/0/fc90c271-de62-436e-9510-388c02432187.png",
+    "https://mms.immowelt.de/e/7/3/e/e73ecb15-2b69-4b97-9509-b2308b0ada9f.jpg",
+    "https://mms.immowelt.de/6/4/1/7/6417e420-9476-4953-af32-2cf7664ddb3e.jpg",
+    "https://mms.immowelt.de/e/a/e/5/eae5eba5-9117-44db-8248-2f38cb58c289.jpg",
+    "https://mms.immowelt.de/f/b/e/e/fbee8622-9bbe-4e58-83f7-f3ac79e77e59.jpg",
+    "https://mms.immowelt.de/b/2/e/f/b2ef30d6-99a6-46c1-8658-f73fbf2683be.jpg",
+    "https://mms.immowelt.de/0/f/7/7/0f77e2ce-2c29-4030-9786-97327c19cc79.jpg"
+   ],
+   "zustand": null,
+   "hinweise": [],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false
+   },
+   "bau": {
+    "genau": false,
+    "nahe": [
+     [
+      "3250009",
+      600
+     ]
+    ]
+   },
+   "provision": 3.57,
+   "versteigerung": null,
+   "plz": "",
+   "ort": "Laußig-Pressel",
+   "km": 8,
+   "anbieter": [
+    "Prill Immobilien"
+   ],
+   "links": [
+    {
+     "quelle": "prill",
+     "url": "https://www.prill-immobilienmakler-leipzig.de/immobilien/freistehendes-efh-4-zimmer-ca-112-m%c2%b2-wohnflaeche-und-1-580-m%c2%b2-grundstueck",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/58d9b91b-e5f2-4de9-a75e-966acbca7608",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "sparkasse",
+     "url": "https://immobilien.sparkasse.de/expose/FID-F14-478-324.html",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/freistehendes-efh-4-zimmer-ca-112-m-wohnflaeche-und-1-580-m-grundstueck/3601460238-208-3923",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "regio24",
+     "url": "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/116942545/",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "immosuchmaschine",
+     "url": "https://www.regionalimmobilien24.de/immobilien/expose/?id=116942545",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "trovit",
+     "url": "https://de.trovit.com/immobilien/detail/trovit-DE-6380004797588341363",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "immobilo",
+     "url": "https://www.immobilo.de/immobilien/freistehendes-efh-4-zimmer-ca-112-m2-wohnflaeche-und-1-580-m2-grundstueck-HB6P8K",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/freistehendes-efh-4-zimmer-ca-112-m-wohnflaeche-und-1-580-m-grundstueck/a/c061d1f4/",
+     "gesehen": "2026-12-25"
+    }
+   ],
+   "alle_urls": [
+    "https://de.trovit.com/immobilien/detail/trovit-DE-6380004797588341363",
+    "https://immobilien.sparkasse.de/expose/FID-F14-478-324.html",
+    "https://www.immobilo.de/immobilien/freistehendes-efh-4-zimmer-ca-112-m2-wohnflaeche-und-1-580-m2-grundstueck-HB6P8K",
+    "https://www.immowelt.de/expose/58d9b91b-e5f2-4de9-a75e-966acbca7608",
+    "https://www.kleinanzeigen.de/s-anzeige/freistehendes-efh-4-zimmer-ca-112-m-wohnflaeche-und-1-580-m-grundstueck/3601460238-208-3923",
+    "https://www.markt.de/freistehendes-efh-4-zimmer-ca-112-m-wohnflaeche-und-1-580-m-grundstueck/a/c061d1f4/",
+    "https://www.prill-immobilienmakler-leipzig.de/immobilien/freistehendes-efh-4-zimmer-ca-112-m%c2%b2-wohnflaeche-und-1-580-m%c2%b2-grundstueck",
+    "https://www.regionalimmobilien24.de/immobilien/expose/?id=116942545",
+    "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/116942545/"
+   ],
+   "eingestellt": "2026-12-17",
+   "entdeckt": "2026-12-25T20:36:27+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-25",
+     "preis": 150000
     }
    ]
   },
@@ -1416,7 +1713,7 @@
    ],
    "eingestellt": "2026-12-17",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -1519,7 +1816,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -1612,13 +1909,18 @@
      "gesehen": "2026-12-25"
     },
     {
+     "quelle": "regio24",
+     "url": "https://www.regionalimmobilien24.de/berlin/kaufen/haus/099532955/",
+     "gesehen": "2026-12-25"
+    },
+    {
      "quelle": "trovit",
      "url": "https://de.trovit.com/immobilien/detail/trovit-DE-2810004798193154810",
      "gesehen": "2026-12-25"
     },
     {
      "quelle": "immobilo",
-     "url": "https://www.immobilo.de/immobilien/mehrgenerationenhaus-in-wellaune-ihr-traum-vom-leben-mit-viel-platz-und-garten-H5YQR5",
+     "url": "https://www.immobilo.de/immobilien/mehrgenerationenhaus-in-wellaune-ihr-traum-vom-leben-mit-viel-platz-und-garten-H5YWY5",
      "gesehen": "2026-12-25"
     },
     {
@@ -1643,7 +1945,7 @@
    ],
    "eingestellt": "2026-12-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -1815,11 +2117,17 @@
      "quelle": "kleinanzeigen",
      "url": "https://www.kleinanzeigen.de/s-anzeige/wohnen-wie-du-es-dir-wuenschst-stadtvilla-von-livinghaus-inkl-grundstueck/3606058827-208-3923",
      "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "immobilo",
+     "url": "https://www.immobilo.de/immobilien/wohnen-wie-du-es-dir-wuenschst-stadtvilla-von-livinghaus-inkl-grundstueck-HBJ8T8",
+     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
     "https://immobilien.sparkasse.de/expose/FID-F14-464-544.html",
     "https://immobilien.sparkasse.de/expose/FID-F14-526-630.html",
+    "https://www.immobilo.de/immobilien/wohnen-wie-du-es-dir-wuenschst-stadtvilla-von-livinghaus-inkl-grundstueck-HBJ8T8",
     "https://www.immowelt.de/expose/09ab31d2-925d-462e-9644-2123e63366e6",
     "https://www.immowelt.de/expose/49f09047-06b3-4589-9001-a1e1157e26c9",
     "https://www.kleinanzeigen.de/s-anzeige/wohnen-wie-du-es-dir-wuenschst-stadtvilla-von-livinghaus-inkl-grundstueck/3599930629-208-3923",
@@ -1828,7 +2136,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -1877,7 +2185,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -2001,7 +2309,7 @@
    ],
    "eingestellt": "2026-12-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -2084,7 +2392,7 @@
    ],
    "eingestellt": "2026-12-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -2173,7 +2481,7 @@
    ],
    "eingestellt": "2026-12-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -2265,7 +2573,7 @@
    ],
    "eingestellt": "2026-12-11",
    "entdeckt": "2026-12-24T12:33:35+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -2373,7 +2681,7 @@
    ],
    "eingestellt": "2026-12-09",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -2464,7 +2772,7 @@
    ],
    "eingestellt": "2026-12-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -2582,7 +2890,7 @@
    ],
    "eingestellt": "2026-12-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -2670,7 +2978,7 @@
    ],
    "eingestellt": "2026-12-03",
    "entdeckt": "2026-12-24T12:33:35+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -2758,7 +3066,7 @@
    ],
    "eingestellt": "2026-12-03",
    "entdeckt": "2026-12-24T12:33:35+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": []
   },
@@ -2884,7 +3192,7 @@
    ],
    "eingestellt": "2026-11-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -2942,7 +3250,7 @@
    ],
    "eingestellt": "2026-11-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -3056,7 +3364,7 @@
    ],
    "eingestellt": "2026-11-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -3228,7 +3536,7 @@
    ],
    "eingestellt": "2026-11-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": []
   },
@@ -3507,7 +3815,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -3571,6 +3879,11 @@
      "gesehen": "2026-12-25"
     },
     {
+     "quelle": "immobilo",
+     "url": "https://www.immobilo.de/immobilien/sicherer-hausbau-in-nordsachsen-neubau-mit-bau-schutzbrief-in-laussig-preis-inkl-grundstueck-HBJ8JW",
+     "gesehen": "2026-12-25"
+    },
+    {
      "quelle": "meinestadt",
      "url": "https://www.immowelt.de/expose/26v6szkqwzb2",
      "gesehen": "2026-12-25"
@@ -3584,6 +3897,7 @@
    "alle_urls": [
     "https://immobilien.sparkasse.de/expose/FID-F14-264-903.html",
     "https://immobilien.sparkasse.de/expose/FID-F14-525-929.html",
+    "https://www.immobilo.de/immobilien/sicherer-hausbau-in-nordsachsen-neubau-mit-bau-schutzbrief-in-laussig-preis-inkl-grundstueck-HBJ8JW",
     "https://www.immosuchmaschine.de/expose/60505389",
     "https://www.immosuchmaschine.de/expose/61109021",
     "https://www.immowelt.de/expose/262gtpxvrmn2",
@@ -3596,7 +3910,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": "2026-12-22T23:52:25+00:00",
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -3679,7 +3993,7 @@
    ],
    "eingestellt": "2026-11-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -3751,7 +4065,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -3821,7 +4135,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -3904,7 +4218,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -3929,7 +4243,7 @@
    "bilder": [
     "https://mms.immowelt.de/7/0/8/d/708d8060-24c3-45c1-a22f-9ac7099504dc.png?w=525&h=394",
     "https://cdnihddipa.cloudimg.io/7/0/8/d/708d8060-24c3-45c1-a22f-9ac7099504dc.png?ci_seal=56ce9be346fff385e598193a215f83124cccea82",
-    "https://cmcdn.de/img-service/gDmrJwKoBP7FfLBYreuzuBqq1urgYZHyzAQa3t3VXHagZVn_aoDDCrFNowryi0cbREHTs1Kuq7rAkYy84HYbRaUrHFw9anHCDc6piCWJlU0uGq1MQzFF57noAmLnmAp7lhMpZmHNLtPVCtlxXcz-MEhQpkdLzzmxoa_QhyzlVZw0ImUG9P3MaU9DpY6GD5fHs;safescale=130x100,crop=130x100"
+    "https://imagecache.markt.de/FyTFEiCuwNuc-9VY0n2iw4rmEhU=/260x340/images_classifieds/9f/30/9c61-9601-4b9b-ada2-260219e7753f/image"
    ],
    "fotos": [],
    "zustand": null,
@@ -3987,7 +4301,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -4059,7 +4373,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -4190,6 +4504,11 @@
      "quelle": "nestoria",
      "url": "https://www.nestoria.de/adclickdetail/nestoria-DE-2220005794737127066",
      "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/27819184.html",
+     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
@@ -4201,7 +4520,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -4272,6 +4591,11 @@
      "quelle": "markt",
      "url": "https://www.markt.de/familienglueck-clever-geplant-raumwunder-90-in-pressel/a/0e0040e3/",
      "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/27819187.html",
+     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
@@ -4279,6 +4603,7 @@
     "https://de.trovit.com/immobilien/detail/trovit-DE-7200005794909872567",
     "https://immobilien.sparkasse.de/expose/FID-F14-243-026.html",
     "https://immobilien.sparkasse.de/expose/FID-F14-267-491.html",
+    "https://www.1a-immobilienmarkt.de/expose/27819187.html",
     "https://www.immobilo.de/immobilien/familienglueck-clever-geplant-raumwunder-90-in-pressel-H84YKD",
     "https://www.immowelt.de/expose/9614ba9f-3ecf-4704-b479-91856e5b780c",
     "https://www.immowelt.de/expose/f176241e-b1c3-4c62-a380-8302e24cb8c6",
@@ -4288,7 +4613,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -4359,6 +4684,11 @@
      "quelle": "markt",
      "url": "https://www.markt.de/der-schoenste-winkel-in-pressel-hat-eine-terrasse-winkelbungalow-108-in-pressel/a/56df3ea2/",
      "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/27827832.html",
+     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
@@ -4381,7 +4711,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -4441,6 +4771,11 @@
      "quelle": "nestoria",
      "url": "https://www.nestoria.de/adclickdetail/nestoria-DE-2200005794737127065",
      "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/27819186.html",
+     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
@@ -4455,7 +4790,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -4543,7 +4878,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -4614,6 +4949,11 @@
      "quelle": "markt",
      "url": "https://www.markt.de/eine-aura-zum-verlieben-aura-125-in-pressel/a/ec9176e7/",
      "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "1a",
+     "url": "https://www.1a-immobilienmarkt.de/expose/27819185.html",
+     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
@@ -4636,7 +4976,7 @@
    ],
    "eingestellt": "2026-11-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -4734,7 +5074,7 @@
    ],
    "eingestellt": "2026-11-11",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -4819,7 +5159,7 @@
    ],
    "eingestellt": "2026-11-10",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -4933,7 +5273,7 @@
    ],
    "eingestellt": "2026-11-06",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -4958,7 +5298,7 @@
    "bilder": [
     "https://mms.immowelt.de/7/3/e/a/73ea5d57-f938-4565-9a69-b22024156f49.jpg?w=525&h=394",
     "https://mms.immowelt.de/f/f/5/2/ff52a8b2-9f0b-4600-9356-29da07212397.jpg?w=525&h=394",
-    "https://cdnihddipa.cloudimg.io/f/f/5/2/ff52a8b2-9f0b-4600-9356-29da07212397.jpg?ci_seal=02e5c834291319486900be4ae42e6ecc2ee599e7"
+    "https://cdnihddipa.cloudimg.io/7/3/e/a/73ea5d57-f938-4565-9a69-b22024156f49.jpg?ci_seal=a1264baaa5abd8472230cb512b68c7f50e649451"
    ],
    "fotos": [],
    "zustand": null,
@@ -4983,7 +5323,7 @@
     },
     {
      "quelle": "sparkasse",
-     "url": "https://immobilien.sparkasse.de/expose/FID-F14-405-867.html",
+     "url": "https://immobilien.sparkasse.de/expose/FID-F14-317-307.html",
      "gesehen": "2026-12-25"
     },
     {
@@ -5007,7 +5347,7 @@
    ],
    "eingestellt": "2026-10-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -5181,30 +5521,22 @@
    "grundstueck": 1400,
    "zimmer": 7,
    "baujahr": 1936,
-   "energieklasse": "F",
+   "energieklasse": null,
    "heizung": [
-    "Holz/Kohle",
-    "Öl"
+    "Holz/Kohle"
    ],
    "bilder": [
     "https://mms.immowelt.de/5/d/2/c/5d2cbb04-22d8-49d5-81af-97241a132a28.jpg?w=525&h=394",
-    "https://mms.immowelt.de/2/c/c/d/2ccd23bf-030e-4649-b35e-b8866d8f3c84.jpg?w=525&h=394",
-    "https://mms.immowelt.de/2/5/c/3/25c33e9b-e240-4f25-bd67-0f615051cff6.jpg?w=525&h=394"
+    "https://reichenbach-immobilien.de/files/immobilien/400149114/400149114_01.jpg",
+    "https://cdnihddipa.cloudimg.io/5/d/2/c/5d2cbb04-22d8-49d5-81af-97241a132a28.jpg?ci_seal=3fd3a4dc39f2d64ad4ccb92f7f22c45de34a9d31"
    ],
    "fotos": [
-    "https://mms.immowelt.de/2/c/c/d/2ccd23bf-030e-4649-b35e-b8866d8f3c84.jpg",
-    "https://mms.immowelt.de/f/c/9/0/fc90c271-de62-436e-9510-388c02432187.png",
-    "https://mms.immowelt.de/e/7/3/e/e73ecb15-2b69-4b97-9509-b2308b0ada9f.jpg",
-    "https://mms.immowelt.de/6/4/1/7/6417e420-9476-4953-af32-2cf7664ddb3e.jpg",
-    "https://mms.immowelt.de/e/a/e/5/eae5eba5-9117-44db-8248-2f38cb58c289.jpg",
-    "https://mms.immowelt.de/f/b/e/e/fbee8622-9bbe-4e58-83f7-f3ac79e77e59.jpg",
-    "https://mms.immowelt.de/b/2/e/f/b2ef30d6-99a6-46c1-8658-f73fbf2683be.jpg",
-    "https://mms.immowelt.de/0/f/7/7/0f77e2ce-2c29-4030-9786-97327c19cc79.jpg"
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/5593fe5c-eef9-4dd2-ae32-f4c0678f0438?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9c9307c-1028-490b-b559-0331e739254d?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/57463b17-652b-4f46-9156-42b2af99cf26?rule=$_59.AUTO"
    ],
    "zustand": "sanierungsbedürftig",
-   "hinweise": [
-    "Denkmal"
-   ],
+   "hinweise": [],
    "ausstattung": {
     "keller": true
    },
@@ -5235,19 +5567,12 @@
    "ort": "Bad Düben-Hammermühle",
    "km": 2,
    "anbieter": [
-    "A. Reichenbach Immobilien",
-    "Prill Immobilien",
-    "HausHirsch GmbH"
+    "A. Reichenbach Immobilien"
    ],
    "links": [
     {
      "quelle": "reichenbach",
      "url": "https://reichenbach-immobilien.de/immobilienangebote/expose.html?auto_item=ein-bzw-zweifamilienhaus-in-bevorzugter-wohnlage-mit-herrlichem-ausblick-zu-verkaufen-04849",
-     "gesehen": "2026-12-25"
-    },
-    {
-     "quelle": "prill",
-     "url": "https://www.prill-immobilienmakler-leipzig.de/immobilien/freistehendes-efh-4-zimmer-ca-112-m%c2%b2-wohnflaeche-und-1-580-m%c2%b2-grundstueck",
      "gesehen": "2026-12-25"
     },
     {
@@ -5264,11 +5589,6 @@
      "quelle": "kleinanzeigen",
      "url": "https://www.kleinanzeigen.de/s-anzeige/ein-bzw-zweifamilienhaus-in-bevorzugter-wohnlage-mit-herrlichem-ausblick-und-grosszuegigem-grundstueck-zu-verkaufen-/3601612772-208-3923",
      "gesehen": "2026-12-25"
-    },
-    {
-     "quelle": "regio24",
-     "url": "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/116942545/",
-     "gesehen": "2026-12-24"
     },
     {
      "quelle": "immosuchmaschine",
@@ -5288,11 +5608,6 @@
     {
      "quelle": "markt",
      "url": "https://www.markt.de/ein-bzw-zweifamilienhaus-in-bevorzugter-wohnlage-mit-herrlichem-ausblick-und-grosszuegigem/a/7f905dc7/",
-     "gesehen": "2026-12-25"
-    },
-    {
-     "quelle": "1a",
-     "url": "https://www.1a-immobilienmarkt.de/expose/28012995.html",
      "gesehen": "2026-12-25"
     }
    ],
@@ -5321,7 +5636,7 @@
    ],
    "eingestellt": "2026-10-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -5437,12 +5752,108 @@
    ],
    "eingestellt": "2026-10-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
      "datum": "2026-12-23",
      "preis": 230000
+    }
+   ]
+  },
+  {
+   "id": "1303e49390",
+   "titel": "Historisches Denkmalobjekt: Ausbaufähiges Gutshofanwesen unweit des Schlosses",
+   "art": "Mehrfamilienhaus",
+   "status": "bestand",
+   "grund": "Zustand laut Portal: renovierungsbedürftig",
+   "preis": 150000,
+   "wohnflaeche": 400,
+   "grundstueck": 1200,
+   "zimmer": 8,
+   "baujahr": null,
+   "energieklasse": null,
+   "heizung": [],
+   "bilder": [
+    "https://mms.immowelt.de/2/5/c/3/25c33e9b-e240-4f25-bd67-0f615051cff6.jpg?w=525&h=394",
+    "https://cdnihddipa.cloudimg.io/2/5/c/3/25c33e9b-e240-4f25-bd67-0f615051cff6.jpg?ci_seal=d0e4ebe5472ca8e0de85eb7909576bf4aa4d53dc",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd461be4-eaeb-448b-b1da-c4eaef712a0c?rule=$_2.AUTO"
+   ],
+   "fotos": [
+    "https://mms.immowelt.de/2/5/c/3/25c33e9b-e240-4f25-bd67-0f615051cff6.jpg",
+    "https://mms.immowelt.de/a/7/f/f/a7ff71e7-a966-4d31-a24d-6a71839972a3.jpg",
+    "https://mms.immowelt.de/1/1/2/a/112ae803-f92a-48c8-966e-97a526695d14.jpg",
+    "https://mms.immowelt.de/d/3/0/d/d30ddaab-de51-4264-b173-d52fc984c2d5.jpg",
+    "https://mms.immowelt.de/c/0/d/a/c0dab7ba-3f85-467f-837a-51028c7457fa.jpg",
+    "https://mms.immowelt.de/3/5/3/b/353bf797-99a2-4817-94ad-cec3348038f9.jpg",
+    "https://mms.immowelt.de/d/c/9/e/dc9ef42f-c07c-4240-8e22-e6ba3f259ba2.jpg"
+   ],
+   "zustand": "sanierungsbedürftig",
+   "hinweise": [
+    "Denkmal"
+   ],
+   "ausstattung": {
+    "keller": true
+   },
+   "wasser": {
+    "stufe": "frei",
+    "genau": false,
+    "nahe": 300,
+    "nahe_stufe": "hoch"
+   },
+   "bau": {
+    "genau": false,
+    "nahe": [
+     [
+      "3180122",
+      2000
+     ]
+    ]
+   },
+   "provision": 5.95,
+   "versteigerung": null,
+   "plz": "04849",
+   "ort": "Bad Düben-Tiefensee",
+   "km": 4,
+   "anbieter": [
+    "HausHirsch GmbH"
+   ],
+   "links": [
+    {
+     "quelle": "immowelt",
+     "url": "https://www.immowelt.de/expose/4f2816ff-0426-4968-ab36-a68ab793841c",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "sparkasse",
+     "url": "https://immobilien.sparkasse.de/expose/FID-F14-113-352.html",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/historisches-denkmalobjekt-ausbaufaehiges-gutshofanwesen-unweit-des-schlosses/3553305654-208-3923",
+     "gesehen": "2026-12-25"
+    },
+    {
+     "quelle": "markt",
+     "url": "https://www.markt.de/historisches-denkmalobjekt-ausbaufaehiges-gutshofanwesen-unweit-des-schlosses/a/e7492b84/",
+     "gesehen": "2026-12-25"
+    }
+   ],
+   "alle_urls": [
+    "https://immobilien.sparkasse.de/expose/FID-F14-113-352.html",
+    "https://www.immowelt.de/expose/4f2816ff-0426-4968-ab36-a68ab793841c",
+    "https://www.kleinanzeigen.de/s-anzeige/historisches-denkmalobjekt-ausbaufaehiges-gutshofanwesen-unweit-des-schlosses/3553305654-208-3923",
+    "https://www.markt.de/historisches-denkmalobjekt-ausbaufaehiges-gutshofanwesen-unweit-des-schlosses/a/e7492b84/"
+   ],
+   "eingestellt": "2026-10-26",
+   "entdeckt": "2026-12-25T20:36:27+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
+   "weg": null,
+   "preise": [
+    {
+     "datum": "2026-12-25",
+     "preis": 150000
     }
    ]
   },
@@ -5603,7 +6014,7 @@
    ],
    "eingestellt": "2026-10-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -5709,11 +6120,6 @@
      "quelle": "immobilo",
      "url": "https://www.immobilo.de/immobilien/einziehen-wohlfuehlen-ankommen-gepflegte-doppelhaushaelfte-in-bad-dueben-ot-hammermuehle-zu-verkaufen-ab-mtl-993-84-eur-rate-H5NC6R",
      "gesehen": "2026-12-25"
-    },
-    {
-     "quelle": "1a",
-     "url": "https://www.1a-immobilienmarkt.de/expose/27518444.html",
-     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
@@ -5726,7 +6132,7 @@
    ],
    "eingestellt": "2026-10-01",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -5777,7 +6183,7 @@
     },
     {
      "quelle": "sparkasse",
-     "url": "https://immobilien.sparkasse.de/expose/FID-F14-404-711.html",
+     "url": "https://immobilien.sparkasse.de/expose/FID-F14-316-893.html",
      "gesehen": "2026-12-25"
     },
     {
@@ -5803,7 +6209,7 @@
    ],
    "eingestellt": "2026-09-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -5920,7 +6326,7 @@
    ],
    "eingestellt": "2026-09-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6028,7 +6434,7 @@
    ],
    "eingestellt": "2026-09-10",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6147,11 +6553,6 @@
      "quelle": "meinestadt",
      "url": "https://www.immowelt.de/expose/26msz7cwwtpx",
      "gesehen": "2026-12-25"
-    },
-    {
-     "quelle": "1a",
-     "url": "https://www.1a-immobilienmarkt.de/expose/27721461.html",
-     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
@@ -6166,7 +6567,7 @@
    ],
    "eingestellt": "2026-09-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6191,7 +6592,7 @@
    "bilder": [
     "https://mms.immowelt.de/0/e/1/2/0e12cfc5-b5d4-404a-8b62-ecb618b296ac.jpg?w=525&h=394",
     "https://mms.immowelt.de/1/5/0/e/150e21dc-fd32-4418-8af7-e46107698c62.jpg?w=525&h=394",
-    "https://cdnihddipa.cloudimg.io/a/f/a/7/afa7f58e-06ce-44f0-823b-b4885a571eda.jpg?ci_seal=11bdb55c6913aa4898669cc3f0a0376349f729b0"
+    "https://cdnihddipa.cloudimg.io/8/6/d/8/86d8455d-948c-4adb-8b6e-bb6d333f2551.jpg?ci_seal=d8fa00fe633f27307111248933830f9cd4edf479"
    ],
    "fotos": [],
    "zustand": null,
@@ -6216,7 +6617,7 @@
     },
     {
      "quelle": "sparkasse",
-     "url": "https://immobilien.sparkasse.de/expose/FID-F14-404-554.html",
+     "url": "https://immobilien.sparkasse.de/expose/FID-F14-316-946.html",
      "gesehen": "2026-12-25"
     }
    ],
@@ -6228,7 +6629,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6253,7 +6654,7 @@
    "bilder": [
     "https://mms.immowelt.de/8/9/e/c/89ec0154-db1a-4baa-b5bb-25a0edea6da0.jpg?w=525&h=394",
     "https://mms.immowelt.de/6/6/6/f/666fdde9-7cb1-4e72-9d6d-71cd0fa8076c.jpg?w=525&h=394",
-    "https://cdnihddipa.cloudimg.io/6/6/6/f/666fdde9-7cb1-4e72-9d6d-71cd0fa8076c.jpg?ci_seal=4f8c24059298d7a176b540937240407bb0889b8a"
+    "https://cdnihddipa.cloudimg.io/8/9/e/c/89ec0154-db1a-4baa-b5bb-25a0edea6da0.jpg?ci_seal=1348ab1c7a858cc7863471bcc4006668b10f9b97"
    ],
    "fotos": [],
    "zustand": null,
@@ -6278,7 +6679,7 @@
     },
     {
      "quelle": "sparkasse",
-     "url": "https://immobilien.sparkasse.de/expose/FID-F14-404-917.html",
+     "url": "https://immobilien.sparkasse.de/expose/FID-F14-316-899.html",
      "gesehen": "2026-12-25"
     }
    ],
@@ -6290,7 +6691,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6340,7 +6741,7 @@
     },
     {
      "quelle": "sparkasse",
-     "url": "https://immobilien.sparkasse.de/expose/FID-F14-405-758.html",
+     "url": "https://immobilien.sparkasse.de/expose/FID-F14-317-190.html",
      "gesehen": "2026-12-25"
     }
    ],
@@ -6356,7 +6757,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6381,7 +6782,7 @@
    "bilder": [
     "https://mms.immowelt.de/9/4/5/7/9457f379-076c-461c-9911-39117e93a6db.jpg?w=525&h=394",
     "https://mms.immowelt.de/c/3/3/e/c33ef59d-e6da-4000-91cd-ece3d31355d4.jpg?w=525&h=394",
-    "https://cdnihddipa.cloudimg.io/9/4/5/7/9457f379-076c-461c-9911-39117e93a6db.jpg?ci_seal=dde513be627782d9ce2b433facb462e49613c18d"
+    "https://cdnihddipa.cloudimg.io/c/3/3/e/c33ef59d-e6da-4000-91cd-ece3d31355d4.jpg?ci_seal=e6a8fd0c57d6faba0441ae528d8e21de75c7351e"
    ],
    "fotos": [],
    "zustand": null,
@@ -6406,7 +6807,7 @@
     },
     {
      "quelle": "sparkasse",
-     "url": "https://immobilien.sparkasse.de/expose/FID-F14-405-229.html",
+     "url": "https://immobilien.sparkasse.de/expose/FID-F14-317-406.html",
      "gesehen": "2026-12-25"
     }
    ],
@@ -6418,7 +6819,7 @@
    ],
    "eingestellt": "2026-09-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6512,7 +6913,7 @@
    ],
    "eingestellt": "2026-08-06",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6577,7 +6978,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6642,7 +7043,7 @@
    ],
    "eingestellt": "2026-07-30",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6745,7 +7146,7 @@
    ],
    "eingestellt": "2026-07-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6855,11 +7256,6 @@
      "quelle": "meinestadt",
      "url": "https://www.immowelt.de/expose/26pxllrutbqc",
      "gesehen": "2026-12-25"
-    },
-    {
-     "quelle": "1a",
-     "url": "https://www.1a-immobilienmarkt.de/expose/27086699.html",
-     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
@@ -6872,7 +7268,7 @@
    ],
    "eingestellt": "2026-07-20",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -6978,7 +7374,7 @@
    ],
    "eingestellt": "2026-07-16",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -7049,7 +7445,7 @@
    ],
    "eingestellt": "2026-07-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -7131,7 +7527,7 @@
    ],
    "eingestellt": "2026-07-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -7208,7 +7604,7 @@
    ],
    "eingestellt": "2026-07-14",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -7302,7 +7698,7 @@
    ],
    "eingestellt": "2026-07-13",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -7375,7 +7771,7 @@
    ],
    "eingestellt": "2026-06-28",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -7492,7 +7888,7 @@
    ],
    "eingestellt": "2026-06-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -7575,7 +7971,7 @@
    ],
    "eingestellt": "2026-06-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -7600,7 +7996,7 @@
    "bilder": [
     "https://mms.immowelt.de/6/3/e/9/63e92423-6be1-4bf6-b661-79f8c50a8427.jpg?w=525&h=394",
     "https://mms.immowelt.de/f/3/b/8/f3b8ca1a-8349-4ad4-8f5b-3289eb37b692.jpg?w=525&h=394",
-    "https://cdnihddipa.cloudimg.io/6/3/e/9/63e92423-6be1-4bf6-b661-79f8c50a8427.jpg?ci_seal=8ecad5bf4e51b87c53e84dc2eb590485a51b96f5"
+    "https://cdnihddipa.cloudimg.io/f/3/b/8/f3b8ca1a-8349-4ad4-8f5b-3289eb37b692.jpg?ci_seal=e6292229c8848d6a3b0423495dc66e5986916e53"
    ],
    "fotos": [],
    "zustand": null,
@@ -7625,7 +8021,7 @@
     },
     {
      "quelle": "sparkasse",
-     "url": "https://immobilien.sparkasse.de/expose/FID-F13-420-863.html",
+     "url": "https://immobilien.sparkasse.de/expose/FID-F14-059-296.html",
      "gesehen": "2026-12-25"
     },
     {
@@ -7657,7 +8053,7 @@
    ],
    "eingestellt": "2026-06-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -7769,11 +8165,6 @@
      "quelle": "meinestadt",
      "url": "https://www.immowelt.de/expose/26ctuafxhku5",
      "gesehen": "2026-12-25"
-    },
-    {
-     "quelle": "1a",
-     "url": "https://www.1a-immobilienmarkt.de/expose/26728895.html",
-     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
@@ -7787,7 +8178,7 @@
    ],
    "eingestellt": "2026-05-27",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -7897,7 +8288,7 @@
    ],
    "eingestellt": "2026-05-12",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8019,7 +8410,7 @@
    ],
    "eingestellt": "2026-05-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8137,7 +8528,7 @@
    ],
    "eingestellt": "2026-05-04",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8222,7 +8613,7 @@
    ],
    "eingestellt": "2026-04-24",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8329,7 +8720,7 @@
    ],
    "eingestellt": "2026-04-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8435,7 +8826,7 @@
    ],
    "eingestellt": "2026-02-26",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8506,7 +8897,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8583,7 +8974,7 @@
    ],
    "eingestellt": "2026-02-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8660,7 +9051,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8731,7 +9122,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8808,7 +9199,7 @@
    ],
    "eingestellt": "2026-02-07",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8885,7 +9276,7 @@
    ],
    "eingestellt": "2026-02-05",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -8985,7 +9376,7 @@
    ],
    "eingestellt": "2026-01-22",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9085,7 +9476,7 @@
    ],
    "eingestellt": "2025-10-23",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9190,7 +9581,7 @@
    ],
    "eingestellt": "2025-07-08",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9248,7 +9639,7 @@
    ],
    "eingestellt": "2024-03-21",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9314,11 +9705,6 @@
      "quelle": "meinestadt",
      "url": "https://www.immowelt.de/expose/241l3y6wen3q",
      "gesehen": "2026-12-25"
-    },
-    {
-     "quelle": "1a",
-     "url": "https://www.1a-immobilienmarkt.de/expose/19988726.html",
-     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
@@ -9331,7 +9717,7 @@
    ],
    "eingestellt": "2024-01-18",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9389,7 +9775,7 @@
    ],
    "eingestellt": "2023-03-15",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9454,7 +9840,7 @@
    ],
    "eingestellt": "2022-01-19",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9527,11 +9913,6 @@
      "gesehen": "2026-12-25"
     },
     {
-     "quelle": "meinestadt",
-     "url": "https://www.immowelt.de/expose/26iwmqg3q6mf",
-     "gesehen": "2026-12-25"
-    },
-    {
      "quelle": "markt",
      "url": "https://www.markt.de/bauen-mit-vertrauen-die-zukunft-fuer-ihre-familie/a/ae463a56/",
      "gesehen": "2026-12-25"
@@ -9583,7 +9964,7 @@
    ],
    "eingestellt": "2021-10-11",
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9665,7 +10046,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9758,7 +10139,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": []
   },
@@ -9844,7 +10225,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9893,7 +10274,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9950,7 +10331,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -9991,7 +10372,7 @@
     {
      "quelle": "immosuchmaschine",
      "url": "https://www.immosuchmaschine.de/expose/53866183",
-     "gesehen": "2026-12-24"
+     "gesehen": "2026-12-25"
     }
    ],
    "alle_urls": [
@@ -9999,7 +10380,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-24T12:33:35+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": []
   },
@@ -10043,7 +10424,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10138,7 +10519,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10229,7 +10610,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": []
   },
@@ -10275,7 +10656,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10324,7 +10705,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10417,7 +10798,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10491,7 +10872,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10506,7 +10887,7 @@
    "art": "Einfamilienhaus",
    "status": "neubau",
    "grund": "Anbieter ist eine Hausbaufirma",
-   "preis": 311714,
+   "preis": 344811,
    "wohnflaeche": 122,
    "grundstueck": null,
    "zimmer": 3,
@@ -10514,8 +10895,8 @@
    "energieklasse": null,
    "heizung": [],
    "bilder": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5f185d0f-3d3c-456b-a5c8-c363d65b9971?rule=$_1.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9aea5b5c-30b4-41c5-98fc-4a9a123f097b?rule=$_1.AUTO"
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9aea5b5c-30b4-41c5-98fc-4a9a123f097b?rule=$_1.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5f185d0f-3d3c-456b-a5c8-c363d65b9971?rule=$_1.AUTO"
    ],
    "fotos": [],
    "zustand": null,
@@ -10534,7 +10915,7 @@
    "links": [
     {
      "quelle": "kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/heute-dein-zuhause-morgen-deine-zukunft-/3496470057-208-3923",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/heute-dein-zuhause-morgen-deine-zukunft-/3496470114-208-3923",
      "gesehen": "2026-12-25"
     }
    ],
@@ -10544,7 +10925,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10594,6 +10975,10 @@
     {
      "datum": "2026-12-25",
      "preis": 311714
+    },
+    {
+     "datum": "2026-12-25",
+     "preis": 344811
     }
    ]
   },
@@ -10674,7 +11059,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10740,7 +11125,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10811,7 +11196,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": []
   },
@@ -10857,7 +11242,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10906,7 +11291,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10963,7 +11348,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -10988,6 +11373,7 @@
     "Öl"
    ],
    "bilder": [
+    "https://bilder.regionalimmobilien24.de/get-file/img/images/immo/28109557301537c0aba970858c379b31/588851541/v/480x339/crop/jpg/9884f346bd36eabe8f433dd23ca6cd2a_1795599472.jpg",
     "https://www.immosuchmaschine.de/fotos/thumbs/060/586/60586465-1795675116.jpg"
    ],
    "fotos": [],
@@ -11004,38 +11390,26 @@
     "genau": null,
     "nahe": [
      [
-      "3200168",
-      800
-     ],
-     [
-      "3140133",
-      800
-     ],
-     [
       "3210212",
-      900
+      600
      ],
      [
       "6006",
-      1000
-     ],
-     [
-      "3220092",
-      2000
+      600
      ]
     ]
    },
    "provision": 3.57,
    "versteigerung": null,
    "plz": "04509",
-   "ort": "Löbnitz",
-   "km": 8,
+   "ort": "Löbnitz-Roitzschjora",
+   "km": 7,
    "anbieter": [],
    "links": [
     {
      "quelle": "regio24",
      "url": "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/588851541/",
-     "gesehen": "2026-12-24"
+     "gesehen": "2026-12-25"
     },
     {
      "quelle": "immosuchmaschine",
@@ -11049,7 +11423,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -11121,7 +11495,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": []
   },
@@ -11225,7 +11599,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -11320,7 +11694,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -11405,7 +11779,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -11456,7 +11830,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -11521,7 +11895,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -11578,7 +11952,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -11676,7 +12050,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
@@ -11804,7 +12178,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": []
   },
@@ -11848,7 +12222,7 @@
    ],
    "eingestellt": null,
    "entdeckt": null,
-   "zuletzt": "2026-12-25T12:19:09+00:00",
+   "zuletzt": "2026-12-25T20:36:27+00:00",
    "weg": null,
    "preise": [
     {
