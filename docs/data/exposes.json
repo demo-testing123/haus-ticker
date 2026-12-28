@@ -2526,5 +2526,169 @@
   "provision": 3.57,
   "karte": "2026-12",
   "wasser": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/zweifamilienhaus-mit-werkstatt-keller-grossem-grundstueck-wohnen-viel-nutzflaeche-haus-efh/3590048742-208-19275": {
+  "baujahr": 1938,
+  "grundstueck": 1984,
+  "wohnflaeche": 167,
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/60/6081e5c0-6164-41ba-b82f-96da3f1b8064?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/21211349-e2c4-411d-ba15-dae7b4ff2a5d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2edb2ca4-4cc6-407a-94fa-ddffa4f1f83d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c7f9ee07-6320-4f08-9342-743ad59a152e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/520ca63b-f0a0-4e71-bf79-efabb390b7a2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b9/b9110dd2-8d1c-4a06-8a38-15248aa8a255?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f5c088fc-d40d-4777-8969-2b7d9f819db2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e9/e9ad6065-50ac-46da-833a-64481a304c18?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7e/7ef07727-1069-4943-8638-9a87c22459f2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d6234e7-9521-4ee9-9671-2217949d8a79?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c90784e9-a413-40f6-bdfc-82e24df69fd2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dcbc9b41-7036-47ca-94ee-c07126bf43c3?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/85e5c8d4-d519-4d3d-9c47-c568c801bf33?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4b/4b8c4cb1-6d0e-49e1-8691-59cf51842870?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6e/6e2a7dee-bcb6-4869-826b-b298ea9abde6?rule=$_59.AUTO"
+  ],
+  "heizung": [
+   "Öl",
+   "Holz/Kohle"
+  ],
+  "ortsteil": null,
+  "hinweise": [],
+  "ausstattung": {
+   "keller": true
+  },
+  "sanierung": null,
+  "karte": "2026-12",
+  "wasser": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/wohnhaus-mit-6-zimmern-ihre-gelegenheit-zum-immobilienkauf-provisionsfrei/3605733847-208-19275": {
+  "baujahr": 1920,
+  "grundstueck": 757,
+  "wohnflaeche": 174,
+  "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fae36b8-be19-4752-bcf2-1905431e413c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/10/107de615-3afe-49ff-9b11-d797924659a9?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e7/e717aa0d-8ed7-4591-93ea-03bbf4e2a56c?rule=$_59.AUTO"
+  ],
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null,
+  "hinweise": [],
+  "ausstattung": {},
+  "sanierung": null,
+  "provision": 0,
+  "karte": "2026-12",
+  "wasser": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/wohnen-wo-andere-urlaub-machen-einfamilienhaus-in-seenaehe-mit-scheune-und-grossem-gartengrundstueck/3605495078-208-19275": {
+  "baujahr": 1930,
+  "grundstueck": 1470,
+  "wohnflaeche": 106.7,
+  "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/97/9780fdea-4588-46d7-b1a3-ceb9f1d6582e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/8777d722-0a5e-4c73-833c-b8a7a3cdee4d?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a5325248-d3d2-4e54-8ef5-83bb232e7232?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/92b6a2de-b2c0-4960-8607-df22677e5154?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c4e19294-5678-4602-b4e9-e9d788a3a2d5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4f37b0f9-351e-48c1-a06d-00c7b372e722?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a332a459-22b0-4d6d-ada4-e42da0f728d6?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/577d76bf-f406-414e-ba58-2c163f441347?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1de99723-6f4d-4e21-975c-3fbef6e49e41?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e7/e7b3e650-272a-489c-b063-3fff1eb10ae1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d48b2510-0009-4cea-ba51-b408c3b08831?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2b/2b73f608-a3f6-4e96-a63d-4249ffd6b5a5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/47f7989b-9ecc-47de-b70b-ffe14d2cbf1a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d305728-8efb-44ae-a3e0-fe93c651565a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dca2919b-1133-4c87-b1fc-84779364ef6f?rule=$_59.AUTO"
+  ],
+  "heizung": [
+   "Öl"
+  ],
+  "ortsteil": "Gröbern",
+  "hinweise": [],
+  "ausstattung": {
+   "fussboden": true,
+   "keller": true
+  },
+  "sanierung": null,
+  "provision": 3.57,
+  "karte": "2026-12",
+  "wasser": {
+   "stufe": "frei",
+   "genau": true
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": []
+  }
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/ein-stueck-landleben-haus-mit-hof-scheune-und-garten/3593473956-208-19275": {
+  "baujahr": 1938,
+  "grundstueck": 800,
+  "wohnflaeche": 123,
+  "haustyp": "Mehrfamilienhaus",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/05/0591e029-5184-4728-8403-4f74ee1c6709?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6b473f4f-d808-4a9e-a15d-6f1883a45a54?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cdc8e5eb-eaa0-4ff6-8ca9-23ca578904d2?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f396fe1d-db7f-4e75-831d-5022b310337e?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/4371da90-1534-471a-b62f-6527d788eefc?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/ab43fe60-bc11-4a77-b314-8e676d81db7a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/920519df-d37d-4556-8de0-b62346e145ed?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/40/40f97a68-8e7a-4355-b3c3-a9c951069516?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/832d93b8-0c95-420f-8912-24fdd1edf395?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a531486d-ac91-45f0-8d2d-2f193cb8f99b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/46/46a969a3-e235-4f72-9809-9f97369f66d7?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e0/e0a98e35-303e-452f-aeab-6bd9aeafb29a?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/fe7831f4-591c-4da4-93cf-909aa4bcfcfc?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e9/e9ab0858-030d-415b-954b-6d8d8fb34ee6?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2b/2bf58f9f-40e1-458f-9b68-f803f8c27caf?rule=$_59.AUTO"
+  ],
+  "heizung": [
+   "Gas"
+  ],
+  "ortsteil": null,
+  "hinweise": [],
+  "ausstattung": {
+   "keller": true
+  },
+  "sanierung": "sanierungsbedürftig",
+  "provision": 3.57,
+  "karte": "2026-12",
+  "wasser": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/ohne-makler-wohnhaus-mit-garage-in-06774-muldestausee-/3602926970-208-19275": {
+  "baujahr": 1930,
+  "grundstueck": 757,
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/08/08e0aecf-ca04-4943-b7b5-8427ba3dd721?rule=$_59.AUTO"
+  ],
+  "heizung": [],
+  "ortsteil": null,
+  "hinweise": [],
+  "ausstattung": {},
+  "sanierung": null,
+  "provision": 0,
+  "karte": "2026-12",
+  "wasser": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/wohnhaus-mit-garage-in-06774-muldestausee-provisionsfrei-schnell-sein-/3516035627-208-19275": {
+  "baujahr": 1930,
+  "grundstueck": 757,
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/07a88266-f4a5-40ca-b8eb-667e5547099a?rule=$_59.AUTO"
+  ],
+  "heizung": [],
+  "ortsteil": null,
+  "hinweise": [],
+  "ausstattung": {},
+  "sanierung": null,
+  "provision": 0,
+  "karte": "2026-12",
+  "wasser": null
  }
 }
