@@ -2561,27 +2561,6 @@
   "karte": "2026-12",
   "wasser": null
  },
- "https://www.kleinanzeigen.de/s-anzeige/wohnhaus-mit-6-zimmern-ihre-gelegenheit-zum-immobilienkauf-provisionsfrei/3605733847-208-19275": {
-  "baujahr": 1920,
-  "grundstueck": 757,
-  "wohnflaeche": 174,
-  "haustyp": "Einfamilienhaus freistehend",
-  "fotos": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fae36b8-be19-4752-bcf2-1905431e413c?rule=$_59.AUTO",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/10/107de615-3afe-49ff-9b11-d797924659a9?rule=$_59.AUTO",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e7/e717aa0d-8ed7-4591-93ea-03bbf4e2a56c?rule=$_59.AUTO"
-  ],
-  "heizung": [
-   "Gas"
-  ],
-  "ortsteil": null,
-  "hinweise": [],
-  "ausstattung": {},
-  "sanierung": null,
-  "provision": 0,
-  "karte": "2026-12",
-  "wasser": null
- },
  "https://www.kleinanzeigen.de/s-anzeige/wohnen-wo-andere-urlaub-machen-einfamilienhaus-in-seenaehe-mit-scheune-und-grossem-gartengrundstueck/3605495078-208-19275": {
   "baujahr": 1930,
   "grundstueck": 1470,
@@ -2683,6 +2662,27 @@
    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/07a88266-f4a5-40ca-b8eb-667e5547099a?rule=$_59.AUTO"
   ],
   "heizung": [],
+  "ortsteil": null,
+  "hinweise": [],
+  "ausstattung": {},
+  "sanierung": null,
+  "provision": 0,
+  "karte": "2026-12",
+  "wasser": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/wohnhaus-mit-6-zimmern-ihre-chance-auf-eine-immobilie-ohne-maklerprovision/3610250162-208-19275": {
+  "baujahr": 1920,
+  "grundstueck": 757,
+  "wohnflaeche": 174,
+  "haustyp": "Einfamilienhaus freistehend",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/65/6599d232-e49a-48c9-b1fe-d7cd67fb23ba?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/57377678-5ca1-4746-a4fc-2b598338e12b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a569a4d8-72dd-42f2-aaca-fd0c19b9fb82?rule=$_59.AUTO"
+  ],
+  "heizung": [
+   "Gas"
+  ],
   "ortsteil": null,
   "hinweise": [],
   "ausstattung": {},
