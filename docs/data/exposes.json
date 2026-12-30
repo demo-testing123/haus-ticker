@@ -2690,5 +2690,46 @@
   "provision": 0,
   "karte": "2026-12",
   "wasser": null
+ },
+ "https://www.kleinanzeigen.de/s-anzeige/haus-bungalow-/3512653174-208-19275": {
+  "baujahr": 2019,
+  "grundstueck": 2866,
+  "wohnflaeche": 120,
+  "haustyp": "Bungalow",
+  "fotos": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd0d64b9-4ba0-465a-b9ec-8b30e4413352?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5fffc105-90da-415f-9abd-5dee2fdb33bd?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/31/31507e0d-56aa-493f-a4c8-3fd97757df92?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c9bb51d1-3a9b-4d2e-8218-78476c6915bf?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/ddaaba9a-7d49-4b0f-802f-f36b676f44e6?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81903595-ae39-4488-b5ac-e10241f349f5?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/54cc90bf-e129-402a-a16a-50dadb8db9c1?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ac/ac44e906-a5c3-4774-a1b7-e8fba7a6bf42?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/27/27fe7ab7-79b4-42af-be13-0d16769a8d8b?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/33/33a3a4e7-1d8f-4d14-8f98-220ff7cc8f95?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/da170189-6a2a-420f-967a-a1713d35be54?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/ddd8d870-3c86-4e96-b3ca-8fa86d57b77c?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/35/3568892c-a1bc-4502-896f-9b7dadb53825?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cdcaaf7e-813c-4521-bb6c-34802e386610?rule=$_59.AUTO",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6c/6c8bf6f4-bd7c-4ef0-ac36-7c487fe3a7e2?rule=$_59.AUTO"
+  ],
+  "heizung": [],
+  "ortsteil": "Krina",
+  "hinweise": [],
+  "ausstattung": {
+   "fussboden": true,
+   "solar": true
+  },
+  "sanierung": null,
+  "karte": "2026-12",
+  "wasser": {
+   "stufe": "frei",
+   "genau": true
+  },
+  "plan": "9cb4a91d",
+  "bau": {
+   "genau": true,
+   "nahe": []
+  }
  }
 }
