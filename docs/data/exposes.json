@@ -2695,41 +2695,5 @@
    "genau": true,
    "nahe": []
   }
- },
- "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/563275410/": {
-  "baujahr": 1938,
-  "wohnflaeche": 110,
-  "haustyp": "Doppelhaushaelfte",
-  "zustand": "Sanierungsbeduerftig",
-  "heizung": [
-   "Öl"
-  ],
-  "ortsteil": null,
-  "hinweise": [],
-  "ausstattung": {
-   "keller": true
-  },
-  "sanierung": "sanierungsbedürftig",
-  "provision": 3.57,
-  "karte": "2026-12",
-  "wasser": null
- },
- "https://www.regionalimmobilien24.de/leipzig/kaufen/haus/619090068/": {
-  "baujahr": 1935,
-  "wohnflaeche": 156.67,
-  "haustyp": "Einfamilienhaus",
-  "zustand": "Gepflegt",
-  "heizung": [
-   "Gas"
-  ],
-  "ortsteil": "Muldenstein",
-  "hinweise": [],
-  "ausstattung": {
-   "keller": true
-  },
-  "sanierung": null,
-  "provision": 3.57,
-  "karte": "2026-12",
-  "wasser": null
  }
 }
